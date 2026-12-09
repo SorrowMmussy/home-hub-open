@@ -1,0 +1,12 @@
+[
+  {"id": "lidl", "name": "Lidl", "price_factor": 0.95, "factor_is_estimate": true,
+   "leaflet_url": "https://www.lidl.lt/c/kainu-leidiniai/s10020254", "loyalty": "Lidl Plus app"},
+  {"id": "maxima", "name": "Maxima", "price_factor": 1.0, "factor_is_estimate": true,
+   "leaflet_url": "https://www.maxima.lt/leidiniai", "loyalty": "Ačiū card"},
+  {"id": "rimi", "name": "Rimi", "price_factor": 1.05, "factor_is_estimate": true,
+   "leaflet_url": "https://www.rimi.lt/akcijos", "loyalty": "Mano Rimi card"},
+  {"id": "iki", "name": "Iki", "price_factor": 1.03, "factor_is_estimate": true,
+   "leaflet_url": "https://iki.lt/akcijos/", "loyalty": "Iki Premija"},
+  {"id": "norfa", "name": "Norfa", "price_factor": 0.95, "factor_is_estimate": true,
+   "leaflet_url": "https://www.norfa.lt/akcijos/", "loyalty": "Norfa app"}
+]

@@ -1,0 +1,14 @@
+# Credits
+
+Home Hub is built with work by other people.
+
+- Icons: Lucide (https://lucide.dev), ISC License, Copyright (c) 2026 Lucide Icons and Contributors; icons
+  derived from Feather, MIT License, Copyright (c) 2013-present Cole Bemis. Full text: /LICENSE-lucide.txt
+- Typeface: Funnel Sans by Kristian Möller / NORD ID (The Funnel Project Authors), SIL Open Font License 1.1,
+  https://github.com/Dicotype/Funnel. Full text: /fonts/LICENSE-FunnelSans.txt. The "hinted" files are made
+  from the originals (one weight each, TrueType hints added).
+- Chart colours: Radix Colors (https://www.radix-ui.com/colors), MIT License, Copyright (c) 2021 Radix.
+- Exercise pictures in Fitness: Bryl Lim (Workout Guide) and Everkinetic (Greg Priday), adapted, CC BY-SA 4.0,
+  https://creativecommons.org/licenses/by-sa/4.0/. Each picture's source is named in the module.
+- Component patterns adapted from shadcn/ui (MIT, Copyright (c) 2023 shadcn); ideas from Vercel Web Interface
+  Guidelines (MIT, Copyright (c) 2025 Vercel Labs) and the W3C WAI-ARIA Authoring Practices Guide.

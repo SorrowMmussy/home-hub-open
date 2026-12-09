@@ -1,0 +1,13 @@
+[
+  {"cusip": "91282CZZ1", "securityType": "Note", "securityTerm": "10-Year", "type": "Note",
+   "competitiveAuctionCloseDate": "2026-03-10T00:00:00", "competitiveAuctionCloseTime": "01:00 PM",
+   "offeringAmount": "39000000000", "reopening": "Yes", "floatingRate": "No"},
+  {"cusip": "912797ZZ9", "securityType": "Bill", "securityTerm": "13-Week", "type": "Bill",
+   "auctionDate": "2026-11-23T00:00:00", "competitiveAuctionCloseTime": "",
+   "offeringAmount": "", "reopening": "No", "floatingRate": "No"},
+  {"cusip": "91282CYY2", "securityType": "Note", "securityTerm": "2-Year", "type": "Note",
+   "competitiveAuctionCloseDate": "2026-11-24T00:00:00", "competitiveAuctionCloseTime": "01:00 PM",
+   "offeringAmount": "", "floatingRate": "Yes"},
+  {"cusip": "bad", "securityType": "Bond", "securityTerm": "30-Year",
+   "competitiveAuctionCloseDate": "not a date"}
+]

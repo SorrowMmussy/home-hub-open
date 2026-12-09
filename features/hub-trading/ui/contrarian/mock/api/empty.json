@@ -1,0 +1,345 @@
+{
+ "GET /alerts?limit=20": {
+  "rows": []
+ },
+ "GET /candidates": {
+  "as_of": null,
+  "counts": {
+   "approaching": 0,
+   "gem": 0,
+   "near": 0,
+   "on_sale": 0
+  },
+  "funnel": {
+   "below_conservative": 0,
+   "buy_zone": 0,
+   "cash_and_debt": 0,
+   "crashed": 0,
+   "growing": 0,
+   "universe": 0
+  },
+  "gauge": null,
+  "limit": 20,
+  "offset": 0,
+  "priced": false,
+  "rows": [],
+  "total": 0
+ },
+ "GET /candidates?tier=gem": {
+  "as_of": null,
+  "counts": {
+   "approaching": 0,
+   "gem": 0,
+   "near": 0,
+   "on_sale": 0
+  },
+  "funnel": {
+   "below_conservative": 0,
+   "buy_zone": 0,
+   "cash_and_debt": 0,
+   "crashed": 0,
+   "growing": 0,
+   "universe": 0
+  },
+  "gauge": null,
+  "limit": 20,
+  "offset": 0,
+  "priced": false,
+  "rows": [],
+  "total": 0
+ },
+ "GET /candidates?tier=near": {
+  "as_of": null,
+  "counts": {
+   "approaching": 0,
+   "gem": 0,
+   "near": 0,
+   "on_sale": 0
+  },
+  "funnel": {
+   "below_conservative": 0,
+   "buy_zone": 0,
+   "cash_and_debt": 0,
+   "crashed": 0,
+   "growing": 0,
+   "universe": 0
+  },
+  "gauge": null,
+  "limit": 20,
+  "offset": 0,
+  "priced": false,
+  "rows": [],
+  "total": 0
+ },
+ "GET /candidates?tier=on_sale": {
+  "as_of": null,
+  "counts": {
+   "approaching": 0,
+   "gem": 0,
+   "near": 0,
+   "on_sale": 0
+  },
+  "funnel": {
+   "below_conservative": 0,
+   "buy_zone": 0,
+   "cash_and_debt": 0,
+   "crashed": 0,
+   "growing": 0,
+   "universe": 0
+  },
+  "gauge": null,
+  "limit": 20,
+  "offset": 0,
+  "priced": false,
+  "rows": [],
+  "total": 0
+ },
+ "GET /flags?status=open": {
+  "rows": []
+ },
+ "GET /health": {
+  "alerts": [],
+  "as_of": null,
+  "checks": [
+   {
+    "name": "events",
+    "state": "idle",
+    "words": "The events job has not run yet."
+   },
+   {
+    "name": "daily",
+    "state": "idle",
+    "words": "The daily scan has not run yet."
+   },
+   {
+    "name": "weekly",
+    "state": "idle",
+    "words": "The weekly scan has not run yet."
+   },
+   {
+    "name": "alerts",
+    "state": "ok",
+    "words": "Alerts: none failed."
+   }
+  ],
+  "funnel": {
+   "below_conservative": 0,
+   "buy_zone": 0,
+   "cash_and_debt": 0,
+   "crashed": 0,
+   "growing": 0,
+   "universe": 0
+  },
+  "gauge": null,
+  "prices": {
+   "note": "Prices: typed in",
+   "provider": "manual"
+  },
+  "queue": {
+   "filings": 0,
+   "prices": 0
+  },
+  "requests_today": {
+   "api.gdeltproject.org": {
+    "budget": 300,
+    "used": 0
+   },
+   "data.sec.gov": {
+    "budget": 10000,
+    "used": 0
+   },
+   "provider": {
+    "budget": 5000,
+    "used": 0
+   },
+   "www.sec.gov": {
+    "budget": 500,
+    "used": 0
+   }
+  },
+  "runs": {},
+  "sec_contact": false,
+  "sources": {},
+  "state": "idle",
+  "tracked": {
+   "held": 0,
+   "max": 60,
+   "owner": 0,
+   "system": 0
+  },
+  "universe": {
+   "approaching": 0,
+   "companies": 0,
+   "gem": 0,
+   "mode": "auto",
+   "near": 0,
+   "on_sale": 0,
+   "valued": 0
+  }
+ },
+ "GET /holdings": {
+  "as_of": null,
+  "rows": [],
+  "sleeve": {
+   "budget_eur": 2600.0,
+   "budget_hint": null,
+   "cash_eur": 2600.0,
+   "cash_weight": 1.0,
+   "cost_eur": 0.0,
+   "has_budget": true,
+   "invested_eur": 0.0,
+   "max_positions": 8,
+   "note": null,
+   "paused": false,
+   "paused_reason": null,
+   "peak_eur": 2600.0,
+   "pnl_eur": 0.0,
+   "pnl_pct": null,
+   "positions": 0,
+   "unpriced": 0,
+   "value_eur": 2600.0
+  }
+ },
+ "GET /journal": {
+  "limit": 20,
+  "offset": 0,
+  "rows": [],
+  "total": 0
+ },
+ "GET /journal/stats": {
+  "average_days_held": null,
+  "average_gain_pct": null,
+  "average_loss_pct": null,
+  "by_exit_reason": {},
+  "closed": [],
+  "count": 0,
+  "full_checklist": {
+   "average_pct": null,
+   "count": 0,
+   "result_eur": 0.0,
+   "winners": 0
+  },
+  "note": null,
+  "realized_eur": 0.0,
+  "win_share": null,
+  "winners": 0,
+  "with_rule_breaks": {
+   "average_pct": null,
+   "count": 0,
+   "result_eur": 0.0,
+   "winners": 0
+  }
+ },
+ "GET /market": {
+  "gauge": null
+ },
+ "GET /proposals?status=open": {
+  "rows": []
+ },
+ "GET /settings": {
+  "alerts": {
+   "command_set": false,
+   "max_per_day": 6,
+   "module_max_per_day": 10,
+   "quiet_hours": "22:00-07:00",
+   "tz": "UTC"
+  },
+  "budget_eur": 2600.0,
+  "budget_hint": true,
+  "capital_eur": 20000.0,
+  "company_news": null,
+  "d_pct": 0.13,
+  "fx_source": "ECB euro foreign exchange reference rates",
+  "kill_drawdown": 0.25,
+  "max_tracked": 60,
+  "plan": {
+   "add_spacing": 10,
+   "half_size": 0.5,
+   "max_positions": 8,
+   "max_weight": 0.2,
+   "reentry_sessions": 60,
+   "size_tolerance": 0.05,
+   "stop": 0.55,
+   "tranches": [
+    1.0,
+    0.85,
+    0.7
+   ]
+  },
+  "prices": {
+   "asked": "manual",
+   "note": "",
+   "provider": "manual"
+  },
+  "research": {
+   "enabled": false,
+   "per_day": 2,
+   "per_week": 8
+  },
+  "risk_discounts": {
+   "accounting": 0.25,
+   "debt": 0.25,
+   "delisting": 0.25,
+   "dilution": 0.1,
+   "dividend": 0.05,
+   "guidance": 0.1,
+   "legal": 0.1,
+   "management": 0.1,
+   "short_report": 0.1,
+   "trial": 0.15
+  },
+  "risk_per_trade": 0.005,
+  "sec_contact_set": false,
+  "universe": "auto",
+  "valuation": {
+   "margin_of_safety": 0.15,
+   "margin_of_safety_caution": 0.25,
+   "near_target": 0.9,
+   "required_return": 0.1,
+   "tax_rate": 0.21
+  }
+ },
+ "GET /summary": {
+  "attention": [],
+  "counts": {
+   "buy_zone": 0,
+   "candidates": 0,
+   "holdings": 0,
+   "sell_signals": 0,
+   "watchlist": 0
+  },
+  "gauge": null,
+  "scanner": {
+   "line": "Scanned 0 companies",
+   "prices": {
+    "note": "Prices: typed in",
+    "provider": "manual"
+   },
+   "sec_contact": false,
+   "state": "idle"
+  },
+  "sleeve": {
+   "budget_eur": 2600.0,
+   "budget_hint": null,
+   "cash_eur": 2600.0,
+   "cash_weight": 1.0,
+   "cost_eur": 0.0,
+   "has_budget": true,
+   "invested_eur": 0.0,
+   "max_positions": 8,
+   "note": null,
+   "paused": false,
+   "paused_reason": null,
+   "peak_eur": 2600.0,
+   "pnl_eur": 0.0,
+   "pnl_pct": null,
+   "positions": 0,
+   "unpriced": 0,
+   "value_eur": 2600.0
+  }
+ },
+ "GET /watchlist": {
+  "max_tracked": 60,
+  "rows": []
+ }
+}

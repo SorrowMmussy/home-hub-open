@@ -1,0 +1,46 @@
+{
+  "map": {
+    "quads": "quads",
+    "glutes": "glutes",
+    "glute-med": "glutes",
+    "hamstrings": "hamstrings",
+    "calves": "calves",
+    "chest": "chest",
+    "upper-chest": "chest",
+    "front-delts": "shoulders",
+    "side-delts": "shoulders",
+    "rear-delts": "shoulders",
+    "triceps": "triceps",
+    "biceps": "biceps",
+    "brachialis": "biceps",
+    "lats": "back",
+    "mid-back": "back",
+    "abs": "core",
+    "obliques": "core",
+    "lower-back": null,
+    "traps": null,
+    "forearms": null,
+    "adductors": null,
+    "hip-flexors": null,
+    "rotator-cuff": null,
+    "thoracic-spine": null,
+    "hip-joint": null,
+    "ankle-joint": null,
+    "shoulder-joint": null,
+    "cardiovascular": null
+  },
+  "bands": {
+    "new": [
+      8,
+      12
+    ],
+    "some": [
+      10,
+      20
+    ],
+    "experienced": [
+      12,
+      20
+    ]
+  }
+}

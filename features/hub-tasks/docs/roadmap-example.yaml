@@ -1,0 +1,107 @@
+# Example roadmap (made-up content). Push it with:
+#   python -m homehub_tasks roadmap sync docs/roadmap-example.yaml
+# The schema is described in the README ("Roadmap file").
+
+project: garden-robot            # slug: a-z, 0-9 and dashes. One roadmap per slug.
+name: Garden robot
+description: A small robot that waters the beds and reports what it did.
+repo: https://example.com/garden-robot
+next: "Lane water-2: calibrate the flow sensor on bed 3"
+
+milestones:
+  - code: D
+    name: Design
+    exit: Design doc, parts list and wiring plan agreed
+    exit_met: 2026-11-16         # needs proof
+    proof: Design review passed, 12 of 12 checks
+    parts:                       # parts without items count as one unit each
+      - key: design-doc
+        name: Design doc
+        status: done
+        proof: Reviewed by the owner on Nov 14
+      - key: parts-list
+        name: Parts list
+        status: done
+        proof: 31 parts priced, total 184 EUR
+      - key: wiring-plan
+        name: Wiring plan
+        status: done
+        proof: Schematic check passed, 0 errors
+
+  - code: M0
+    name: Platform
+    exit: The robot drives a full lap on its own
+    exit_met: 2026-11-21
+    proof: 3 laps in a row without a stop, 41 tests pass
+    parts:
+      - key: chassis
+        name: Chassis and motors
+        proof: 14 tests pass
+        items:
+          - { key: AC-01, title: Drives straight for 5 m within 5 cm, done: 2026-11-17, by: lane drive-1 }
+          - { key: AC-02, title: Turns on the spot both ways, done: 2026-11-17, by: lane drive-1 }
+          - { key: AC-03, title: Stops within 10 cm of an obstacle, done: 2026-11-18, by: lane drive-1 }
+      - key: navigation
+        name: Navigation
+        lane: drive-2
+        lane_state: running
+        items:
+          - { key: AC-04, title: Follows the bed map for a full lap, done: 2026-11-20, by: lane drive-2 }
+          - { key: AC-05, title: Returns to the dock below 20% battery, done: 2026-11-21, by: lane drive-2 }
+          - { key: AC-06, title: Recovers after being lifted and put down }
+          - { key: AC-07, title: Works in rain mode with wheel slip }
+      - key: power
+        name: Power and docking
+        items:
+          - { key: AC-08, title: Charges to 100% on the dock, done: 2026-11-19, by: owner }
+          - { key: AC-09, title: Reports battery health once a day }
+
+  - code: M1
+    name: Watering
+    exit: Every bed gets its planned amount for 7 days in a row
+    parts:
+      - key: pump
+        name: Pump and valves
+        lane: water-1
+        lane_state: checked
+        items:
+          - { key: AC-10, title: Doses 250 ml within 5%, done: 2026-11-24, by: lane water-1,
+              link: "https://example.com/garden-robot/pull/41" }
+          - { key: AC-11, title: Closes all valves on power loss, done: 2026-11-24, by: lane water-1 }
+          - { key: AC-12, title: Detects an empty tank }
+      - key: flow-sensor
+        name: Flow sensor
+        lane: water-2
+        lane_state: running
+        note: Calibration for bed 3 is left
+        items:
+          - { key: AC-13, title: Reads flow within 3% on beds 1 and 2, done: 2026-11-25, by: lane water-2 }
+          - { key: AC-14, title: Reads flow within 3% on bed 3 }
+          - { key: AC-15, title: Flags a blocked hose within 10 s }
+      - key: schedule
+        name: Schedule
+        status: stuck
+        waiting_on: The owner's watering plan for the tomato bed
+        items:
+          - { key: AC-16, title: Waters each bed at its planned time }
+          - { key: AC-17, title: Skips a run after 5 mm of rain }
+          - { key: AC-18, title: Catches up a missed run the same day }
+
+  - code: M2
+    name: Reports
+    exit: A daily message says what was watered and what needs a human
+    needs: [M1]                  # optional: milestone codes that must be done first
+    parts:
+      - key: daily-report
+        name: Daily report
+        lane: report-1
+        lane_state: queued
+        items:
+          - { key: AC-19, title: Lists litres per bed for the day }
+          - { key: AC-20, title: Says clearly when the tank needs a refill }
+      - key: photos
+        name: Bed photos
+        needs: [daily-report]    # optional: part keys that must be done first
+        items:
+          - { key: AC-21, title: Takes one photo per bed per day }
+          - { key: AC-22, title: Photos are deleted after 30 days }

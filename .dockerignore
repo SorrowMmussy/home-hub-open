@@ -1,0 +1,17 @@
+.git
+.venv
+.env
+data
+__pycache__
+*.pyc
+.mypy_cache
+.ruff_cache
+.pytest_cache
+tests
+web/node_modules
+web/dist
+web/src/features.generated.ts
+features/*/.git
+features/*/.venv
+features/*/node_modules
+docs

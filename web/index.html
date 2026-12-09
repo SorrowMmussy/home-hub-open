@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Home Hub</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- The three font weights every page draws first (400, 500, 600, hinted static files), fetched
+         before the CSS asks for them (no jump on load). -->
+    <link rel="preload" href="/fonts/funnel-sans-hinted-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/funnel-sans-hinted-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/funnel-sans-hinted-600.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Blocking and tiny on purpose: sets the theme class before first paint (no flash). -->
+    <script src="/theme-init.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

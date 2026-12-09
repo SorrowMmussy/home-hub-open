@@ -1,0 +1,71 @@
+[project]
+name = "homehub-fitness"
+license = "Apache-2.0"
+version = "0.1.0"
+description = "Fitness module for Home Hub: meal plans, shopping lists, workouts and progress (offline engine; optional Telegram bot)"
+readme = "README.md"
+requires-python = ">=3.12"
+# The core (`homehub`) is deliberately not listed here: the module is installed *into* a core,
+# which provides it. For development and tests the core comes from a sibling checkout, see
+# [tool.uv.sources] below.
+dependencies = [
+    "alembic>=1.20.1",
+    # Seals journal notes and progress photos (crypto.py).
+    "cryptography>=44",
+    "fastapi>=0.165.0",
+    # The Telegram bot's client (bot/telegram.py only). The core pins it too.
+    # Reads a watch's FIT file (services/devices.py only). MIT, pure Python,
+    # no dependencies of its own.
+    "fitdecode>=0.11",
+    "httpx>=0.28.1",
+    "pydantic>=2",
+    "sqlalchemy>=2",
+]
+
+[project.entry-points."homehub.modules"]
+fitness = "homehub_fitness:register"
+
+[dependency-groups]
+dev = [
+    "homehub",
+    "hypothesis>=6.100",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+# scripts/vendor_media.py only (makes the exercise pictures); never installed in prod.
+media = ["pillow>=11"]
+
+[tool.uv.sources]
+homehub = { path = "../..", editable = true }
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF"]
+# UI text uses the real signs: multiplication (82.5 × 7), minus (U+2212) and the en dash.
+allowed-confusables = ["×", "−", "–"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S311", "S608"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+module = "fitdecode.*"  # ships no type hints
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

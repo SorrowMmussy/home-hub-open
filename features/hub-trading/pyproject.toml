@@ -1,0 +1,68 @@
+[project]
+name = "homehub-trading"
+license = "Apache-2.0"
+version = "0.1.0"
+description = "Trading module for Home Hub: news and events spider, paper trading signals, risk layer and backtests (market data only, no orders)"
+readme = "README.md"
+requires-python = ">=3.12"
+# The core (`homehub`) is deliberately not listed here: the module is installed *into* a core,
+# which provides it. For development and tests the core comes from this repo, see
+# [tool.uv.sources] below.
+dependencies = [
+    "alembic>=1.20.1",
+    "defusedxml>=0.7.1",
+    "fastapi>=0.165.0",
+    "httpx>=0.28.1",
+    "ib-async>=2.1.0",
+    "pydantic>=2",
+    "pyyaml>=6.0.4",
+    "sqlalchemy>=2",
+    "xlrd>=2.0.1",
+]
+
+[project.entry-points."homehub.modules"]
+trading = "homehub_trading:register"
+
+[dependency-groups]
+dev = [
+    "homehub",
+    "hypothesis>=6.170.20",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+    "types-defusedxml>=0.7.0",
+    "types-pyyaml>=6.0.12.20261122",
+    "types-xlrd>=2.0.0.20261122",
+    "xlwt>=1.3.0",
+]
+
+[tool.uv.sources]
+homehub = { path = "../..", editable = true }
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S608"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["xlwt"]  # test-only: writes the synthetic Shiller workbook
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

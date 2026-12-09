@@ -1,0 +1,84 @@
+{
+  "acronyms": ["NAS", "DNS", "PDF", "CSV", "XML", "IBAN", "IBKR", "VAT", "SEPA", "UCITS", "EUR", "USD", "API", "URL", "ID"],
+  "exceptions": [
+    {
+      "scope": "trading",
+      "path": "ui/spider/**",
+      "rules": "*",
+      "reason": "The Spider page has a visual style of its own"
+    },
+    {
+      "scope": "core",
+      "path": "src/index.css",
+      "rules": ["raw-colour", "token-opacity", "type-scale", "shape-scale"],
+      "reason": "The token file: colours, color-mix, the type roles with their sizes and tracking, the @font-face blocks, the shadows of --elev-* are defined here"
+    },
+    {
+      "scope": "core",
+      "path": "src/index.css",
+      "rules": ["legacy-effect"],
+      "match": "radial-gradient",
+      "reason": "--backdrop, the one gradient of the frame"
+    },
+    {
+      "scope": "core",
+      "path": "src/themes.css",
+      "rules": ["raw-colour"],
+      "reason": "The theme file: colours are defined here"
+    },
+    {
+      "scope": "core",
+      "path": "src/themes.css",
+      "rules": ["legacy-effect"],
+      "match": "gradient",
+      "reason": "The theme picker's swatch is a preview of a theme"
+    },
+    {
+      "scope": "core",
+      "path": "src/compat-v3.css",
+      "rules": ["legacy-effect", "type-scale", "shape-scale", "token-opacity"],
+      "reason": "v3 compat classes for modules that have not moved yet. Remove this entry together with the file"
+    },
+    {
+      "scope": "core",
+      "path": "sdk/src/ui/title.ts",
+      "rules": ["dot-join"],
+      "reason": "The one separator of the browser tab title (\"Payments · Budget · Home Hub\"), which is not text on the page. Modules call usePageTitle('Payments', 'Budget') and never build that string"
+    },
+    {
+      "scope": "core",
+      "path": "sdk/src/ui/data.tsx",
+      "rules": ["type-scale"],
+      "match": "font-mono",
+      "reason": "Kbd and Code are the Hub's only monospace"
+    },
+    {
+      "scope": "core",
+      "path": "sdk/src/ui/feedback.tsx",
+      "rules": ["legacy-effect"],
+      "match": "animate-spin",
+      "reason": "Spinner. A loading Button renders it from here, so no other kit file needs the class"
+    },
+    {
+      "scope": "core",
+      "path": "sdk/src/ui/feedback.tsx",
+      "rules": ["legacy-effect"],
+      "match": "animate-pulse",
+      "reason": "Skeleton, SkeletonRows, SkeletonStat: a skeleton pulses its opacity"
+    },
+    {
+      "scope": "core",
+      "path": "sdk/src/ui/charts.tsx",
+      "rules": ["token-opacity"],
+      "match": "color-mix",
+      "reason": "vizColor(), the one helper that dims a series colour"
+    },
+    {
+      "scope": "core",
+      "path": "sdk/src/ui/spoiler-engine.ts",
+      "rules": ["legacy-effect"],
+      "match": "linear-gradient(currentColor,currentColor)",
+      "reason": "Present mode's moving dots lie on a flat patch of the text colour, 1.2em high. CSS sizes a background only as an image; both ends are the same colour, so nothing fades"
+    }
+  ]
+}

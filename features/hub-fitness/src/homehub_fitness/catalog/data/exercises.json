@@ -1,0 +1,6123 @@
+[
+  {
+    "id": "back-squat",
+    "name_en": "Barbell back squat",
+    "name_lt": "Pritūpimai su štanga ant nugaros",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "adductors",
+      "lower-back",
+      "abs"
+    ],
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 1,
+    "cues": [
+      "Brace core before descent",
+      "Knees track over toes",
+      "Hips and chest rise together",
+      "Depth: hip crease at/below knee if mobility allows"
+    ],
+    "alternatives": [
+      "goblet-squat",
+      "leg-press",
+      "front-squat"
+    ],
+    "next": "front-squat",
+    "prev": "goblet-squat",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "leg-press",
+    "name_en": "Leg press",
+    "name_lt": "Kojų spaudimas treniruoklyje",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "adductors"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 2,
+    "cues": [
+      "Lower back stays on pad",
+      "Feet mid-platform",
+      "Do not lock knees hard",
+      "Control the bottom"
+    ],
+    "alternatives": [
+      "back-squat",
+      "hack-squat",
+      "goblet-squat"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "goblet-squat",
+    "name_en": "Goblet squat",
+    "name_lt": "Taurės pritūpimai",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs",
+      "adductors"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Hold weight at chest, elbows down",
+      "Sit between heels",
+      "Keep torso upright",
+      "Push floor away"
+    ],
+    "alternatives": [
+      "back-squat",
+      "dumbbell-squat",
+      "leg-press"
+    ],
+    "next": "back-squat",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "front-squat",
+    "name_en": "Barbell front squat",
+    "name_lt": "Pritūpimai su štanga priekyje",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs",
+      "mid-back"
+    ],
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "level": "advanced",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 4,
+    "cues": [
+      "Bar on front delts, elbows high",
+      "Stay upright",
+      "Sit straight down between heels"
+    ],
+    "alternatives": [
+      "back-squat",
+      "goblet-squat"
+    ],
+    "next": null,
+    "prev": "back-squat",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hack-squat",
+    "name_en": "Hack squat (machine)",
+    "name_lt": "Pritūpimai „hack“ treniruoklyje",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 5,
+    "cues": [
+      "Shoulders under pads",
+      "Deep knee bend",
+      "Drive through mid-foot"
+    ],
+    "alternatives": [
+      "leg-press",
+      "back-squat"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-squat",
+    "name_en": "Dumbbell squat (weights at sides)",
+    "name_lt": "Pritūpimai su hanteliais rankose",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "forearms",
+      "abs"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 6,
+    "cues": [
+      "Dumbbells hang at your sides",
+      "Chest up, sit between heels",
+      "Push the floor away"
+    ],
+    "alternatives": [
+      "goblet-squat",
+      "bodyweight-squat"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-front-squat",
+    "name_en": "Band front squat",
+    "name_lt": "Pritūpimai su guma",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Stand on the band, loop over the front of the shoulders",
+      "Elbows up, torso tall",
+      "Full depth, drive up against the band"
+    ],
+    "alternatives": [
+      "bodyweight-squat",
+      "goblet-squat"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-squat",
+    "name_en": "Bodyweight squat",
+    "name_lt": "Pritūpimai be svorio",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Feet shoulder-width",
+      "Arms forward for balance",
+      "Full controlled depth",
+      "Slow 3 s lowering to make it harder"
+    ],
+    "alternatives": [
+      "goblet-squat",
+      "box-squat",
+      "assisted-pistol-squat"
+    ],
+    "next": "assisted-pistol-squat",
+    "prev": "box-squat",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "pistol-squat",
+    "name_en": "Pistol squat",
+    "name_lt": "Pritūpimas ant vienos kojos („pistoletas“)",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs",
+      "adductors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "advanced",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Free leg straight in front",
+      "Heel of the working foot stays down",
+      "Lower under control, arms forward for balance"
+    ],
+    "alternatives": [
+      "assisted-pistol-squat",
+      "bodyweight-squat"
+    ],
+    "next": null,
+    "prev": "assisted-pistol-squat",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "assisted-pistol-squat",
+    "name_en": "Assisted pistol squat (hold a door frame)",
+    "name_lt": "Pritūpimas ant vienos kojos su atrama",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "adductors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 10,
+    "cues": [
+      "Hold a door frame or sturdy post",
+      "Use the arms only as much as needed",
+      "Slow 3 s lowering"
+    ],
+    "alternatives": [
+      "pistol-squat",
+      "bodyweight-squat"
+    ],
+    "next": "pistol-squat",
+    "prev": "bodyweight-squat",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "jump-squat",
+    "name_en": "Jump squat",
+    "name_lt": "Pritūpimai su šuoliu",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "calves"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 11,
+    "cues": [
+      "Quarter to half squat, then jump",
+      "Land softly on the balls of the feet",
+      "Reset between reps"
+    ],
+    "alternatives": [
+      "bodyweight-squat"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "box-squat",
+    "name_en": "Box squat to a chair",
+    "name_lt": "Pritūpimai iki kėdės",
+    "pattern": "squat",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 12,
+    "cues": [
+      "Chair behind you",
+      "Touch the seat lightly, do not plop",
+      "Stand up through mid-foot"
+    ],
+    "alternatives": [
+      "bodyweight-squat",
+      "goblet-squat"
+    ],
+    "next": "bodyweight-squat",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "deadlift",
+    "name_en": "Conventional deadlift",
+    "name_lt": "Klasikinė mirties trauka",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "lower-back",
+      "quads",
+      "traps",
+      "forearms"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 1,
+    "cues": [
+      "Bar over mid-foot",
+      "Lats tight, slack out of bar",
+      "Push floor away",
+      "Lock out with glutes, not lean-back"
+    ],
+    "alternatives": [
+      "romanian-deadlift",
+      "trap-bar-deadlift",
+      "kettlebell-swing"
+    ],
+    "next": null,
+    "prev": "trap-bar-deadlift",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "romanian-deadlift",
+    "name_en": "Romanian deadlift",
+    "name_lt": "Rumuniška mirties trauka",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "lower-back",
+      "forearms"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 2,
+    "cues": [
+      "Soft knees, push hips back",
+      "Bar slides along thighs",
+      "Neutral spine",
+      "Stop when hamstrings are stretched"
+    ],
+    "alternatives": [
+      "dumbbell-rdl",
+      "single-leg-rdl",
+      "band-good-morning"
+    ],
+    "next": null,
+    "prev": "dumbbell-rdl",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "trap-bar-deadlift",
+    "name_en": "Trap-bar deadlift",
+    "name_lt": "Mirties trauka su šešiakampe štanga",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "glutes",
+      "hamstrings",
+      "quads"
+    ],
+    "secondary_muscles": [
+      "traps",
+      "lower-back"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 3,
+    "cues": [
+      "Stand centred",
+      "Chest up",
+      "Drive through floor"
+    ],
+    "alternatives": [
+      "deadlift",
+      "dumbbell-rdl",
+      "goblet-squat"
+    ],
+    "next": "deadlift",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-rdl",
+    "name_en": "Dumbbell Romanian deadlift",
+    "name_lt": "Rumuniška trauka su hanteliais",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "lower-back"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 4,
+    "cues": [
+      "Hips back",
+      "Dumbbells close to legs",
+      "Neutral spine",
+      "Squeeze glutes at top"
+    ],
+    "alternatives": [
+      "romanian-deadlift",
+      "b-stance-rdl",
+      "single-leg-rdl"
+    ],
+    "next": "romanian-deadlift",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "kettlebell-swing",
+    "name_en": "Kettlebell swing",
+    "name_lt": "Svarsčio mojai",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "abs",
+      "lower-back",
+      "front-delts"
+    ],
+    "equipment": [
+      "kettlebell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 4,
+    "rank": 5,
+    "cues": [
+      "Hinge, not squat",
+      "Snap hips",
+      "Arms are ropes",
+      "Plank at top"
+    ],
+    "alternatives": [
+      "dumbbell-rdl",
+      "hip-thrust"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "b-stance-rdl",
+    "name_en": "B-stance dumbbell RDL (kickstand)",
+    "name_lt": "Rumuniška trauka „atramos“ stovėsena",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "lower-back"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 6,
+    "cues": [
+      "Back foot's toes on the floor for balance only",
+      "Most weight on the front leg",
+      "Hips back, neutral spine"
+    ],
+    "alternatives": [
+      "dumbbell-rdl",
+      "single-leg-rdl"
+    ],
+    "next": "single-leg-rdl",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "single-leg-rdl",
+    "name_en": "Single-leg Romanian deadlift",
+    "name_lt": "Rumuniška trauka ant vienos kojos",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 7,
+    "cues": [
+      "Hips square to floor",
+      "Reach back with free leg",
+      "Slow tempo"
+    ],
+    "alternatives": [
+      "b-stance-rdl",
+      "dumbbell-rdl",
+      "single-leg-glute-bridge"
+    ],
+    "next": null,
+    "prev": "b-stance-rdl",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "back-extension",
+    "name_en": "45° back extension",
+    "name_lt": "Nugaros tiesimas ant suolo (45°)",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "lower-back"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 8,
+    "cues": [
+      "Pad just below the hip crease",
+      "Hinge at the hips, keep the back neutral",
+      "Squeeze glutes to rise; hold a plate to progress"
+    ],
+    "alternatives": [
+      "romanian-deadlift",
+      "hip-thrust"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-pull-through",
+    "name_en": "Band pull-through",
+    "name_lt": "Gumos pratraukimas tarp kojų",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Anchor the band low behind you",
+      "Hips back, arms long between the legs",
+      "Stand tall by squeezing the glutes"
+    ],
+    "alternatives": [
+      "band-good-morning",
+      "kettlebell-swing"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-good-morning",
+    "name_en": "Band good morning",
+    "name_lt": "Pasilenkimai su guma",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "lower-back"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 10,
+    "cues": [
+      "Band under feet, around neck/shoulders",
+      "Hips back",
+      "Neutral spine"
+    ],
+    "alternatives": [
+      "dumbbell-rdl",
+      "band-pull-through"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-single-leg-rdl",
+    "name_en": "Bodyweight single-leg RDL",
+    "name_lt": "Rumuniška trauka ant vienos kojos be svorio",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 11,
+    "cues": [
+      "Reach the free leg back as the chest goes down",
+      "Hips square to the floor",
+      "Slow 3 s lowering; touch a wall for balance at first"
+    ],
+    "alternatives": [
+      "single-leg-rdl",
+      "glute-bridge"
+    ],
+    "next": null,
+    "prev": "bodyweight-good-morning",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-good-morning",
+    "name_en": "Bodyweight good morning",
+    "name_lt": "Pasilenkimai rankos už galvos",
+    "pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "lower-back"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 12,
+    "cues": [
+      "Hands behind the head",
+      "Soft knees, push hips back",
+      "Stop at the hamstring stretch"
+    ],
+    "alternatives": [
+      "bodyweight-single-leg-rdl",
+      "band-good-morning"
+    ],
+    "next": "bodyweight-single-leg-rdl",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "name_en": "Bulgarian split squat (dumbbells)",
+    "name_lt": "Bulgariški įtūpstai su hanteliais",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "adductors",
+      "abs"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 1,
+    "cues": [
+      "Rear foot on a bench or chair",
+      "Front shin roughly vertical to slightly forward",
+      "Lower straight down",
+      "Lean slightly forward for more glutes"
+    ],
+    "alternatives": [
+      "bodyweight-bulgarian-split-squat",
+      "reverse-lunge",
+      "goblet-squat"
+    ],
+    "next": null,
+    "prev": "walking-lunge",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "walking-lunge",
+    "name_en": "Walking lunge (dumbbells)",
+    "name_lt": "Žingsniuojantys įtūpstai su hanteliais",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "abs"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Controlled steps",
+      "Back knee near floor",
+      "Stay tall"
+    ],
+    "alternatives": [
+      "reverse-lunge",
+      "bulgarian-split-squat"
+    ],
+    "next": "bulgarian-split-squat",
+    "prev": "reverse-lunge",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "reverse-lunge",
+    "name_en": "Dumbbell reverse lunge",
+    "name_lt": "Įtūpstai atgal su hanteliais",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "abs"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Step back, not sideways",
+      "Front heel stays down",
+      "Push through front foot to return"
+    ],
+    "alternatives": [
+      "bodyweight-reverse-lunge",
+      "walking-lunge",
+      "step-up"
+    ],
+    "next": "walking-lunge",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "step-up",
+    "name_en": "Dumbbell step-up",
+    "name_lt": "Užlipimai ant pakylos su hanteliais",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "calves"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 4,
+    "cues": [
+      "Box, bench or stair step at knee height or lower",
+      "Whole foot on the step",
+      "Drive with the top leg, not the back foot",
+      "Lower slowly"
+    ],
+    "alternatives": [
+      "reverse-lunge",
+      "bodyweight-step-up"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-split-squat",
+    "name_en": "Band split squat",
+    "name_lt": "Statiniai įtūpstai su guma",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Front foot on the band, ends at the shoulders",
+      "Back knee towards the floor",
+      "Torso tall"
+    ],
+    "alternatives": [
+      "split-squat",
+      "reverse-lunge"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-bulgarian-split-squat",
+    "name_en": "Bodyweight Bulgarian split squat",
+    "name_lt": "Bulgariški įtūpstai be svorio",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "adductors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Rear foot on a chair or sofa",
+      "Lower straight down",
+      "Slow 3 s lowering to progress"
+    ],
+    "alternatives": [
+      "bulgarian-split-squat",
+      "split-squat"
+    ],
+    "next": null,
+    "prev": "bodyweight-reverse-lunge",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-reverse-lunge",
+    "name_en": "Bodyweight reverse lunge",
+    "name_lt": "Įtūpstai atgal be svorio",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Step back, not sideways",
+      "Front heel stays down",
+      "Push through the front foot"
+    ],
+    "alternatives": [
+      "reverse-lunge",
+      "split-squat"
+    ],
+    "next": "bodyweight-bulgarian-split-squat",
+    "prev": "split-squat",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "split-squat",
+    "name_en": "Split squat",
+    "name_lt": "Statiniai įtūpstai",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Long stance",
+      "Back knee towards floor",
+      "Torso tall"
+    ],
+    "alternatives": [
+      "bodyweight-bulgarian-split-squat",
+      "bodyweight-reverse-lunge"
+    ],
+    "next": "bodyweight-reverse-lunge",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-step-up",
+    "name_en": "Bodyweight step-up (stairs or chair)",
+    "name_lt": "Užlipimai ant pakylos be svorio",
+    "pattern": "lunge",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "calves"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Sturdy step or stair",
+      "Drive with the top leg",
+      "Lower slowly"
+    ],
+    "alternatives": [
+      "step-up",
+      "bodyweight-reverse-lunge"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hip-thrust",
+    "name_en": "Barbell hip thrust",
+    "name_lt": "Klubų kėlimas su štanga",
+    "pattern": "hip-ext",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 1,
+    "cues": [
+      "Upper back on bench edge",
+      "Chin tucked",
+      "Full hip extension, pause 1 s"
+    ],
+    "alternatives": [
+      "dumbbell-hip-thrust",
+      "glute-bridge"
+    ],
+    "next": null,
+    "prev": "dumbbell-hip-thrust",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-hip-thrust",
+    "name_en": "Dumbbell hip thrust",
+    "name_lt": "Klubų kėlimas su hanteliu",
+    "pattern": "hip-ext",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Upper back on the bench edge",
+      "Dumbbell on the hip crease",
+      "Chin tucked, pause 1 s at top"
+    ],
+    "alternatives": [
+      "hip-thrust",
+      "dumbbell-glute-bridge"
+    ],
+    "next": "hip-thrust",
+    "prev": "dumbbell-glute-bridge",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-glute-bridge",
+    "name_en": "Dumbbell glute bridge",
+    "name_lt": "Sėdmenų tiltelis su hanteliu",
+    "pattern": "hip-ext",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Lie on the floor, dumbbell on the hips",
+      "Heels close to hips",
+      "Squeeze 1-2 s at top"
+    ],
+    "alternatives": [
+      "glute-bridge",
+      "dumbbell-hip-thrust"
+    ],
+    "next": "dumbbell-hip-thrust",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-glute-bridge",
+    "name_en": "Band glute bridge",
+    "name_lt": "Sėdmenų tiltelis su guma",
+    "pattern": "hip-ext",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "glute-med"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Band pinned over the hips or above the knees",
+      "Knees push out against the band",
+      "Squeeze 1-2 s at top"
+    ],
+    "alternatives": [
+      "glute-bridge",
+      "single-leg-glute-bridge"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "single-leg-glute-bridge",
+    "name_en": "Single-leg glute bridge",
+    "name_lt": "Tiltelis ant vienos kojos",
+    "pattern": "hip-ext",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Hips level",
+      "Drive through heel",
+      "Slow lower"
+    ],
+    "alternatives": [
+      "glute-bridge",
+      "hip-thrust"
+    ],
+    "next": null,
+    "prev": "glute-bridge",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "glute-bridge",
+    "name_en": "Glute bridge",
+    "name_lt": "Sėdmenų tiltelis",
+    "pattern": "hip-ext",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Heels close to hips",
+      "Ribs down",
+      "Squeeze at top 1-2 s"
+    ],
+    "alternatives": [
+      "single-leg-glute-bridge",
+      "dumbbell-glute-bridge",
+      "hip-thrust"
+    ],
+    "next": "single-leg-glute-bridge",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hip-abduction-machine",
+    "name_en": "Hip abduction machine",
+    "name_lt": "Klubų atitraukimas treniruoklyje",
+    "pattern": "hip-ext",
+    "primary_muscles": [
+      "glute-med"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 7,
+    "cues": [
+      "Sit tall or lean slightly forward",
+      "Push the knees out, pause 1 s",
+      "Slow return"
+    ],
+    "alternatives": [
+      "band-glute-bridge",
+      "hip-thrust"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "leg-curl",
+    "name_en": "Leg curl (lying or seated machine)",
+    "name_lt": "Kojų lenkimas treniruoklyje",
+    "pattern": "knee-flex",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "calves"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 1,
+    "cues": [
+      "Hips pressed down",
+      "Full range",
+      "Slow eccentric"
+    ],
+    "alternatives": [
+      "nordic-curl",
+      "sliding-leg-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "nordic-curl",
+    "name_en": "Nordic hamstring curl",
+    "name_lt": "Nordinis šlaunų lenkimas",
+    "pattern": "knee-flex",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "advanced",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 2,
+    "cues": [
+      "Anchor ankles",
+      "Straight line knees to head",
+      "Lower as slow as possible, push back up with hands"
+    ],
+    "alternatives": [
+      "leg-curl",
+      "single-leg-sliding-leg-curl"
+    ],
+    "next": null,
+    "prev": "single-leg-sliding-leg-curl",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-leg-curl",
+    "name_en": "Dumbbell leg curl (lying on a bench)",
+    "name_lt": "Kojų lenkimas su hanteliu gulint",
+    "pattern": "knee-flex",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Lie face down, knees just off the bench end",
+      "Dumbbell squeezed between the feet",
+      "Curl up, lower over 3 s"
+    ],
+    "alternatives": [
+      "leg-curl",
+      "sliding-leg-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-leg-curl",
+    "name_en": "Band leg curl",
+    "name_lt": "Kojų lenkimas su guma",
+    "pattern": "knee-flex",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Anchor the band low, loop around the ankles",
+      "Lie face down, hips pressed down",
+      "Curl heels to glutes, slow return"
+    ],
+    "alternatives": [
+      "leg-curl",
+      "sliding-leg-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "sliding-leg-curl",
+    "name_en": "Sliding leg curl (towel)",
+    "name_lt": "Kojų lenkimas su rankšluosčiu",
+    "pattern": "knee-flex",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Heels on a towel on a smooth floor",
+      "Hips up",
+      "Pull heels in, slide out slowly"
+    ],
+    "alternatives": [
+      "leg-curl",
+      "nordic-curl"
+    ],
+    "next": "single-leg-sliding-leg-curl",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "single-leg-sliding-leg-curl",
+    "name_en": "Single-leg sliding leg curl",
+    "name_lt": "Kojų lenkimas su rankšluosčiu viena koja",
+    "pattern": "knee-flex",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "One heel on the towel, other leg up",
+      "Hips stay high",
+      "Slide out over 3 s"
+    ],
+    "alternatives": [
+      "sliding-leg-curl",
+      "nordic-curl"
+    ],
+    "next": "nordic-curl",
+    "prev": "sliding-leg-curl",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "leg-extension",
+    "name_en": "Leg extension",
+    "name_lt": "Kojų tiesimas treniruoklyje",
+    "pattern": "knee-ext",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 1,
+    "cues": [
+      "Knee aligned with pivot",
+      "Pause at top",
+      "Control down"
+    ],
+    "alternatives": [
+      "sissy-squat",
+      "reverse-nordic"
+    ],
+    "next": null,
+    "prev": "band-leg-extension",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "reverse-nordic",
+    "name_en": "Reverse Nordic",
+    "name_lt": "Atvirkštinis nordinis lenkimas",
+    "pattern": "knee-ext",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [
+      "hip-flexors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 2,
+    "cues": [
+      "Kneel upright on a soft surface",
+      "Hips extended, lean back as one line",
+      "Go only as far as you can return"
+    ],
+    "alternatives": [
+      "leg-extension",
+      "sissy-squat"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "sissy-squat",
+    "name_en": "Sissy squat (assisted)",
+    "name_lt": "„Sissy“ pritūpimai su atrama",
+    "pattern": "knee-ext",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 3,
+    "cues": [
+      "Hold support",
+      "Knees travel forward, hips stay extended",
+      "Partial range first"
+    ],
+    "alternatives": [
+      "leg-extension",
+      "reverse-nordic"
+    ],
+    "next": null,
+    "prev": "wall-sit",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-leg-extension",
+    "name_en": "Band leg extension",
+    "name_lt": "Kojų tiesimas su guma",
+    "pattern": "knee-ext",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Sit on a chair, band anchored behind it and looped on the ankle",
+      "Straighten the knee fully, pause 1 s",
+      "Slow return"
+    ],
+    "alternatives": [
+      "leg-extension",
+      "wall-sit"
+    ],
+    "next": "leg-extension",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "wall-sit",
+    "name_en": "Wall sit",
+    "name_lt": "Sėdėjimas prie sienos",
+    "pattern": "knee-ext",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Back flat on the wall",
+      "Thighs parallel to the floor, knees over ankles",
+      "Breathe; lower the hold height to progress"
+    ],
+    "alternatives": [
+      "sissy-squat",
+      "leg-extension"
+    ],
+    "next": "sissy-squat",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "machine-calf-raise",
+    "name_en": "Standing calf raise (machine)",
+    "name_lt": "Stovimi blauzdų kėlimai treniruoklyje",
+    "pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 1,
+    "cues": [
+      "Full stretch at the bottom",
+      "Pause 1 s at the top",
+      "No bouncing"
+    ],
+    "alternatives": [
+      "seated-calf-raise",
+      "calf-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "seated-calf-raise",
+    "name_en": "Seated calf raise",
+    "name_lt": "Sėdimi blauzdų kėlimai",
+    "pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 2,
+    "cues": [
+      "Pause in stretch",
+      "Full range"
+    ],
+    "alternatives": [
+      "machine-calf-raise",
+      "calf-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-calf-raise",
+    "name_en": "Single-leg dumbbell calf raise",
+    "name_lt": "Blauzdų kėlimai su hanteliu ant vienos kojos",
+    "pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Ball of the foot on a step, hold a wall",
+      "Dumbbell in the same-side hand",
+      "Full stretch, pause at the top"
+    ],
+    "alternatives": [
+      "single-leg-calf-raise",
+      "machine-calf-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-calf-raise",
+    "name_en": "Band calf raise",
+    "name_lt": "Blauzdų kėlimai su guma",
+    "pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Stand on the band, ends at the shoulders",
+      "Rise high, pause 1 s",
+      "Slow lowering"
+    ],
+    "alternatives": [
+      "calf-raise",
+      "single-leg-calf-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "single-leg-calf-raise",
+    "name_en": "Single-leg calf raise",
+    "name_lt": "Blauzdų kėlimai ant vienos kojos",
+    "pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Ball of the foot on a step, hold a wall",
+      "Full stretch at the bottom",
+      "Pause 1 s at the top"
+    ],
+    "alternatives": [
+      "calf-raise",
+      "dumbbell-calf-raise"
+    ],
+    "next": null,
+    "prev": "calf-raise",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "calf-raise",
+    "name_en": "Standing calf raise (bodyweight)",
+    "name_lt": "Stovimi blauzdų kėlimai",
+    "pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Full stretch at bottom on step",
+      "Pause at top",
+      "Add dumbbell/one leg to progress"
+    ],
+    "alternatives": [
+      "single-leg-calf-raise",
+      "seated-calf-raise"
+    ],
+    "next": "single-leg-calf-raise",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bench-press",
+    "name_en": "Barbell bench press",
+    "name_lt": "Štangos spaudimas gulint",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts"
+    ],
+    "equipment": [
+      "barbell",
+      "rack",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 1,
+    "cues": [
+      "Shoulder blades pinched and down",
+      "Feet planted",
+      "Bar to lower chest",
+      "Forearms vertical"
+    ],
+    "alternatives": [
+      "dumbbell-bench-press",
+      "machine-chest-press",
+      "push-up"
+    ],
+    "next": null,
+    "prev": "dumbbell-bench-press",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "incline-dumbbell-press",
+    "name_en": "Incline dumbbell press",
+    "name_lt": "Hantelių spaudimas ant pasvirusio suolo",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest",
+      "upper-chest"
+    ],
+    "secondary_muscles": [
+      "front-delts",
+      "triceps"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Bench 30°",
+      "Elbows under wrists",
+      "Full range"
+    ],
+    "alternatives": [
+      "incline-bench-press",
+      "dumbbell-bench-press",
+      "decline-push-up"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-bench-press",
+    "name_en": "Dumbbell bench press",
+    "name_lt": "Hantelių spaudimas gulint",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Deep controlled stretch",
+      "Elbows ~45° from torso",
+      "Press up and slightly in"
+    ],
+    "alternatives": [
+      "bench-press",
+      "floor-press",
+      "push-up"
+    ],
+    "next": "bench-press",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "machine-chest-press",
+    "name_en": "Machine chest press",
+    "name_lt": "Krūtinės spaudimas treniruoklyje",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 4,
+    "cues": [
+      "Handles at mid-chest",
+      "Shoulders down",
+      "Slow return"
+    ],
+    "alternatives": [
+      "bench-press",
+      "dumbbell-bench-press"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "incline-bench-press",
+    "name_en": "Incline barbell bench press",
+    "name_lt": "Štangos spaudimas ant pasvirusio suolo",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest",
+      "upper-chest"
+    ],
+    "secondary_muscles": [
+      "front-delts",
+      "triceps"
+    ],
+    "equipment": [
+      "barbell",
+      "rack",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 5,
+    "cues": [
+      "Bench at 30°",
+      "Shoulder blades pinched and down",
+      "Bar to the upper chest"
+    ],
+    "alternatives": [
+      "incline-dumbbell-press",
+      "bench-press"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "floor-press",
+    "name_en": "Dumbbell floor press",
+    "name_lt": "Hantelių spaudimas gulint ant grindų",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 6,
+    "cues": [
+      "Lie on the floor, knees bent",
+      "Upper arms touch the floor softly, pause",
+      "Press up and slightly in"
+    ],
+    "alternatives": [
+      "dumbbell-bench-press",
+      "push-up"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dips",
+    "name_en": "Parallel-bar dips",
+    "name_lt": "Atsispaudimai ant lygiagrečių",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest",
+      "triceps"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "dip-bars"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Slight forward lean for chest",
+      "Shoulders down",
+      "Go to comfortable depth"
+    ],
+    "alternatives": [
+      "assisted-dip-machine",
+      "bench-dip",
+      "close-grip-push-up"
+    ],
+    "next": null,
+    "prev": "assisted-dip-machine",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "assisted-dip-machine",
+    "name_en": "Assisted dip machine",
+    "name_lt": "Atsispaudimai ant lygiagrečių su atsvara",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest",
+      "triceps"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "assisted",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "More counterweight = easier",
+      "Slight forward lean",
+      "Shoulders down, comfortable depth"
+    ],
+    "alternatives": [
+      "dips",
+      "machine-chest-press"
+    ],
+    "next": "dips",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-chest-press",
+    "name_en": "Band chest press",
+    "name_lt": "Krūtinės spaudimas su guma",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Band around the back or anchored behind at chest height",
+      "Press forward and slightly in",
+      "Slow return, do not let the band snap back"
+    ],
+    "alternatives": [
+      "push-up",
+      "dumbbell-bench-press"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "archer-push-up",
+    "name_en": "Archer push-up",
+    "name_lt": "„Lankininko“ atsispaudimai",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "advanced",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 10,
+    "cues": [
+      "Very wide hands",
+      "Shift over one arm, the other stays straight",
+      "Body in one line"
+    ],
+    "alternatives": [
+      "decline-push-up",
+      "push-up"
+    ],
+    "next": null,
+    "prev": "decline-push-up",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "decline-push-up",
+    "name_en": "Feet-elevated push-up",
+    "name_lt": "Atsispaudimai kojas pasikėlus",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest",
+      "upper-chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 11,
+    "cues": [
+      "Feet on chair",
+      "No sagging hips"
+    ],
+    "alternatives": [
+      "push-up",
+      "incline-dumbbell-press"
+    ],
+    "next": "archer-push-up",
+    "prev": "push-up",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "push-up",
+    "name_en": "Push-up",
+    "name_lt": "Atsispaudimai",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 12,
+    "cues": [
+      "Body straight line",
+      "Hands slightly wider than shoulders",
+      "Chest to fist height",
+      "Progress: tempo, deficit, feet elevated"
+    ],
+    "alternatives": [
+      "knee-push-up",
+      "decline-push-up",
+      "dumbbell-bench-press"
+    ],
+    "next": "decline-push-up",
+    "prev": "knee-push-up",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "knee-push-up",
+    "name_en": "Knee push-up",
+    "name_lt": "Atsispaudimai nuo kelių",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 13,
+    "cues": [
+      "Straight line knees to head",
+      "Chest to fist height",
+      "Progress to full push-ups"
+    ],
+    "alternatives": [
+      "push-up",
+      "incline-push-up"
+    ],
+    "next": "push-up",
+    "prev": "incline-push-up",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "incline-push-up",
+    "name_en": "Incline push-up (hands on a table or bench)",
+    "name_lt": "Atsispaudimai nuo pakylos",
+    "pattern": "h-push",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "front-delts"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 14,
+    "cues": [
+      "Hands on a sturdy table, counter or bench",
+      "Body in one line",
+      "Lower surface = harder"
+    ],
+    "alternatives": [
+      "knee-push-up",
+      "push-up"
+    ],
+    "next": "knee-push-up",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "overhead-press",
+    "name_en": "Standing barbell overhead press",
+    "name_lt": "Štangos spaudimas virš galvos stovint",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts",
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "upper-chest",
+      "abs"
+    ],
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 1,
+    "cues": [
+      "Squeeze glutes",
+      "Bar path close to face",
+      "Head through at top"
+    ],
+    "alternatives": [
+      "dumbbell-shoulder-press",
+      "machine-shoulder-press",
+      "pike-push-up"
+    ],
+    "next": null,
+    "prev": "dumbbell-shoulder-press",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-shoulder-press",
+    "name_en": "Seated dumbbell shoulder press",
+    "name_lt": "Hantelių spaudimas virš galvos sėdint",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts",
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Back supported",
+      "Elbows slightly forward",
+      "Don't clash dumbbells"
+    ],
+    "alternatives": [
+      "overhead-press",
+      "standing-dumbbell-press"
+    ],
+    "next": "overhead-press",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "machine-shoulder-press",
+    "name_en": "Machine shoulder press",
+    "name_lt": "Spaudimas virš galvos treniruoklyje",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts",
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 3,
+    "cues": [
+      "Handles at shoulder height",
+      "Back on the pad",
+      "Press up, slow return"
+    ],
+    "alternatives": [
+      "dumbbell-shoulder-press",
+      "overhead-press"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "arnold-press",
+    "name_en": "Arnold press",
+    "name_lt": "Arnoldo spaudimas",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts",
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 4,
+    "cues": [
+      "Start palms facing you at chin height",
+      "Rotate palms out as you press",
+      "Reverse on the way down"
+    ],
+    "alternatives": [
+      "dumbbell-shoulder-press",
+      "standing-dumbbell-press"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "standing-dumbbell-press",
+    "name_en": "Standing dumbbell shoulder press",
+    "name_lt": "Hantelių spaudimas virš galvos stovint",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts",
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "abs"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 5,
+    "cues": [
+      "Squeeze glutes, ribs down",
+      "Dumbbells start at the shoulders",
+      "Press straight up"
+    ],
+    "alternatives": [
+      "dumbbell-shoulder-press",
+      "pike-push-up"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-overhead-press",
+    "name_en": "Band overhead press",
+    "name_lt": "Spaudimas virš galvos su guma",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts",
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Stand on the band, handles at the shoulders",
+      "Ribs down, press straight up",
+      "Slow return"
+    ],
+    "alternatives": [
+      "standing-dumbbell-press",
+      "pike-push-up"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "pike-push-up",
+    "name_en": "Pike push-up",
+    "name_lt": "„Pike“ atsispaudimai",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "upper-chest"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Hips high, inverted V",
+      "Head to a point ahead of hands",
+      "Feet on box to progress"
+    ],
+    "alternatives": [
+      "standing-dumbbell-press",
+      "elevated-pike-push-up"
+    ],
+    "next": "elevated-pike-push-up",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "elevated-pike-push-up",
+    "name_en": "Feet-elevated pike push-up",
+    "name_lt": "„Pike“ atsispaudimai kojas pasikėlus",
+    "pattern": "v-push",
+    "primary_muscles": [
+      "front-delts",
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "advanced",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Feet on a chair, hips stacked over shoulders",
+      "Head to a point ahead of the hands",
+      "Elbows at about 45°"
+    ],
+    "alternatives": [
+      "pike-push-up",
+      "overhead-press"
+    ],
+    "next": null,
+    "prev": "pike-push-up",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cable-fly",
+    "name_en": "Cable fly",
+    "name_lt": "Krūtinės suvedimas su lynais",
+    "pattern": "chest-iso",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 1,
+    "cues": [
+      "Slight elbow bend, fixed",
+      "Hug a big tree",
+      "Stretch under control"
+    ],
+    "alternatives": [
+      "machine-fly",
+      "dumbbell-fly"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "machine-fly",
+    "name_en": "Machine fly (pec deck)",
+    "name_lt": "Krūtinės suvedimas treniruoklyje",
+    "pattern": "chest-iso",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 2,
+    "cues": [
+      "Handles at chest height",
+      "Shoulders down",
+      "Squeeze 1 s, slow return"
+    ],
+    "alternatives": [
+      "cable-fly",
+      "dumbbell-fly"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-fly",
+    "name_en": "Dumbbell fly",
+    "name_lt": "Hantelių atvedimai gulint",
+    "pattern": "chest-iso",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Slight elbow bend, fixed",
+      "Lower until a stretch in the chest",
+      "Light weight"
+    ],
+    "alternatives": [
+      "cable-fly",
+      "dumbbell-floor-fly"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-floor-fly",
+    "name_en": "Dumbbell floor fly",
+    "name_lt": "Hantelių atvedimai gulint ant grindų",
+    "pattern": "chest-iso",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 4,
+    "cues": [
+      "Lie on the floor",
+      "Elbows touch the floor softly",
+      "Squeeze the chest to bring them up"
+    ],
+    "alternatives": [
+      "dumbbell-fly",
+      "floor-press"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-chest-fly",
+    "name_en": "Band chest fly",
+    "name_lt": "Krūtinės suvedimas su guma",
+    "pattern": "chest-iso",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Anchor behind at chest height",
+      "Arms wide, slight elbow bend",
+      "Bring hands together"
+    ],
+    "alternatives": [
+      "cable-fly",
+      "band-chest-press"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "barbell-row",
+    "name_en": "Barbell bent-over row",
+    "name_lt": "Štangos trauka pasilenkus",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts",
+      "lower-back"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 1,
+    "cues": [
+      "Hinge ~45°",
+      "Pull to lower ribs",
+      "No torso swing"
+    ],
+    "alternatives": [
+      "chest-supported-row",
+      "dumbbell-row",
+      "seated-cable-row"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "chest-supported-row",
+    "name_en": "Chest-supported dumbbell row",
+    "name_lt": "Hantelių trauka gulint ant pasvirusio suolo",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Chest on an incline bench",
+      "Pull elbows back towards the hips",
+      "Squeeze shoulder blades, slow lowering"
+    ],
+    "alternatives": [
+      "barbell-row",
+      "seated-cable-row",
+      "dumbbell-row"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "seated-cable-row",
+    "name_en": "Seated cable row",
+    "name_lt": "Horizontali trauka sėdint",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 3,
+    "cues": [
+      "Chest tall",
+      "Squeeze shoulder blades",
+      "Slow return"
+    ],
+    "alternatives": [
+      "machine-row",
+      "dumbbell-row",
+      "band-row"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-row",
+    "name_en": "One-arm dumbbell row",
+    "name_lt": "Hantelio trauka viena ranka",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "lats",
+      "mid-back"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 4,
+    "cues": [
+      "Hand on a bench or chair, back flat",
+      "Pull elbow to hip",
+      "Stretch at bottom"
+    ],
+    "alternatives": [
+      "chest-supported-row",
+      "barbell-row",
+      "inverted-row"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "machine-row",
+    "name_en": "Machine row",
+    "name_lt": "Trauka treniruoklyje sėdint",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 5,
+    "cues": [
+      "Chest on the pad",
+      "Lead with the elbows",
+      "Pause with shoulder blades squeezed"
+    ],
+    "alternatives": [
+      "seated-cable-row",
+      "chest-supported-row"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-row",
+    "name_en": "Band row",
+    "name_lt": "Trauka su guma",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Anchor at chest height",
+      "Elbows back"
+    ],
+    "alternatives": [
+      "seated-cable-row",
+      "inverted-row"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "inverted-row",
+    "name_en": "Inverted row (sturdy table or bar)",
+    "name_lt": "Atvirkštinė trauka (po stalu / skersiniu)",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts",
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Sturdy table edge or low bar; test it first",
+      "Body rigid",
+      "Chest to the edge",
+      "Feet further forward = harder"
+    ],
+    "alternatives": [
+      "dumbbell-row",
+      "band-row",
+      "towel-door-row"
+    ],
+    "next": "feet-elevated-inverted-row",
+    "prev": "towel-door-row",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "feet-elevated-inverted-row",
+    "name_en": "Feet-elevated inverted row",
+    "name_lt": "Atvirkštinė trauka kojas pasikėlus",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts",
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Heels on a chair",
+      "Body in one line",
+      "Pause 1 s at the top"
+    ],
+    "alternatives": [
+      "inverted-row",
+      "barbell-row"
+    ],
+    "next": null,
+    "prev": "inverted-row",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "towel-door-row",
+    "name_en": "Towel door row",
+    "name_lt": "Trauka su rankšluosčiu per duris",
+    "pattern": "h-pull",
+    "primary_muscles": [
+      "mid-back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Towel around both handles of a closed, solid door",
+      "Feet near the door, lean back",
+      "Pull the chest to the door, elbows back"
+    ],
+    "alternatives": [
+      "inverted-row",
+      "band-row"
+    ],
+    "next": "inverted-row",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "pull-up",
+    "name_en": "Pull-up",
+    "name_lt": "Prisitraukimai",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "rear-delts",
+      "mid-back"
+    ],
+    "equipment": [
+      "pullup-bar"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 1,
+    "cues": [
+      "Dead hang start",
+      "Drive elbows down to ribs",
+      "Chin over bar",
+      "Use band/negatives to build up"
+    ],
+    "alternatives": [
+      "lat-pulldown",
+      "band-assisted-pull-up",
+      "chin-up"
+    ],
+    "next": null,
+    "prev": "band-assisted-pull-up",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "lat-pulldown",
+    "name_en": "Lat pulldown",
+    "name_lt": "Viršutinio bloko trauka",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "mid-back"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 2,
+    "cues": [
+      "Thighs locked",
+      "Pull to upper chest",
+      "Don't swing"
+    ],
+    "alternatives": [
+      "pull-up",
+      "close-grip-pulldown",
+      "band-lat-pulldown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "chin-up",
+    "name_en": "Chin-up",
+    "name_lt": "Prisitraukimai atvirkščiu suėmimu",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "mid-back"
+    ],
+    "equipment": [
+      "pullup-bar"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 3,
+    "cues": [
+      "Shoulder-width underhand grip",
+      "Full range"
+    ],
+    "alternatives": [
+      "pull-up",
+      "lat-pulldown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "close-grip-pulldown",
+    "name_en": "Close-grip pulldown",
+    "name_lt": "Viršutinio bloko trauka siauru suėmimu",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "mid-back"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 4,
+    "cues": [
+      "Neutral close grip handle",
+      "Chest up, pull to the upper chest",
+      "Full stretch at the top"
+    ],
+    "alternatives": [
+      "lat-pulldown",
+      "chin-up"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "assisted-pull-up-machine",
+    "name_en": "Assisted pull-up machine",
+    "name_lt": "Prisitraukimai su atsvara",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "mid-back"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "assisted",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "More counterweight = easier",
+      "Drive elbows down to ribs",
+      "Chin over the bar"
+    ],
+    "alternatives": [
+      "pull-up",
+      "lat-pulldown"
+    ],
+    "next": "pull-up",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-assisted-pull-up",
+    "name_en": "Band-assisted pull-up",
+    "name_lt": "Prisitraukimai su guma",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "mid-back"
+    ],
+    "equipment": [
+      "pullup-bar",
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "assisted",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Band looped on the bar, under a knee or foot",
+      "Thicker band = easier",
+      "Chin over the bar, slow lowering"
+    ],
+    "alternatives": [
+      "pull-up",
+      "negative-pull-up",
+      "lat-pulldown"
+    ],
+    "next": "pull-up",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "negative-pull-up",
+    "name_en": "Negative pull-up",
+    "name_lt": "Negatyvūs prisitraukimai",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "mid-back"
+    ],
+    "equipment": [
+      "pullup-bar"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Jump or step to the top position",
+      "Lower over 3-5 s",
+      "Reset and repeat"
+    ],
+    "alternatives": [
+      "band-assisted-pull-up",
+      "pull-up"
+    ],
+    "next": "pull-up",
+    "prev": "flexed-arm-hang",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "flexed-arm-hang",
+    "name_en": "Flexed-arm hang",
+    "name_lt": "Kabėjimas sulenktomis rankomis",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "pullup-bar"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Step up to chin over the bar",
+      "Hold with shoulders down",
+      "Lower slowly when you fail"
+    ],
+    "alternatives": [
+      "negative-pull-up",
+      "band-assisted-pull-up"
+    ],
+    "next": "negative-pull-up",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-pullover",
+    "name_en": "Dumbbell pullover (bench)",
+    "name_lt": "Hantelio perkėlimas už galvos gulint ant suolo",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "chest",
+      "triceps"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 9,
+    "cues": [
+      "Upper back across the bench",
+      "Slight elbow bend, fixed",
+      "Lower behind the head to a lat stretch",
+      "Pull back over the chest with the lats"
+    ],
+    "alternatives": [
+      "lat-pulldown",
+      "dumbbell-floor-pullover"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-lat-pulldown",
+    "name_en": "Band lat pulldown",
+    "name_lt": "Trauka žemyn su guma",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 10,
+    "cues": [
+      "Anchor high (door anchor)",
+      "Kneel or sit",
+      "Elbows to ribs"
+    ],
+    "alternatives": [
+      "lat-pulldown",
+      "band-straight-arm-pulldown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-straight-arm-pulldown",
+    "name_en": "Band straight-arm pulldown",
+    "name_lt": "Trauka žemyn tiesiomis rankomis su guma",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "rear-delts",
+      "abs"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 11,
+    "cues": [
+      "Anchor high, step back, slight hinge",
+      "Arms straight",
+      "Sweep hands to the thighs"
+    ],
+    "alternatives": [
+      "band-lat-pulldown",
+      "dumbbell-pullover"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-floor-pullover",
+    "name_en": "Dumbbell floor pullover",
+    "name_lt": "Hantelio perkėlimas už galvos gulint ant grindų",
+    "pattern": "v-pull",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "chest",
+      "triceps"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 12,
+    "cues": [
+      "Lie on the floor, knees bent",
+      "Arms long, lower behind the head to the floor",
+      "Pull back over the chest with the lats"
+    ],
+    "alternatives": [
+      "dumbbell-pullover",
+      "band-lat-pulldown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "lateral-raise",
+    "name_en": "Dumbbell lateral raise",
+    "name_lt": "Hantelių kėlimas į šonus",
+    "pattern": "side-delt",
+    "primary_muscles": [
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "traps"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 1,
+    "cues": [
+      "Lead with elbows",
+      "Raise to shoulder height",
+      "Light weight, strict form"
+    ],
+    "alternatives": [
+      "cable-lateral-raise",
+      "band-lateral-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cable-lateral-raise",
+    "name_en": "Cable lateral raise",
+    "name_lt": "Kėlimas į šonus su lynu",
+    "pattern": "side-delt",
+    "primary_muscles": [
+      "side-delts"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 5,
+    "rank": 2,
+    "cues": [
+      "Cable behind body",
+      "Constant tension"
+    ],
+    "alternatives": [
+      "lateral-raise",
+      "machine-lateral-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "machine-lateral-raise",
+    "name_en": "Machine lateral raise",
+    "name_lt": "Kėlimas į šonus treniruoklyje",
+    "pattern": "side-delt",
+    "primary_muscles": [
+      "side-delts"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 3,
+    "cues": [
+      "Pads on the outside of the elbows",
+      "Raise to shoulder height",
+      "Slow return"
+    ],
+    "alternatives": [
+      "lateral-raise",
+      "cable-lateral-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-lateral-raise",
+    "name_en": "Band lateral raise",
+    "name_lt": "Kėlimas į šonus su guma",
+    "pattern": "side-delt",
+    "primary_muscles": [
+      "side-delts"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Stand on band",
+      "Slight lean",
+      "Control down"
+    ],
+    "alternatives": [
+      "lateral-raise",
+      "isometric-lateral-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "isometric-lateral-raise",
+    "name_en": "Doorway lateral raise hold (isometric)",
+    "name_lt": "Statinis rankų kėlimas į šonus durų angoje",
+    "pattern": "side-delt",
+    "primary_muscles": [
+      "side-delts"
+    ],
+    "secondary_muscles": [
+      "traps"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Stand in a door frame, backs of the wrists against it",
+      "Push out as if raising the arms",
+      "Hold 20-45 s at hard effort, breathe"
+    ],
+    "alternatives": [
+      "band-lateral-raise",
+      "lateral-raise"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "face-pull",
+    "name_en": "Face pull",
+    "name_lt": "Trauka į veidą",
+    "pattern": "rear-delt",
+    "primary_muscles": [
+      "rear-delts",
+      "mid-back"
+    ],
+    "secondary_muscles": [
+      "rotator-cuff",
+      "traps"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 1,
+    "cues": [
+      "Rope at face height",
+      "Pull apart to ears",
+      "Thumbs back"
+    ],
+    "alternatives": [
+      "band-face-pull",
+      "reverse-pec-deck",
+      "reverse-fly"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "reverse-fly",
+    "name_en": "Dumbbell reverse fly",
+    "name_lt": "Hantelių atvedimai pasilenkus",
+    "pattern": "rear-delt",
+    "primary_muscles": [
+      "rear-delts"
+    ],
+    "secondary_muscles": [
+      "mid-back"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Hinge forward",
+      "Lead with pinkies",
+      "Light weight"
+    ],
+    "alternatives": [
+      "face-pull",
+      "band-pull-apart"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "reverse-pec-deck",
+    "name_en": "Reverse pec deck",
+    "name_lt": "Atvirkštiniai atvedimai treniruoklyje",
+    "pattern": "rear-delt",
+    "primary_muscles": [
+      "rear-delts"
+    ],
+    "secondary_muscles": [
+      "mid-back"
+    ],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 3,
+    "cues": [
+      "Chest on the pad",
+      "Arms long, slight elbow bend",
+      "Sweep wide, pause 1 s"
+    ],
+    "alternatives": [
+      "face-pull",
+      "reverse-fly"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-face-pull",
+    "name_en": "Band face pull",
+    "name_lt": "Trauka į veidą su guma",
+    "pattern": "rear-delt",
+    "primary_muscles": [
+      "rear-delts",
+      "mid-back"
+    ],
+    "secondary_muscles": [
+      "rotator-cuff"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Anchor at face height",
+      "Pull apart towards the ears",
+      "Thumbs back"
+    ],
+    "alternatives": [
+      "face-pull",
+      "band-pull-apart"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-pull-apart",
+    "name_en": "Band pull-apart",
+    "name_lt": "Gumos tempimas į šonus",
+    "pattern": "rear-delt",
+    "primary_muscles": [
+      "rear-delts",
+      "mid-back"
+    ],
+    "secondary_muscles": [
+      "rotator-cuff"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Arms straight",
+      "Squeeze shoulder blades"
+    ],
+    "alternatives": [
+      "band-face-pull",
+      "reverse-fly"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "prone-t-raise",
+    "name_en": "Prone T-raise",
+    "name_lt": "Rankų kėlimas į šonus gulint ant pilvo",
+    "pattern": "rear-delt",
+    "primary_muscles": [
+      "rear-delts"
+    ],
+    "secondary_muscles": [
+      "mid-back",
+      "traps"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Lie face down, arms out to the sides",
+      "Thumbs up, lift the arms",
+      "Pause 2 s at the top"
+    ],
+    "alternatives": [
+      "reverse-fly",
+      "reverse-snow-angel"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "reverse-snow-angel",
+    "name_en": "Reverse snow angel",
+    "name_lt": "Atvirkštinis „sniego angelas“",
+    "pattern": "rear-delt",
+    "primary_muscles": [
+      "rear-delts"
+    ],
+    "secondary_muscles": [
+      "mid-back",
+      "traps"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Lie face down, hands at the hips, palms down",
+      "Lift the arms and sweep them overhead",
+      "Keep them off the floor the whole way"
+    ],
+    "alternatives": [
+      "prone-t-raise",
+      "band-pull-apart"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "barbell-curl",
+    "name_en": "Barbell curl",
+    "name_lt": "Bicepso lenkimas su štanga",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 1,
+    "cues": [
+      "No hip swing",
+      "Full range"
+    ],
+    "alternatives": [
+      "dumbbell-curl",
+      "cable-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-curl",
+    "name_en": "Dumbbell biceps curl",
+    "name_lt": "Bicepso lenkimas su hanteliais",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Elbows still",
+      "Supinate at top",
+      "Slow down"
+    ],
+    "alternatives": [
+      "barbell-curl",
+      "band-curl",
+      "hammer-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "incline-dumbbell-curl",
+    "name_en": "Incline dumbbell curl",
+    "name_lt": "Bicepso lenkimas sėdint ant pasvirusio suolo",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Bench at 45-60°, arms hang behind the body",
+      "Elbows still",
+      "Slow lowering"
+    ],
+    "alternatives": [
+      "dumbbell-curl",
+      "cable-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cable-curl",
+    "name_en": "Cable curl",
+    "name_lt": "Bicepso lenkimas su lynu",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 4,
+    "cues": [
+      "Low pulley, straight or EZ handle",
+      "Elbows pinned",
+      "Squeeze at the top"
+    ],
+    "alternatives": [
+      "barbell-curl",
+      "dumbbell-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hammer-curl",
+    "name_en": "Hammer curl",
+    "name_lt": "„Plaktuko“ lenkimas",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "brachialis",
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 5,
+    "cues": [
+      "Neutral grip",
+      "Elbows pinned"
+    ],
+    "alternatives": [
+      "dumbbell-curl",
+      "band-hammer-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-curl",
+    "name_en": "Band curl",
+    "name_lt": "Bicepso lenkimas su guma",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Stand on band",
+      "Elbows still"
+    ],
+    "alternatives": [
+      "dumbbell-curl",
+      "band-hammer-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-hammer-curl",
+    "name_en": "Band hammer curl",
+    "name_lt": "„Plaktuko“ lenkimas su guma",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "brachialis",
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Stand on the band, palms facing in",
+      "Elbows pinned",
+      "Slow lowering"
+    ],
+    "alternatives": [
+      "hammer-curl",
+      "band-curl"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-biceps-curl",
+    "name_en": "Bodyweight biceps curl (under a table)",
+    "name_lt": "Bicepso lenkimas savo svoriu po stalu",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms",
+      "mid-back"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Underhand grip on a sturdy table edge or low bar",
+      "Body rigid, elbows stay forward",
+      "Curl the forehead to the hands; walk the feet in to make it easier"
+    ],
+    "alternatives": [
+      "isometric-towel-curl",
+      "band-curl"
+    ],
+    "next": null,
+    "prev": "isometric-towel-curl",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "isometric-towel-curl",
+    "name_en": "Towel curl hold (isometric)",
+    "name_lt": "Statinis bicepso lenkimas su rankšluosčiu",
+    "pattern": "biceps",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Stand on the middle of a towel, ends in the hands",
+      "Elbows at 90°, pull up hard",
+      "Hold 20-45 s, breathe"
+    ],
+    "alternatives": [
+      "bodyweight-biceps-curl",
+      "band-curl"
+    ],
+    "next": "bodyweight-biceps-curl",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "triceps-pushdown",
+    "name_en": "Cable triceps pushdown",
+    "name_lt": "Tricepso tiesimas su lynu",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 1,
+    "cues": [
+      "Elbows pinned",
+      "Full lockout"
+    ],
+    "alternatives": [
+      "overhead-triceps-extension",
+      "band-triceps-pushdown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "overhead-triceps-extension",
+    "name_en": "Overhead dumbbell triceps extension",
+    "name_lt": "Tricepso tiesimas virš galvos",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Elbows forward and narrow",
+      "Deep stretch behind head"
+    ],
+    "alternatives": [
+      "triceps-pushdown",
+      "skull-crusher"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "skull-crusher",
+    "name_en": "EZ-bar skull crusher",
+    "name_lt": "Tricepso tiesimas gulint su štanga",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 3,
+    "cues": [
+      "Lower the bar to the forehead or just behind",
+      "Upper arms angled slightly back",
+      "Elbows stay narrow"
+    ],
+    "alternatives": [
+      "overhead-triceps-extension",
+      "triceps-pushdown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "close-grip-bench-press",
+    "name_en": "Close-grip bench press",
+    "name_lt": "Štangos spaudimas siauru suėmimu",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps",
+      "chest"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "barbell",
+      "rack",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 4,
+    "cues": [
+      "Hands shoulder-width",
+      "Elbows tucked",
+      "Bar to the lower chest"
+    ],
+    "alternatives": [
+      "skull-crusher",
+      "dips"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cable-overhead-triceps-extension",
+    "name_en": "Cable overhead triceps extension",
+    "name_lt": "Tricepso tiesimas virš galvos su lynu",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 5,
+    "cues": [
+      "Face away from the pulley, rope behind the head",
+      "Elbows forward and narrow",
+      "Full stretch, full lockout"
+    ],
+    "alternatives": [
+      "overhead-triceps-extension",
+      "triceps-pushdown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dumbbell-kickback",
+    "name_en": "Dumbbell triceps kickback",
+    "name_lt": "Tricepso tiesimas pasilenkus su hanteliu",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 6,
+    "cues": [
+      "Hinge forward, upper arm along the body",
+      "Straighten the elbow fully",
+      "Only the forearm moves"
+    ],
+    "alternatives": [
+      "overhead-triceps-extension",
+      "band-triceps-pushdown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-triceps-pushdown",
+    "name_en": "Band triceps pushdown",
+    "name_lt": "Tricepso tiesimas su guma",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Anchor band high",
+      "Elbows at sides"
+    ],
+    "alternatives": [
+      "triceps-pushdown",
+      "band-overhead-triceps-extension"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-overhead-triceps-extension",
+    "name_en": "Band overhead triceps extension",
+    "name_lt": "Tricepso tiesimas virš galvos su guma",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Band under the back foot, hands behind the head",
+      "Elbows forward and narrow",
+      "Press up to full lockout"
+    ],
+    "alternatives": [
+      "overhead-triceps-extension",
+      "band-triceps-pushdown"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "close-grip-push-up",
+    "name_en": "Close-grip (diamond) push-up",
+    "name_lt": "Siauri atsispaudimai",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps",
+      "chest"
+    ],
+    "secondary_muscles": [
+      "front-delts"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Hands under shoulders",
+      "Elbows brush ribs"
+    ],
+    "alternatives": [
+      "bench-dip",
+      "push-up"
+    ],
+    "next": null,
+    "prev": "bench-dip",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bench-dip",
+    "name_en": "Bench dip (chair or bench)",
+    "name_lt": "Atsispaudimai nuo kėdės atgal",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [
+      "front-delts",
+      "chest"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 10,
+    "cues": [
+      "Hands on chair edge",
+      "Elbows back, not out",
+      "Stop at 90°"
+    ],
+    "alternatives": [
+      "dips",
+      "close-grip-push-up"
+    ],
+    "next": "close-grip-push-up",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bodyweight-triceps-extension",
+    "name_en": "Bodyweight triceps extension (table edge)",
+    "name_lt": "Tricepso tiesimas savo svoriu nuo stalo",
+    "pattern": "triceps",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 11,
+    "cues": [
+      "Hands on a sturdy table edge, body straight",
+      "Bend the elbows, forehead to the hands",
+      "Press back by straightening the elbows; lower surface = harder"
+    ],
+    "alternatives": [
+      "close-grip-push-up",
+      "overhead-triceps-extension"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "plank",
+    "name_en": "Plank",
+    "name_lt": "Lenta",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "front-delts",
+      "glutes"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 1,
+    "cues": [
+      "Elbows under shoulders",
+      "Squeeze glutes",
+      "Ribs down",
+      "Breathe"
+    ],
+    "alternatives": [
+      "dead-bug",
+      "side-plank"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "side-plank",
+    "name_en": "Side plank",
+    "name_lt": "Šoninė lenta",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "obliques"
+    ],
+    "secondary_muscles": [
+      "abs",
+      "glute-med"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 2,
+    "cues": [
+      "Straight line",
+      "Hips up"
+    ],
+    "alternatives": [
+      "plank",
+      "pallof-press",
+      "suitcase-carry"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hollow-body-hold",
+    "name_en": "Hollow body hold",
+    "name_lt": "„Valties“ išlaikymas",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "hip-flexors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 3,
+    "cues": [
+      "Lower back pressed into the floor",
+      "Arms and legs long, low",
+      "Bend the knees to make it easier"
+    ],
+    "alternatives": [
+      "dead-bug",
+      "plank"
+    ],
+    "next": null,
+    "prev": "dead-bug",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dead-bug",
+    "name_en": "Dead bug",
+    "name_lt": "„Negyvas vabalas“",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "hip-flexors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Lower back pressed down",
+      "Opposite arm/leg slowly",
+      "Exhale on reach"
+    ],
+    "alternatives": [
+      "plank",
+      "hollow-body-hold"
+    ],
+    "next": "hollow-body-hold",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "pallof-press",
+    "name_en": "Band Pallof press",
+    "name_lt": "Pallof spaudimas su guma",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "obliques",
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Band at chest height sideways",
+      "Press out, resist rotation",
+      "Hold 2 s"
+    ],
+    "alternatives": [
+      "cable-pallof-press",
+      "side-plank"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cable-pallof-press",
+    "name_en": "Cable Pallof press",
+    "name_lt": "Pallof spaudimas su lynu",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "obliques",
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 5,
+    "rank": 6,
+    "cues": [
+      "Cable at chest height, stand side-on",
+      "Press out, resist rotation",
+      "Hold 2 s"
+    ],
+    "alternatives": [
+      "pallof-press",
+      "side-plank"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "bird-dog",
+    "name_en": "Bird dog",
+    "name_lt": "„Paukštis–šuo“",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "glutes",
+      "lower-back"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Hands under shoulders, knees under hips",
+      "Reach opposite arm and leg long",
+      "Hips stay level, pause 2 s"
+    ],
+    "alternatives": [
+      "dead-bug",
+      "plank"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "barbell-rollout",
+    "name_en": "Barbell rollout (or ab wheel)",
+    "name_lt": "Štangos ridenimas (arba pilvo ratukas)",
+    "pattern": "core-brace",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "lats",
+      "front-delts"
+    ],
+    "equipment": [
+      "barbell"
+    ],
+    "level": "advanced",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2.5,
+    "rank": 8,
+    "cues": [
+      "Barbell with round plates, or an ab wheel",
+      "Start from the knees",
+      "Hips stay extended",
+      "Don't arch lower back"
+    ],
+    "alternatives": [
+      "plank",
+      "hollow-body-hold"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cable-crunch",
+    "name_en": "Kneeling cable crunch",
+    "name_lt": "Pilvo presas su lynu klūpant",
+    "pattern": "core-flex",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 5,
+    "rank": 1,
+    "cues": [
+      "Rope by the head, kneel",
+      "Curl ribs to hips, hips stay still",
+      "Pause 1 s"
+    ],
+    "alternatives": [
+      "band-crunch",
+      "crunch"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hanging-knee-raise",
+    "name_en": "Hanging knee raise",
+    "name_lt": "Kelių kėlimas kabant",
+    "pattern": "core-flex",
+    "primary_muscles": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "pullup-bar"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 2,
+    "cues": [
+      "No swinging",
+      "Curl the pelvis up, knees to chest",
+      "Slow lowering"
+    ],
+    "alternatives": [
+      "reverse-crunch",
+      "hanging-leg-raise"
+    ],
+    "next": "hanging-leg-raise",
+    "prev": "lying-leg-raise",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hanging-leg-raise",
+    "name_en": "Hanging leg raise",
+    "name_lt": "Tiesių kojų kėlimas kabant",
+    "pattern": "core-flex",
+    "primary_muscles": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondary_muscles": [
+      "forearms",
+      "obliques"
+    ],
+    "equipment": [
+      "pullup-bar"
+    ],
+    "level": "advanced",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 3,
+    "cues": [
+      "Legs straight",
+      "Curl the pelvis up, not just the legs",
+      "No swinging"
+    ],
+    "alternatives": [
+      "hanging-knee-raise",
+      "lying-leg-raise"
+    ],
+    "next": null,
+    "prev": "hanging-knee-raise",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-crunch",
+    "name_en": "Kneeling band crunch",
+    "name_lt": "Pilvo presas su guma klūpant",
+    "pattern": "core-flex",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Band anchored high, ends by the head",
+      "Kneel, curl ribs to hips",
+      "Slow return"
+    ],
+    "alternatives": [
+      "cable-crunch",
+      "crunch"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "reverse-crunch",
+    "name_en": "Reverse crunch",
+    "name_lt": "Atvirkštiniai pilvo presai",
+    "pattern": "core-flex",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "hip-flexors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Roll pelvis toward ribs",
+      "Slow down"
+    ],
+    "alternatives": [
+      "lying-leg-raise",
+      "hanging-knee-raise"
+    ],
+    "next": "lying-leg-raise",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "lying-leg-raise",
+    "name_en": "Lying leg raise",
+    "name_lt": "Kojų kėlimas gulint",
+    "pattern": "core-flex",
+    "primary_muscles": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Hands under the hips, lower back pressed down",
+      "Lower the legs only as far as the back stays down",
+      "Slow lowering"
+    ],
+    "alternatives": [
+      "reverse-crunch",
+      "hanging-knee-raise"
+    ],
+    "next": "hanging-knee-raise",
+    "prev": "reverse-crunch",
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "crunch",
+    "name_en": "Crunch",
+    "name_lt": "Pilvo presas",
+    "pattern": "core-flex",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Knees bent, hands by the temples",
+      "Curl ribs towards hips",
+      "Exhale at the top"
+    ],
+    "alternatives": [
+      "reverse-crunch",
+      "cable-crunch"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "farmer-carry",
+    "name_en": "Farmer's carry",
+    "name_lt": "Ūkininko nešimas",
+    "pattern": "carry",
+    "primary_muscles": [
+      "forearms",
+      "traps"
+    ],
+    "secondary_muscles": [
+      "abs",
+      "glutes"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "seconds",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 1,
+    "cues": [
+      "Tall posture",
+      "Short quick steps",
+      "Grip hard"
+    ],
+    "alternatives": [
+      "suitcase-carry",
+      "shrug"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "suitcase-carry",
+    "name_en": "Suitcase carry (one hand)",
+    "name_lt": "Lagamino nešimas (viena ranka)",
+    "pattern": "carry",
+    "primary_muscles": [
+      "obliques",
+      "abs"
+    ],
+    "secondary_muscles": [
+      "forearms",
+      "traps"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "measure": "seconds",
+    "load": "external",
+    "unilateral": true,
+    "step_kg": 2,
+    "rank": 2,
+    "cues": [
+      "Don't lean",
+      "Ribs down"
+    ],
+    "alternatives": [
+      "farmer-carry",
+      "side-plank"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "shrug",
+    "name_en": "Dumbbell shrug",
+    "name_lt": "Pečių kilnojimas su hanteliais",
+    "pattern": "carry",
+    "primary_muscles": [
+      "traps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "measure": "reps",
+    "load": "external",
+    "unilateral": false,
+    "step_kg": 2,
+    "rank": 3,
+    "cues": [
+      "Straight up",
+      "Pause at top"
+    ],
+    "alternatives": [
+      "farmer-carry"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "brisk-walk",
+    "name_en": "Brisk walk / incline walk",
+    "name_lt": "Spartus ėjimas / ėjimas į kalną",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 1,
+    "cues": [
+      "Aim ~100+ steps/min",
+      "Can talk but not sing",
+      "Good base for 8–10k steps/day"
+    ],
+    "alternatives": [
+      "cycling",
+      "stair-climb"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cycling",
+    "name_en": "Cycling / stationary bike",
+    "name_lt": "Dviratis / veloergometras",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 2,
+    "cues": [
+      "Saddle height: slight knee bend at bottom",
+      "Low impact; good on leg-recovery days"
+    ],
+    "alternatives": [
+      "brisk-walk",
+      "rowing-machine"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "rowing-machine",
+    "name_en": "Rowing machine",
+    "name_lt": "Irklavimo treniruoklis",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 3,
+    "cues": [
+      "Legs-body-arms, then reverse",
+      "Don't yank with arms"
+    ],
+    "alternatives": [
+      "cycling",
+      "running"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "running",
+    "name_en": "Running (easy / intervals)",
+    "name_lt": "Bėgimas (lengvas / intervalai)",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Mostly easy pace",
+      "Increase weekly distance ≤10%",
+      "Intervals 1-2×/week max"
+    ],
+    "alternatives": [
+      "cycling",
+      "brisk-walk"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "stair-climb",
+    "name_en": "Stair climbing",
+    "name_lt": "Lipimas laiptais",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Whole foot on step",
+      "Use rail lightly only"
+    ],
+    "alternatives": [
+      "brisk-walk",
+      "cycling"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "jump-rope",
+    "name_en": "Jump rope",
+    "name_lt": "Šokdynė",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Needs a skipping rope",
+      "Small jumps on balls of feet",
+      "Wrists turn the rope"
+    ],
+    "alternatives": [
+      "running",
+      "mountain-climber"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "mountain-climber",
+    "name_en": "Mountain climber",
+    "name_lt": "„Alpinistas“",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [
+      "hip-flexors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Plank position",
+      "Drive knees fast, hips low"
+    ],
+    "alternatives": [
+      "burpee",
+      "jump-rope"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "burpee",
+    "name_en": "Burpee",
+    "name_lt": "„Burpee“",
+    "pattern": "cardio",
+    "primary_muscles": [
+      "cardiovascular"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "cardio",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Hands down, jump back, push-up optional",
+      "Jump up with arms overhead"
+    ],
+    "alternatives": [
+      "jump-rope",
+      "mountain-climber"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "worlds-greatest-stretch",
+    "name_en": "World's greatest stretch",
+    "name_lt": "„Geriausias pasaulio tempimas“",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "hip-joint",
+      "thoracic-spine"
+    ],
+    "secondary_muscles": [
+      "hip-flexors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 1,
+    "cues": [
+      "Lunge, elbow to instep",
+      "Rotate arm to sky",
+      "5 per side as warm-up"
+    ],
+    "alternatives": [
+      "hip-flexor-stretch",
+      "thoracic-rotation"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "hip-flexor-stretch",
+    "name_en": "Half-kneeling hip flexor stretch",
+    "name_lt": "Klubo lenkiamųjų tempimas klūpant",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "hip-flexors"
+    ],
+    "secondary_muscles": [
+      "hip-joint"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 2,
+    "cues": [
+      "Tuck pelvis",
+      "Squeeze glute of back leg",
+      "Hold 30-60 s"
+    ],
+    "alternatives": [
+      "couch-stretch",
+      "worlds-greatest-stretch"
+    ],
+    "next": "couch-stretch",
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "cat-cow",
+    "name_en": "Cat–cow",
+    "name_lt": "„Katė–karvė“",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "thoracic-spine"
+    ],
+    "secondary_muscles": [
+      "lower-back"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 3,
+    "cues": [
+      "Move segment by segment",
+      "Breathe with movement"
+    ],
+    "alternatives": [
+      "thoracic-rotation"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "thoracic-rotation",
+    "name_en": "Open-book thoracic rotation",
+    "name_lt": "Krūtinės ląstos sukimas gulint ant šono",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "thoracic-spine"
+    ],
+    "secondary_muscles": [
+      "shoulder-joint"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 4,
+    "cues": [
+      "Knees stacked",
+      "Follow hand with eyes",
+      "Exhale into rotation"
+    ],
+    "alternatives": [
+      "cat-cow",
+      "worlds-greatest-stretch"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "deep-squat-hold",
+    "name_en": "Deep squat hold",
+    "name_lt": "Gilus pritūpimas (išlaikymas)",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "hip-joint",
+      "ankle-joint"
+    ],
+    "secondary_muscles": [
+      "adductors"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 5,
+    "cues": [
+      "Hold a support if needed",
+      "Elbows push knees out",
+      "30-60 s"
+    ],
+    "alternatives": [
+      "ankle-dorsiflexion"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "ankle-dorsiflexion",
+    "name_en": "Knee-to-wall ankle mobilisation",
+    "name_lt": "Čiurnos mobilizacija (kelis prie sienos)",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "ankle-joint"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "none"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 6,
+    "cues": [
+      "Heel stays down",
+      "Knee over 2nd toe",
+      "10 reps per side"
+    ],
+    "alternatives": [
+      "deep-squat-hold"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "dead-hang",
+    "name_en": "Dead hang",
+    "name_lt": "Kabėjimas ant skersinio",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "shoulder-joint",
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "pullup-bar"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 7,
+    "cues": [
+      "Relaxed shoulders, then active",
+      "Build to 60 s total"
+    ],
+    "alternatives": [
+      "band-dislocate"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "band-dislocate",
+    "name_en": "Band shoulder pass-through",
+    "name_lt": "Pečių pratimas su guma (perkėlimai)",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "shoulder-joint"
+    ],
+    "secondary_muscles": [
+      "thoracic-spine"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "measure": "reps",
+    "load": "bodyweight",
+    "unilateral": false,
+    "step_kg": null,
+    "rank": 8,
+    "cues": [
+      "Wide grip",
+      "Straight arms",
+      "Narrow grip over weeks"
+    ],
+    "alternatives": [
+      "dead-hang",
+      "thoracic-rotation"
+    ],
+    "next": null,
+    "prev": null,
+    "retired": false,
+    "lt_review": true
+  },
+  {
+    "id": "couch-stretch",
+    "name_en": "Couch stretch",
+    "name_lt": "„Sofos“ tempimas",
+    "pattern": "mobility",
+    "primary_muscles": [
+      "hip-flexors"
+    ],
+    "secondary_muscles": [
+      "hip-joint"
+    ],
+    "equipment": [
+      "none"
+    ],
+    "level": "intermediate",
+    "type": "mobility",
+    "measure": "seconds",
+    "load": "bodyweight",
+    "unilateral": true,
+    "step_kg": null,
+    "rank": 9,
+    "cues": [
+      "Back knee against wall/sofa",
+      "Glute squeezed",
+      "Hold 60 s"
+    ],
+    "alternatives": [
+      "hip-flexor-stretch"
+    ],
+    "next": null,
+    "prev": "hip-flexor-stretch",
+    "retired": false,
+    "lt_review": true
+  }
+]

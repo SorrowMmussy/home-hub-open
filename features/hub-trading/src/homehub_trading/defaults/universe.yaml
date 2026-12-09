@@ -1,0 +1,36 @@
+# Universe for the signal engines (packaged default).
+# To change it, copy this file to <data dir>/config/universe.yaml and edit the copy.
+
+# Scan the newest S&P 500 snapshot in <data dir>/universe/ (`python -m homehub_trading universe update`).
+sp500: true
+extra: []        # more US stocks to scan
+exclude: []      # tickers that never alert
+benchmark: SPY
+market_filter: SPY   # sleeve C buys only while this is above its 200-day SMA
+
+# Sleeve A: the rule looks at US ETFs (long history); the trades use UCITS ETFs (EU rules,
+# PRIIPs: no US-listed ETFs for EU retail). Verify the UCITS contracts: `check-contracts`.
+sleeve_a:
+  us:     {signal: SPY, trade: CSPX}
+  ex_us:  {signal: VEU, trade: EXUS}
+  tbills: {signal: BIL, trade: IB01}
+  bonds:  {signal: AGG, trade: AGGG}
+
+# Instruments that are not plain US stocks. IBKR exchange LSEETF = London Stock Exchange ETFs.
+instruments:
+  CSPX: {exchange: LSEETF, currency: USD, sec_type: ETF, name: "iShares Core S&P 500 UCITS ETF (Acc)"}
+  EXUS: {exchange: LSEETF, currency: USD, sec_type: ETF, name: "MSCI World ex USA UCITS ETF (verify)"}
+  IB01: {exchange: LSEETF, currency: USD, sec_type: ETF, name: "iShares $ Treasury Bond 0-1yr UCITS ETF (Acc)"}
+  AGGG: {exchange: LSEETF, currency: USD, sec_type: ETF, name: "iShares Core Global Aggregate Bond UCITS ETF"}
+  SPY: {exchange: SMART, currency: USD, sec_type: ETF, primary_exchange: ARCA}
+  VEU: {exchange: SMART, currency: USD, sec_type: ETF, primary_exchange: ARCA}
+  BIL: {exchange: SMART, currency: USD, sec_type: ETF, primary_exchange: ARCA}
+  AGG: {exchange: SMART, currency: USD, sec_type: ETF, primary_exchange: ARCA}
+  EURUSD: {exchange: IDEALPRO, currency: USD, sec_type: CASH}
+
+# Sleeve C-alt (Magic Formula) skips these GICS sectors.
+magic_exclude_sectors: [Financials, Utilities]
+
+hunter:
+  watchlist_max: 80   # IBKR market data line limit (100) minus headroom
+  extra: []           # always on the watchlist

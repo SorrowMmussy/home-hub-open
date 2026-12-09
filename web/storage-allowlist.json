@@ -1,0 +1,11 @@
+{
+  "about": "Files allowed to touch localStorage, sessionStorage or indexedDB directly (web/src/storage-scan.test.ts). Everything else uses userStorage() from @homehub/sdk. Only device settings and two one-time sweeps of old keys are listed; nothing here stores data of a person.",
+  "stays": [
+    { "file": "web/src/theme.tsx", "reason": "Device setting: the theme, read before login." },
+    { "file": "web/sdk/src/present.ts", "reason": "Device setting: the Hub-wide Present mode switch." },
+    { "file": "web/sdk/src/storage.ts", "reason": "userStorage() itself: the one per-person store." },
+    { "file": "features/hub-morning/ui/blocks.tsx", "reason": "One-time sweep: deletes drafts kept before they were per person, unread. Writes nothing." },
+    { "file": "features/hub-fitness/ui/queue.ts", "reason": "One-time hand-over: only the owner takes the offline queue kept before it was per person, then the old key is deleted." }
+  ],
+  "to_remove": []
+}

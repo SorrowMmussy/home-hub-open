@@ -1,0 +1,3101 @@
+{
+  "version": 1,
+  "channels": {
+    "colossus-fitness": {
+      "name": "Colossus Fitness",
+      "url": "https://www.youtube.com/@ColossusFitness"
+    },
+    "e3-rehab": {
+      "name": "E3 Rehab",
+      "url": "https://www.youtube.com/@E3Rehab"
+    },
+    "girls-gone-strong": {
+      "name": "Girls Gone Strong",
+      "url": "https://www.youtube.com/@GirlsGoneStrong"
+    },
+    "hybrid-calisthenics": {
+      "name": "Hybrid Calisthenics",
+      "url": "https://www.youtube.com/@HybridCalisthenics"
+    },
+    "nasm": {
+      "name": "NASM",
+      "url": "https://www.youtube.com/@NasmOrgPersonalTrainer"
+    },
+    "nuffield-health": {
+      "name": "Nuffield Health",
+      "url": "https://www.youtube.com/@nuffieldhealth"
+    },
+    "renaissance-periodization": {
+      "name": "Renaissance Periodization",
+      "url": "https://www.youtube.com/@RenaissancePeriodization"
+    },
+    "scottherman-fitness": {
+      "name": "ScottHermanFitness",
+      "url": "https://www.youtube.com/@ScottHermanFitness"
+    },
+    "squat-university": {
+      "name": "Squat University",
+      "url": "https://www.youtube.com/@SquatUniversity"
+    }
+  },
+  "items": {
+    "ankle-dorsiflexion": {
+      "steps": [
+        "Face a wall and put one foot a short distance from it.",
+        "Push your knee forward towards the wall, over your second toe.",
+        "Keep your heel down on the floor the whole time.",
+        "Bring the knee back; move the foot a little further away when it gets easy.",
+        "Do 10 on one side, then switch to the other foot."
+      ],
+      "steps_review": true
+    },
+    "archer-push-up": {
+      "image": {
+        "file": "archer-push-up-0d772970.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Archer push-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Start in a push-up position with your hands very wide apart.",
+        "Keep your body in one straight line from head to heels.",
+        "Shift your weight over one arm and bend that elbow to lower your chest, while the other arm stays straight.",
+        "Push back up to the middle.",
+        "Alternate sides with each rep."
+      ],
+      "steps_review": true
+    },
+    "arnold-press": {
+      "image": {
+        "file": "arnold-press-e6685626.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Arnold press: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit on a bench with back support and hold the dumbbells at chin height, palms facing you.",
+        "Press the dumbbells up and turn your palms out as you go.",
+        "At the top, your arms are straight and your palms face forward.",
+        "Reverse the movement on the way down, turning your palms back towards you."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "3VZGReJoRAM",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Arnold Press for Muscle Gain",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "assisted-dip-machine": {
+      "steps": [
+        "Set the counterweight (the weight that helps you): more weight means more help, so it is easier.",
+        "Hold the handles and kneel or stand on the pad with your arms straight.",
+        "Keep your shoulders down and lean slightly forward.",
+        "Bend your elbows to lower yourself to a comfortable depth.",
+        "Push back up until your arms are straight."
+      ],
+      "steps_review": true
+    },
+    "assisted-pistol-squat": {
+      "image": {
+        "file": "assisted-pistol-squat-f703ea12.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Assisted pistol squat (hold a door frame): start on the left, end on the right"
+      },
+      "steps": [
+        "Stand next to a door frame or a sturdy post and hold it with one or both hands.",
+        "Stand on one leg and lift the other leg straight out in front of you.",
+        "Take 3 seconds to lower yourself on the standing leg, keeping that heel on the floor.",
+        "Push back up to standing, using your arms only as much as you need.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true
+    },
+    "assisted-pull-up-machine": {
+      "image": {
+        "file": "assisted-pull-up-machine-55303282.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Assisted pull-up machine: start on the left, end on the right"
+      },
+      "steps": [
+        "Choose the help weight: more counterweight makes the pull-up easier.",
+        "Kneel or stand on the pad and hold the handles above you with straight arms.",
+        "Pull yourself up by driving your elbows down towards your ribs.",
+        "Bring your chin over the bar, then lower yourself slowly to straight arms."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "gx0RWT7WbmA",
+        "channel": "colossus-fitness",
+        "title": "How To PROPERLY Use The Assisted Pull Up Machine (DO MORE PULL UPS)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "b-stance-rdl": {
+      "steps": [
+        "Hold a dumbbell in each hand and stand with one foot slightly behind the other.",
+        "Put only the toes of the back foot on the floor; this foot is just for balance, like a kickstand.",
+        "Keep most of your weight on the front leg.",
+        "Push your hips back and lower the dumbbells along the front leg, with your back straight.",
+        "Push your hips forward to stand up, finish all reps, then switch legs."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "9M7s_utu-ls",
+        "channel": "girls-gone-strong",
+        "title": "Single-Leg B-Stance Dumbbell Romanian Deadlift Kickstand",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "back-extension": {
+      "image": {
+        "file": "back-extension-fec1488a.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "45° back extension: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the machine so the pad sits just below your hip crease (the fold at the top of your legs).",
+        "Hook your heels under the foot pads and cross your arms on your chest.",
+        "Bend at the hips to lower your upper body, keeping your back straight.",
+        "Squeeze your glutes (bottom muscles) to lift your body back up into a straight line.",
+        "To make it harder, hold a weight plate against your chest."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "WJm88qItjeE",
+        "channel": "colossus-fitness",
+        "title": "How to Target Glutes on the Back Extension Machine (GLUTE FOCUSED HYPEREXTENSIONS)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "back-squat": {
+      "image": {
+        "file": "back-squat-5ca05a95.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Barbell back squat: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the bar in the rack at chest height and step under it so it rests on your upper back.",
+        "Hold the bar a little wider than your shoulders, lift it out and step back, feet about shoulder-width apart.",
+        "Take a big breath and tighten your belly (brace your core) before you go down.",
+        "Bend your knees and hips and sit down, with your knees moving in the same direction as your toes.",
+        "Go down until your hip crease (the fold at the top of your legs) is at or below your knees, if your body moves that far with ease.",
+        "Stand back up so your hips and chest rise together, and put the bar back in the rack when you finish."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "L4LJs0VFo9w",
+        "channel": "nuffield-health",
+        "title": "High Bar Barbell Squat | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "band-assisted-pull-up": {
+      "image_of": "pull-up",
+      "steps": [
+        "Loop a band over the bar and pull it through itself so it holds tight.",
+        "Hold the bar and put one knee or one foot in the band loop.",
+        "Choose a thicker band for more help; it makes the pull-up easier.",
+        "Pull yourself up until your chin is over the bar.",
+        "Lower yourself slowly to straight arms.",
+        "Take your knee or foot out of the band carefully when you finish."
+      ],
+      "steps_review": true
+    },
+    "band-calf-raise": {
+      "image": {
+        "file": "band-calf-raise-2ecfeec2.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band calf raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand on the band with the balls of your feet and hold the ends at your shoulders.",
+        "Rise up onto your toes as high as you can.",
+        "Pause for 1 second at the top.",
+        "Lower your heels slowly back down."
+      ],
+      "steps_review": true
+    },
+    "band-chest-fly": {
+      "steps": [
+        "Tie the band behind you at chest height and hold one end in each hand.",
+        "Step forward until the band is tight, arms out wide with a slight bend in your elbows.",
+        "Bring your hands together in front of your chest.",
+        "Let your arms open slowly back to the start."
+      ],
+      "steps_review": true
+    },
+    "band-chest-press": {
+      "steps": [
+        "Put the band around your upper back, or tie it behind you at chest height, and hold one end in each hand.",
+        "Stand tall with your hands at the sides of your chest.",
+        "Press your hands forward and slightly in until your arms are straight.",
+        "Return slowly; do not let the band snap back."
+      ],
+      "steps_review": true
+    },
+    "band-crunch": {
+      "steps": [
+        "Fix the band high and hold the ends next to your head.",
+        "Kneel facing the anchor, with your hips over your knees.",
+        "Curl your ribs down towards your hips, rounding your back.",
+        "Return slowly to the start, keeping the band tight."
+      ],
+      "steps_review": true
+    },
+    "band-curl": {
+      "image": {
+        "file": "band-curl-5b5a38ab.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band curl: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand on the middle of the band and hold one end in each hand, palms forward.",
+        "Keep your elbows still at your sides.",
+        "Curl your hands up towards your shoulders.",
+        "Lower slowly until your arms are straight."
+      ],
+      "steps_review": true
+    },
+    "band-dislocate": {
+      "steps": [
+        "Hold the band in front of your hips with a wide grip, arms straight.",
+        "Keep your arms straight and lift the band up over your head.",
+        "Keep going until the band is behind your back, then bring it back the same way.",
+        "Over the weeks, move your hands closer together as it gets easier."
+      ],
+      "steps_review": true
+    },
+    "band-face-pull": {
+      "image": {
+        "file": "band-face-pull-ae21178f.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band face pull: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix the band at face height and hold one end in each hand.",
+        "Step back until your arms are straight and the band is tight.",
+        "Pull the band towards your face and pull your hands apart towards your ears.",
+        "Finish with your thumbs pointing back and your elbows high.",
+        "Return slowly until your arms are straight."
+      ],
+      "steps_review": true
+    },
+    "band-front-squat": {
+      "image": {
+        "file": "band-front-squat-d9e8928a.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band front squat: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand on the middle of the band with your feet about shoulder-width apart.",
+        "Bring the band up and loop it over the front of your shoulders, holding it there with your hands.",
+        "Lift your elbows and keep your upper body tall.",
+        "Squat down as deep as you can with control.",
+        "Drive back up against the pull of the band until you stand tall."
+      ],
+      "steps_review": true
+    },
+    "band-glute-bridge": {
+      "image": {
+        "file": "band-glute-bridge-08d132ec.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band glute bridge: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back with your knees bent and your feet flat on the floor.",
+        "Place the band over your hips and hold the ends down on the floor, or loop it just above your knees.",
+        "Push through your heels to lift your hips; with the band at the knees, push your knees out against it.",
+        "Squeeze your glutes (bottom muscles) for 1 to 2 seconds at the top.",
+        "Lower your hips slowly back to the floor."
+      ],
+      "steps_review": true
+    },
+    "band-good-morning": {
+      "steps": [
+        "Stand on the band with both feet, hip-width apart.",
+        "Loop the top of the band behind your neck and over your shoulders.",
+        "Keep your knees slightly bent and push your hips back to bend forward.",
+        "Keep your back straight (neutral) the whole time.",
+        "Push your hips forward to stand back up tall."
+      ],
+      "steps_review": true
+    },
+    "band-hammer-curl": {
+      "steps": [
+        "Stand on the middle of the band and hold one end in each hand, palms facing in.",
+        "Keep your elbows pinned to your sides.",
+        "Curl your hands up towards your shoulders, palms still facing in.",
+        "Lower slowly until your arms are straight."
+      ],
+      "steps_review": true
+    },
+    "band-lat-pulldown": {
+      "image": {
+        "file": "band-lat-pulldown-370751ad.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band lat pulldown: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix the band high, for example with a door anchor at the top of a closed door.",
+        "Kneel or sit facing the anchor and hold one end in each hand, arms up.",
+        "Pull your hands down by driving your elbows to your ribs.",
+        "Let your arms go back up slowly until they are straight."
+      ],
+      "steps_review": true
+    },
+    "band-lateral-raise": {
+      "steps": [
+        "Stand on the middle of the band and hold one end in each hand at your sides.",
+        "Lean your upper body forward slightly.",
+        "Raise your arms out to the sides up to shoulder height, leading with your elbows.",
+        "Lower your arms slowly, controlling the band on the way down."
+      ],
+      "steps_review": true
+    },
+    "band-leg-curl": {
+      "steps": [
+        "Tie the band low to something sturdy and loop the other end around your ankles.",
+        "Lie face down with your feet towards the band and your hips pressed into the floor.",
+        "Curl your heels towards your glutes (bottom muscles).",
+        "Return slowly to the start, keeping the band under control."
+      ],
+      "steps_review": true
+    },
+    "band-leg-extension": {
+      "steps": [
+        "Sit on a chair with the band tied behind it and looped around your ankle.",
+        "Straighten your knee fully and pause for 1 second.",
+        "Bend your knee slowly back to the start.",
+        "Work one leg at a time, then switch to the other leg."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "br9nFKXJIKc",
+        "channel": "e3-rehab",
+        "title": "How to Set Up, Perform, and Program Banded Leg Extensions at Home (Strength, Hypertrophy, Rehab)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "band-overhead-press": {
+      "steps": [
+        "Stand on the middle of the band and hold the handles at your shoulders.",
+        "Keep your ribs down and your body tall.",
+        "Press your hands straight up until your arms are straight.",
+        "Lower them slowly back to your shoulders."
+      ],
+      "steps_review": true
+    },
+    "band-overhead-triceps-extension": {
+      "steps": [
+        "Step one foot back and stand on the band with that back foot.",
+        "Hold the band with both hands behind your head, elbows bent.",
+        "Keep your elbows pointing forward and close to your head.",
+        "Press your hands up until your arms are fully straight.",
+        "Lower your hands slowly behind your head."
+      ],
+      "steps_review": true
+    },
+    "band-pull-apart": {
+      "image": {
+        "file": "band-pull-apart-136e16dc.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band pull-apart: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall and hold the band in front of your chest with both hands, shoulder-width apart.",
+        "Keep your arms straight at chest height the whole time.",
+        "Pull the band apart until it touches your chest, squeezing your shoulder blades.",
+        "Let your hands come back together slowly."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "qGzlAISPnMY",
+        "channel": "girls-gone-strong",
+        "title": "Seated Band Pull Apart With Coaching",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "band-pull-through": {
+      "steps": [
+        "Tie the band low to something sturdy behind you, then face away from it.",
+        "Hold the band with both hands between your legs and walk forward until it is tight.",
+        "Push your hips back and keep your arms long, reaching back between your legs.",
+        "Stand tall by squeezing your glutes (bottom muscles) and pushing your hips forward.",
+        "Keep your back straight and go back down slowly."
+      ],
+      "steps_review": true
+    },
+    "band-row": {
+      "image": {
+        "file": "band-row-c9f32a49.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band row: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix the middle of the band to a solid anchor at chest height.",
+        "Hold one end in each hand and step back until the band is tight.",
+        "Stand tall with your arms straight in front of you.",
+        "Pull your hands to your ribs, driving your elbows back.",
+        "Let your arms go forward slowly until they are straight."
+      ],
+      "steps_review": true
+    },
+    "band-split-squat": {
+      "steps": [
+        "Step into a long stance, one foot in front, with the front foot on the middle of the band.",
+        "Bring the ends of the band up and hold them at your shoulders.",
+        "Lower your back knee towards the floor, keeping your upper body tall.",
+        "Push through your front foot to rise back up against the band.",
+        "Finish all reps on one leg, then switch sides."
+      ],
+      "steps_review": true
+    },
+    "band-straight-arm-pulldown": {
+      "steps": [
+        "Fix the band high and hold one end in each hand.",
+        "Step back until the band is tight and lean forward a little from the hips.",
+        "Keep your arms straight and sweep your hands down to your thighs.",
+        "Let your arms rise slowly back to the start, still straight."
+      ],
+      "steps_review": true
+    },
+    "band-triceps-pushdown": {
+      "steps": [
+        "Fix the band high and hold one end in each hand, facing the anchor.",
+        "Keep your elbows at your sides, forearms up.",
+        "Push your hands down until your arms are straight.",
+        "Let your hands come back up slowly, elbows still."
+      ],
+      "steps_review": true
+    },
+    "barbell-curl": {
+      "image": {
+        "file": "barbell-curl-91a57150.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Barbell curl: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall and hold a barbell with palms facing forward, hands shoulder-width apart.",
+        "Keep your elbows close to your sides.",
+        "Bend your elbows and curl the bar up towards your shoulders.",
+        "Lower the bar slowly until your arms are fully straight.",
+        "Do not swing your hips to help lift the bar."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "FAEWpmb9YQs",
+        "channel": "nuffield-health",
+        "title": "Barbell Curl | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "barbell-rollout": {
+      "image": {
+        "file": "barbell-rollout-d0bfe494.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Barbell rollout (or ab wheel): start on the left, end on the right"
+      },
+      "steps": [
+        "Use a barbell with round plates, or an ab wheel, and kneel behind it.",
+        "Hold the bar with your hands shoulder-width apart, shoulders over the bar.",
+        "Roll the bar forward slowly, keeping your hips straight, not bent.",
+        "Go only as far as you can control, then pull the bar back with your stomach muscles.",
+        "Never let your lower back arch or sag."
+      ],
+      "steps_review": true
+    },
+    "barbell-row": {
+      "image": {
+        "file": "barbell-row-385ada14.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Barbell bent-over row: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold the bar with your hands just wider than your shoulders and stand tall.",
+        "Bend your knees slightly and lean forward from the hips until your body is at about 45 degrees.",
+        "Pull the bar to your lower ribs, keeping your elbows close to your body.",
+        "Lower the bar under control until your arms are straight.",
+        "Keep your upper body still; do not swing it to move the weight."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "vmHbJ_JmUS4",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Barbell Row | 3 Barbell Row Variations for Muscle Gain",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "bench-dip": {
+      "image": {
+        "file": "bench-dip-11cb46e8.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Bench dip (chair or bench): start on the left, end on the right"
+      },
+      "steps": [
+        "Sit on the edge of a stable chair or bench and put your hands on the edge next to your hips.",
+        "Slide your hips off the edge, with your feet on the floor in front of you.",
+        "Bend your elbows straight back, not out to the sides, to lower your body.",
+        "Stop when your elbows reach a right angle (90 degrees), then push back up.",
+        "Put the chair against a wall so it cannot slide."
+      ],
+      "steps_review": true
+    },
+    "bench-press": {
+      "image": {
+        "file": "bench-press-429d361f.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Barbell bench press: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on the bench with your eyes under the bar and your feet planted flat on the floor.",
+        "Pinch your shoulder blades together and pull them down towards your hips.",
+        "Grip the bar a little wider than your shoulders, so your forearms are vertical (straight up) at the bottom.",
+        "Lift the bar out of the rack and lower it under control to your lower chest.",
+        "Press the bar back up until your arms are straight, and put it back in the rack when you finish.",
+        "Use a spotter (a helper) or the rack's safety bars when the weight is heavy."
+      ],
+      "steps_review": true
+    },
+    "bird-dog": {
+      "image": {
+        "file": "bird-dog-e6158f1c.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Bird dog: start on the left, end on the right"
+      },
+      "steps": [
+        "Kneel on all fours with your hands under your shoulders and your knees under your hips.",
+        "Reach one arm forward and the opposite leg back until both are long.",
+        "Keep your hips level and pause for 2 seconds.",
+        "Bring them back slowly, then do the other arm and leg."
+      ],
+      "steps_review": true
+    },
+    "bodyweight-biceps-curl": {
+      "steps": [
+        "Lie under a sturdy table or low bar that you have tested, and hold the edge with palms facing you.",
+        "Keep your body stiff and straight, with your heels on the floor.",
+        "Keep your elbows pointing forward and bend them to bring your forehead to your hands.",
+        "Lower yourself slowly until your arms are straight.",
+        "Walk your feet in, closer to the table, to make it easier."
+      ],
+      "steps_review": true
+    },
+    "bodyweight-bulgarian-split-squat": {
+      "image_of": "bulgarian-split-squat",
+      "steps": [
+        "Stand about one big step in front of a chair or sofa.",
+        "Put the top of your rear foot on the chair or sofa behind you.",
+        "Lower straight down until your back knee is close to the floor.",
+        "Push through your front foot to stand back up.",
+        "To make it harder, take 3 seconds to lower yourself.",
+        "Finish all reps on one leg, then switch sides."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "-4LVK1crLSw",
+        "channel": "squat-university",
+        "title": "The ULTIMATE Bulgarian Split Squat Tutorial",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "bodyweight-good-morning": {
+      "steps": [
+        "Stand with your feet hip-width apart and put your hands behind your head.",
+        "Keep your knees slightly bent (soft) and push your hips back.",
+        "Bend forward with a straight back until you feel a stretch in the back of your thighs.",
+        "Stop there, then push your hips forward to stand back up."
+      ],
+      "steps_review": true
+    },
+    "bodyweight-reverse-lunge": {
+      "image_of": "reverse-lunge",
+      "steps": [
+        "Stand tall with your feet hip-width apart and your hands on your hips.",
+        "Take a step straight back with one foot, not out to the side.",
+        "Lower your back knee towards the floor while your front heel stays down.",
+        "Push through your front foot to come back to standing.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true
+    },
+    "bodyweight-single-leg-rdl": {
+      "image_of": "single-leg-rdl",
+      "steps": [
+        "Stand on one leg with the knee slightly bent; touch a wall for balance at first if you need it.",
+        "Lower your chest towards the floor while you reach the free leg straight back.",
+        "Take 3 seconds to lower, and keep your hips square to the floor.",
+        "Come back up to standing slowly and with control.",
+        "Finish all reps on one leg, then switch sides."
+      ],
+      "steps_review": true
+    },
+    "bodyweight-squat": {
+      "image": {
+        "file": "bodyweight-squat-d983c04f.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Bodyweight squat: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand with your feet shoulder-width apart, toes turned out slightly.",
+        "Reach your arms forward to help with balance.",
+        "Bend your knees and hips and sit down as deep as you can with control.",
+        "Push through your whole foot to stand back up tall.",
+        "To make it harder, take 3 seconds to lower yourself."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "k3joOwL4cvg",
+        "channel": "girls-gone-strong",
+        "title": "Bodyweight Squat - How To Do A Proper Squat",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "bodyweight-step-up": {
+      "image_of": "step-up",
+      "steps": [
+        "Find a sturdy step, stair or chair that will not slide.",
+        "Place one whole foot on the step, heel included.",
+        "Drive up with the top leg until you stand on the step, without pushing off with the back foot.",
+        "Lower yourself slowly back to the floor.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true
+    },
+    "bodyweight-triceps-extension": {
+      "steps": [
+        "Put your hands on a sturdy table edge and walk your feet back until your body is straight.",
+        "Bend your elbows and lower your forehead towards your hands.",
+        "Push back up by straightening your elbows.",
+        "Keep your body in a straight line the whole time.",
+        "A lower surface makes it harder; a higher one makes it easier."
+      ],
+      "steps_review": true
+    },
+    "box-squat": {
+      "image_of": "bodyweight-squat",
+      "steps": [
+        "Place a sturdy chair behind you and stand in front of it, feet shoulder-width apart.",
+        "Reach your arms forward and sit back slowly towards the chair.",
+        "Touch the seat lightly with your bottom; do not drop onto it.",
+        "Stand back up by pushing through the middle of your feet.",
+        "Keep your chest up for the whole movement."
+      ],
+      "steps_review": true
+    },
+    "brisk-walk": {
+      "image": {
+        "file": "brisk-walk-cafeef6c.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Brisk walk / incline walk: start on the left, end on the right",
+        "shows": "on a treadmill"
+      },
+      "steps": [
+        "Walk at a fast pace on flat ground or up a hill.",
+        "Aim for about 100 steps a minute or more.",
+        "Walk fast enough that you can talk, but not sing.",
+        "Stand tall and swing your arms as you walk.",
+        "Daily walks are a good base for 8,000 to 10,000 steps a day."
+      ],
+      "steps_review": true
+    },
+    "bulgarian-split-squat": {
+      "image": {
+        "file": "bulgarian-split-squat-ffeadd2f.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Bulgarian split squat (dumbbells): start on the left, end on the right"
+      },
+      "steps": [
+        "Hold a dumbbell in each hand and stand about one big step in front of a bench or chair.",
+        "Put the top of your rear foot on the bench or chair behind you.",
+        "Lower straight down; your front shin stays upright or tilts slightly forward.",
+        "Push through your front foot to stand back up.",
+        "Lean slightly forward if you want to work your glutes (bottom muscles) more.",
+        "Finish all reps on one leg, then switch sides."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "HLdcKXd_Y8M",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Bulgarian Split Squat to Target Quads & Glutes",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "burpee": {
+      "image": {
+        "file": "burpee-26af6cdb.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Burpee: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with your feet hip-width apart.",
+        "Squat down and put your hands on the floor.",
+        "Jump your feet back into a plank; add a push-up if you want.",
+        "Jump your feet back in towards your hands.",
+        "Jump up and reach your arms over your head, then repeat."
+      ],
+      "steps_review": true
+    },
+    "cable-crunch": {
+      "image": {
+        "file": "cable-crunch-7f998b8e.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Kneeling cable crunch: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix a rope to the high cable and kneel facing it, holding the rope by your head.",
+        "Curl your ribs down towards your hips, rounding your back.",
+        "Keep your hips still; only your upper body moves.",
+        "Pause for 1 second at the bottom, then return slowly."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "l_2_6JI78_Q",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Cable Crunch (STOP DOING IT THIS WAY) ❌",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "cable-curl": {
+      "image": {
+        "file": "cable-curl-30f776c0.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cable curl: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix a straight bar or a curved (EZ) bar to the low cable.",
+        "Stand facing the cable and hold the bar with palms up, arms straight.",
+        "Keep your elbows pinned to your sides and curl the bar up.",
+        "Squeeze your arm muscles at the top, then lower slowly."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "2MUEL4nL6hA",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Cable Bicep Curl For Bigger Biceps (EASY FIX)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "cable-fly": {
+      "image": {
+        "file": "cable-fly-8e1be661.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cable fly: start on the left, end on the right"
+      },
+      "steps": [
+        "Set both cable pulleys at about shoulder height and hold one handle in each hand.",
+        "Step forward with one foot in front of the other, arms out wide and elbows slightly bent.",
+        "Bring your hands together in front of your chest, as if you hug a big tree.",
+        "Keep the elbow bend fixed and let your arms open slowly into a stretch."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "wDJozUD0bnQ",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Cable Chest Fly (FIX YOUR FORM NOW)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "cable-lateral-raise": {
+      "image": {
+        "file": "cable-lateral-raise-fd74a95c.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cable lateral raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the cable low and stand side-on to it.",
+        "Hold the handle in your far hand, with the cable running behind your body.",
+        "Raise your arm out to the side up to shoulder height.",
+        "Lower slowly and keep the cable tight the whole time (constant tension).",
+        "Finish one side, then turn around and switch arms."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "ZZYpkGiPcgk",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Cable Lateral Raise (TRY THIS!)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "cable-overhead-triceps-extension": {
+      "image": {
+        "file": "cable-overhead-triceps-extension-20a1fe53.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cable overhead triceps extension: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix a rope to the cable, turn away from the pulley and hold the rope behind your head.",
+        "Step one foot forward and lean forward a little.",
+        "Keep your elbows pointing forward and close to your head.",
+        "Straighten your arms fully to push the rope forward and up.",
+        "Let your hands come back slowly behind your head to a full stretch."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "7hx0-DZgdl8",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Overhead Cable Tricep Extension || FIX YOUR FORM #SHORTS",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "cable-pallof-press": {
+      "image": {
+        "file": "cable-pallof-press-e943b83b.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cable Pallof press: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the cable at chest height and stand side-on to it.",
+        "Hold the handle with both hands at your chest and step away until the cable is tight.",
+        "Press your hands straight out in front of you without letting your body turn.",
+        "Hold for 2 seconds, then bring your hands back to your chest.",
+        "Finish one side, then turn around and do the other side."
+      ],
+      "steps_review": true
+    },
+    "calf-raise": {
+      "image": {
+        "file": "calf-raise-0cae569c.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Standing calf raise (bodyweight): start on the left, end on the right"
+      },
+      "steps": [
+        "Stand with the balls of your feet on the edge of a step and hold a wall for balance.",
+        "Lower your heels until you feel a full stretch at the bottom.",
+        "Rise up onto your toes as high as you can and pause at the top.",
+        "Lower your heels slowly back down.",
+        "To make it harder later, hold a dumbbell or do it on one leg."
+      ],
+      "steps_review": true
+    },
+    "cat-cow": {
+      "image": {
+        "file": "cat-cow-44185556.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cat–cow: start on the left, end on the right"
+      },
+      "steps": [
+        "Kneel on all fours with your hands under your shoulders and your knees under your hips.",
+        "Breathe in and let your belly drop as you lift your chest and tailbone (cow).",
+        "Breathe out and round your back up towards the ceiling, chin to chest (cat).",
+        "Move slowly, one part of your spine at a time, in time with your breath."
+      ],
+      "steps_review": true
+    },
+    "chest-supported-row": {
+      "image": {
+        "file": "chest-supported-row-9b39f16c.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Chest-supported dumbbell row: start on the left, end on the right",
+        "shows": "on a chest-supported T-bar machine"
+      },
+      "steps": [
+        "Set a bench to an incline and lie face down with your chest on it, a dumbbell in each hand.",
+        "Let your arms hang straight down.",
+        "Pull your elbows back towards your hips and squeeze your shoulder blades together.",
+        "Lower the dumbbells slowly until your arms are straight again."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "2LxN3_3atps",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Incline Dumbbell Row | Prone Row Tutorial For A Huge Back",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "chin-up": {
+      "image": {
+        "file": "chin-up-3ecec3fa.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Chin-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold the bar with palms facing you, hands shoulder-width apart.",
+        "Start hanging with straight arms and your feet off the floor.",
+        "Pull yourself up until your chin is over the bar.",
+        "Lower yourself slowly all the way to straight arms before the next one."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "qVztO-F-IwI",
+        "channel": "nuffield-health",
+        "title": "How to Perform a Close Grip Chinup | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "close-grip-bench-press": {
+      "image": {
+        "file": "close-grip-bench-press-8bb91c34.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Close-grip bench press: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on the bench under the bar in the rack, eyes below the bar.",
+        "Hold the bar with your hands shoulder-width apart and lift it off the rack.",
+        "Lower the bar to your lower chest, keeping your elbows tucked close to your body.",
+        "Press the bar back up until your arms are straight.",
+        "Set the rack safety bars or use a spotter (a helper) when the weight is heavy."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "nEF0bv2FW94",
+        "channel": "scottherman-fitness",
+        "title": "How To: Close-Grip Barbell Bench Press",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "close-grip-pulldown": {
+      "image": {
+        "file": "close-grip-pulldown-6b618247.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Close-grip pulldown: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix a close-grip handle with palms facing each other (neutral grip) to the top cable.",
+        "Sit down, lock your thighs under the pad and hold the handle with straight arms.",
+        "Keep your chest up and pull the handle down to your upper chest.",
+        "Let it rise slowly until your arms are straight and you feel a full stretch."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "Gspnzli9v2Y",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Close Grip Lat Pulldown (FIX THIS NOW!)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "close-grip-push-up": {
+      "image": {
+        "file": "close-grip-push-up-47ad8409.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Close-grip (diamond) push-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Get into a push-up position with your hands close together under your shoulders.",
+        "Keep your body straight from head to heels.",
+        "Lower your chest towards the floor, elbows brushing your ribs.",
+        "Push back up until your arms are straight.",
+        "Drop to your knees to make it easier."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "YqsuJcr5kVc",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Diamond Push-Up ✅ #gymworkout #gymmotivation #calisthenics",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "couch-stretch": {
+      "steps": [
+        "Kneel with your back to a wall or sofa and put one knee close to it.",
+        "Rest the shin of that leg up against the wall or sofa.",
+        "Put the other foot flat on the floor in front of you.",
+        "Squeeze the buttock of the back leg and lift your chest up.",
+        "Hold for 60 seconds, then switch sides."
+      ],
+      "steps_review": true
+    },
+    "crunch": {
+      "image": {
+        "file": "crunch-14cd4fec.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Crunch: start on the left, end on the right",
+        "shows": "with the calves on a bench"
+      },
+      "steps": [
+        "Lie on your back with your knees bent and your feet flat on the floor.",
+        "Put your hands by your temples (the sides of your head).",
+        "Curl your ribs towards your hips, lifting your shoulders off the floor.",
+        "Breathe out at the top, then lower slowly.",
+        "Do not pull on your head with your hands."
+      ],
+      "steps_review": true
+    },
+    "cycling": {
+      "image": {
+        "file": "cycling-571594e4.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cycling / stationary bike: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the saddle so your knee is slightly bent at the bottom of the pedal stroke.",
+        "Sit tall, hold the handlebars lightly and start pedalling at an easy pace.",
+        "Keep a steady pace that you can hold for the whole time.",
+        "It is low impact, so it is a good choice on days when your legs are recovering."
+      ],
+      "steps_review": true
+    },
+    "dead-bug": {
+      "image": {
+        "file": "dead-bug-17d0d195.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dead bug: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back with your arms up to the ceiling and your knees bent above your hips.",
+        "Press your lower back into the floor.",
+        "Slowly lower one arm behind your head and the opposite leg towards the floor.",
+        "Breathe out as you reach, then bring them back and switch sides.",
+        "Keep your lower back pressed down the whole time."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "lqnuY3wiBzA",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Do Deadbugs (STOP MAKING THESE MISTAKES!)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dead-hang": {
+      "image": {
+        "file": "dead-hang-2b999241.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dead hang: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold the bar with both hands, shoulder-width apart, and hang with straight arms.",
+        "First hang with relaxed shoulders and let your body stretch.",
+        "Then pull your shoulders down a little, away from your ears, to make them active.",
+        "Keep breathing calmly and step down when your grip gets tired.",
+        "Over time, build up to 60 seconds in total."
+      ],
+      "steps_review": true
+    },
+    "deadlift": {
+      "image": {
+        "file": "deadlift-69d316be.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Conventional deadlift: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand with your feet hip-width apart and the bar over the middle of your feet.",
+        "Bend down and grip the bar just outside your legs, with your shins close to the bar.",
+        "Tighten the big muscles at the sides of your back (lats) and pull up gently to take the slack out of the bar.",
+        "Push the floor away with your legs and stand up, keeping the bar close to your body.",
+        "At the top, finish by squeezing your glutes (bottom muscles); do not lean back.",
+        "Lower the bar under control: push your hips back first, then bend your knees."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "6TA4VaweLWk",
+        "channel": "nuffield-health",
+        "title": "Deadlift | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "decline-push-up": {
+      "image": {
+        "file": "decline-push-up-ec94dd02.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Feet-elevated push-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Put your feet on a sturdy chair and your hands on the floor, a little wider than your shoulders.",
+        "Keep your body in one straight line; do not let your hips sag.",
+        "Bend your elbows to lower your chest towards the floor.",
+        "Push back up until your arms are straight."
+      ],
+      "steps_review": true
+    },
+    "deep-squat-hold": {
+      "steps": [
+        "Stand with your feet a bit wider than your hips, toes turned out a little.",
+        "Sink down into a deep squat, holding a support if you need to.",
+        "Put your hands together and use your elbows to push your knees out.",
+        "Hold for 30 to 60 seconds and keep breathing.",
+        "Keep your heels on the floor if you can."
+      ],
+      "steps_review": true
+    },
+    "dips": {
+      "image": {
+        "file": "dips-2c8ad04a.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Parallel-bar dips: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold the parallel bars and step or jump up until your arms are straight and hold your body up.",
+        "Keep your shoulders down, away from your ears.",
+        "Lean slightly forward to work your chest more, and bend your elbows to lower yourself.",
+        "Go down only as far as feels comfortable for your shoulders.",
+        "Push back up until your arms are straight."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "8UugSoVJLag",
+        "channel": "scottherman-fitness",
+        "title": "How To: Chest OR Triceps Dip! 3 GOLDEN RULES! (MADE BETTER!)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-bench-press": {
+      "image": {
+        "file": "dumbbell-bench-press-5371cef0.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell bench press: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit on a flat bench with a dumbbell on each thigh, then lie back and bring them to your chest.",
+        "Plant your feet on the floor and keep your elbows about 45 degrees out from your body.",
+        "Press the dumbbells up and slightly in until your arms are straight.",
+        "Lower them slowly into a deep stretch, with control."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "1Qi4IzoyRP4",
+        "channel": "nuffield-health",
+        "title": "Dumbbell Chest Press | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-calf-raise": {
+      "image_of": "single-leg-calf-raise",
+      "steps": [
+        "Stand with the ball of one foot on a step, lift the other foot, and hold a wall with your free hand.",
+        "Hold a dumbbell in the hand on the same side as the working foot.",
+        "Lower your heel until you feel a full stretch in your calf.",
+        "Rise up onto your toes as high as you can and pause at the top.",
+        "Finish all reps on one leg, then switch sides."
+      ],
+      "steps_review": true
+    },
+    "dumbbell-curl": {
+      "image": {
+        "file": "dumbbell-curl-901eb233.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell biceps curl: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with a dumbbell in each hand, arms at your sides, palms facing in.",
+        "Keep your elbows still at your sides and curl the dumbbells up.",
+        "Turn your palms up towards the ceiling as you reach the top.",
+        "Lower the dumbbells slowly back down."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "cBSD6mQIPQk",
+        "channel": "nuffield-health",
+        "title": "Dumbbell Bicep Curl | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-floor-fly": {
+      "image_of": "dumbbell-fly",
+      "steps": [
+        "Lie on your back on the floor, knees bent, with a dumbbell in each hand above your chest.",
+        "Keep a slight bend in your elbows and open your arms out to the sides.",
+        "Lower until your elbows touch the floor softly.",
+        "Squeeze your chest to bring the dumbbells back up over your chest."
+      ],
+      "steps_review": true
+    },
+    "dumbbell-floor-pullover": {
+      "steps": [
+        "Lie on your back on the floor with your knees bent and your feet flat.",
+        "Hold one dumbbell with both hands above your chest, arms long.",
+        "Lower the dumbbell behind your head until it lightly touches the floor.",
+        "Pull it back over your chest using the big muscles at the sides of your back (lats).",
+        "Keep your lower back on the floor the whole time."
+      ],
+      "steps_review": true
+    },
+    "dumbbell-fly": {
+      "image": {
+        "file": "dumbbell-fly-878c997d.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell fly: start on the left, end on the right"
+      },
+      "steps": [
+        "Choose a light weight and lie on a flat bench with a dumbbell in each hand above your chest.",
+        "Keep a slight bend in your elbows and do not change it.",
+        "Open your arms out to the sides until you feel a stretch in your chest.",
+        "Bring the dumbbells back up over your chest along the same curve."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "WE1thwwQRRw",
+        "channel": "nuffield-health",
+        "title": "Dumbbell Chest Fly | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-glute-bridge": {
+      "image": {
+        "file": "dumbbell-glute-bridge-a8051a5d.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell glute bridge: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back on the floor with a dumbbell on your hips, held with both hands.",
+        "Bend your knees and bring your heels close to your hips, feet flat.",
+        "Push through your heels and lift your hips until your body is in a line from knees to shoulders.",
+        "Squeeze your glutes (bottom muscles) for 1 to 2 seconds at the top.",
+        "Lower your hips slowly back to the floor."
+      ],
+      "steps_review": true
+    },
+    "dumbbell-hip-thrust": {
+      "image": {
+        "file": "dumbbell-hip-thrust-5a620bd2.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell hip thrust: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit on the floor with your upper back against the edge of a bench.",
+        "Place a dumbbell on your hip crease (the fold of your hips) and hold it with both hands.",
+        "Bend your knees and put your feet flat on the floor, about hip-width apart.",
+        "Keep your chin tucked and push through your heels to lift your hips up.",
+        "Pause for 1 second at the top, then lower your hips under control."
+      ],
+      "steps_review": true
+    },
+    "dumbbell-kickback": {
+      "image": {
+        "file": "dumbbell-kickback-f54741e1.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell triceps kickback: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold a dumbbell in one hand and bend forward from the hips with a flat back.",
+        "Put your free hand on your thigh for support.",
+        "Hold your upper arm along your body with the elbow bent.",
+        "Straighten your elbow fully; only your forearm moves.",
+        "Bend the elbow slowly to return, then finish one side and switch arms."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "XuH2W_R5YoA",
+        "channel": "colossus-fitness",
+        "title": "How To PROPERLY Tricep Dumbbell Kickback (FIX THIS NOW)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-leg-curl": {
+      "steps": [
+        "Lie face down on a bench with your knees just off the end of the bench.",
+        "Hold a dumbbell firmly squeezed between your feet, and hold the bench with your hands.",
+        "Curl your heels up towards your bottom.",
+        "Lower the dumbbell over 3 seconds back to the start.",
+        "Start light so the dumbbell stays safe between your feet."
+      ],
+      "steps_review": true
+    },
+    "dumbbell-pullover": {
+      "image": {
+        "file": "dumbbell-pullover-742a51e0.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell pullover (bench): start on the left, end on the right"
+      },
+      "steps": [
+        "Lie with your upper back across a bench and your feet flat on the floor.",
+        "Hold one dumbbell with both hands above your chest, elbows slightly bent.",
+        "Keep that elbow bend fixed and lower the dumbbell behind your head.",
+        "Stop when you feel a stretch in your lats (the big muscles at the sides of your back).",
+        "Pull the dumbbell back over your chest using those back muscles."
+      ],
+      "steps_review": true
+    },
+    "dumbbell-rdl": {
+      "image": {
+        "file": "dumbbell-rdl-4e55d41d.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell Romanian deadlift: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with a dumbbell in each hand in front of your thighs.",
+        "Bend your knees slightly and push your hips back.",
+        "Keep the dumbbells close to your legs as they move down, with your back straight (neutral).",
+        "Stop when you feel a stretch in the back of your thighs.",
+        "Stand back up and squeeze your glutes (bottom muscles) at the top."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "RYV6Zq_8Z0w",
+        "channel": "girls-gone-strong",
+        "title": "Dumbbell Romanian Deadlift",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-row": {
+      "image": {
+        "file": "dumbbell-row-cb160d1e.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "One-arm dumbbell row: start on the left, end on the right"
+      },
+      "steps": [
+        "Put one hand and one knee on a bench or chair, and hold a dumbbell in the other hand.",
+        "Keep your back flat like a table and let the arm with the dumbbell hang straight down.",
+        "Pull the dumbbell up by driving your elbow back towards your hip.",
+        "Lower it slowly until your arm is straight and you feel a stretch in your back.",
+        "Finish one side, then switch to the other arm."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "6KNmHxw-SpE",
+        "channel": "nuffield-health",
+        "title": "Single Arm Dumbbell Row | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-shoulder-press": {
+      "image": {
+        "file": "dumbbell-shoulder-press-9f714367.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Seated dumbbell shoulder press: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the bench upright and sit with your back supported against it.",
+        "Hold the dumbbells at shoulder height with your elbows slightly in front of your body.",
+        "Press the dumbbells up until your arms are straight, without hitting them together at the top.",
+        "Lower them slowly back to shoulder height."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "qEwKCR5JCog",
+        "channel": "scottherman-fitness",
+        "title": "How To: Dumbbell Shoulder Press",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "dumbbell-squat": {
+      "steps": [
+        "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand.",
+        "Let the dumbbells hang at your sides with your arms straight.",
+        "Keep your chest up and sit down between your heels.",
+        "Push the floor away with your whole foot to stand back up.",
+        "Breathe in on the way down and breathe out as you stand up."
+      ],
+      "steps_review": true
+    },
+    "elevated-pike-push-up": {
+      "image": {
+        "file": "elevated-pike-push-up-e99d4a47.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Feet-elevated pike push-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Put your feet on a sturdy chair and your hands on the floor, then walk your hands in until your hips are over your shoulders.",
+        "Keep your elbows at about 45 degrees from your body and lower your head towards a point ahead of your hands.",
+        "Push back up until your arms are straight.",
+        "Keep your hips high over your shoulders for the whole movement."
+      ],
+      "steps_review": true
+    },
+    "face-pull": {
+      "image": {
+        "file": "face-pull-24aa13a0.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Face pull: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix a rope to the cable at face height and hold one end in each hand.",
+        "Step back until your arms are straight and the cable is tight.",
+        "Pull the rope towards your face and pull the ends apart towards your ears.",
+        "At the end, your thumbs point back and your elbows are high.",
+        "Return slowly until your arms are straight."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "7bLivsAhDFY",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Face Pull for Muscle Gain | FIX YOUR FACE PULL FORM NOW!",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "farmer-carry": {
+      "image": {
+        "file": "farmer-carry-8853945d.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Farmer's carry: start on the left, end on the right"
+      },
+      "steps": [
+        "Pick up a heavy dumbbell in each hand, bending your knees and keeping your back flat.",
+        "Stand tall with your shoulders back and your arms straight at your sides.",
+        "Grip the dumbbells hard and walk with short, quick steps.",
+        "Keep walking tall for the whole time, then bend your knees to put the dumbbells down."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "1uOs1hP3u4A",
+        "channel": "colossus-fitness",
+        "title": "MUST TRY UNDERRATED EXERCISE! (FARMERS WALK EXPLAINED)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "feet-elevated-inverted-row": {
+      "image_of": "inverted-row",
+      "steps": [
+        "Lie under a sturdy table or low bar that you have tested, and hold it with both hands.",
+        "Put your heels on a chair so your feet are higher than your hands.",
+        "Keep your body in one straight line from head to heels.",
+        "Pull your chest up to the edge and pause for 1 second at the top.",
+        "Lower yourself slowly until your arms are straight."
+      ],
+      "steps_review": true
+    },
+    "flexed-arm-hang": {
+      "steps": [
+        "Hold the bar with both hands and step up so your chin is over the bar.",
+        "Hold this top position with your shoulders down, away from your ears.",
+        "Keep your body still and breathe calmly.",
+        "When you can no longer hold it, lower yourself slowly to straight arms and step down."
+      ],
+      "steps_review": true
+    },
+    "floor-press": {
+      "steps": [
+        "Lie on your back on the floor with your knees bent and your feet flat.",
+        "Hold a dumbbell in each hand above your chest, arms straight.",
+        "Lower the dumbbells until your upper arms touch the floor softly, then pause.",
+        "Press the dumbbells up and slightly in until your arms are straight again."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "AqYFvc9t_vU",
+        "channel": "colossus-fitness",
+        "title": "How To PROPERLY Dumbbell Floor Press (FIX YOUR FORM NOW)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "front-squat": {
+      "image": {
+        "file": "front-squat-a3d47c2e.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Barbell front squat: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the bar in the rack at shoulder height and step close to it.",
+        "Rest the bar on the front of your shoulders, near your neck, and lift your elbows high.",
+        "Lift the bar out, step back, and stand with your feet about shoulder-width apart.",
+        "Sit straight down between your heels and keep your upper body upright.",
+        "Stand back up with your elbows still high so the bar does not roll forward.",
+        "Put the bar back in the rack when you finish the set."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "0dpU0WNiPvo",
+        "channel": "nuffield-health",
+        "title": "Barbell Front Squat | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "glute-bridge": {
+      "image": {
+        "file": "glute-bridge-e301e203.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Glute bridge: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back with your knees bent and your heels close to your hips.",
+        "Keep your ribs down (do not arch your lower back) and rest your arms at your sides.",
+        "Push through your heels and lift your hips up.",
+        "Squeeze your glutes (bottom muscles) for 1 to 2 seconds at the top.",
+        "Lower your hips slowly back to the floor."
+      ],
+      "steps_review": true
+    },
+    "goblet-squat": {
+      "image": {
+        "file": "goblet-squat-e85ad970.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Goblet squat: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold one dumbbell upright at your chest with both hands, elbows pointing down.",
+        "Stand with your feet a little wider than hip-width, toes turned out slightly.",
+        "Sit down between your heels and keep your upper body upright.",
+        "Push the floor away with your whole foot to stand back up.",
+        "Breathe in on the way down and breathe out as you stand up."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "C3b0lvMH0gk",
+        "channel": "girls-gone-strong",
+        "title": "Goblet Squat - How To Do A Goblet Squat",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "hack-squat": {
+      "image": {
+        "file": "hack-squat-43fab19d.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Hack squat (machine): start on the left, end on the right"
+      },
+      "steps": [
+        "Stand on the platform with your back on the pad and your shoulders under the shoulder pads.",
+        "Place your feet about shoulder-width apart in the middle of the platform.",
+        "Release the safety handles and bend your knees deeply to lower yourself under control.",
+        "Drive through the middle of your feet to push back up.",
+        "Put the safety handles back in place before you step out."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "fE5BWPy7uRc",
+        "channel": "colossus-fitness",
+        "title": "How To PROPERLY Hack Squat With Proper Form",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "hammer-curl": {
+      "image": {
+        "file": "hammer-curl-b66186bf.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Hammer curl: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with a dumbbell in each hand, palms facing your body (neutral grip).",
+        "Keep your elbows pinned to your sides.",
+        "Curl the dumbbells up, keeping your palms facing in.",
+        "Lower them slowly until your arms are straight."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "zC3nLlEvin4",
+        "channel": "scottherman-fitness",
+        "title": "How To: Dumbbell Hammer Curl",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "hanging-knee-raise": {
+      "image": {
+        "file": "hanging-knee-raise-1e18fb09.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Hanging knee raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Hang from the bar with straight arms and your body still.",
+        "Curl your pelvis up and bring your knees towards your chest.",
+        "Lower your legs slowly back down.",
+        "Do not swing; stop and reset if your body starts to sway."
+      ],
+      "steps_review": true
+    },
+    "hanging-leg-raise": {
+      "image": {
+        "file": "hanging-leg-raise-daf53783.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Hanging leg raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Hang from the bar with straight arms and straight legs.",
+        "Raise your legs, keeping them straight.",
+        "Curl your pelvis up at the top; do not just lift the legs.",
+        "Lower your legs slowly and do not swing."
+      ],
+      "steps_review": true
+    },
+    "hip-abduction-machine": {
+      "image": {
+        "file": "hip-abduction-machine-0523f285.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Hip abduction machine: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit in the machine with the pads on the outside of your knees.",
+        "Sit tall, or lean slightly forward to feel it more in your bottom muscles.",
+        "Push your knees out against the pads and pause for 1 second.",
+        "Let your knees come back together slowly, without letting the weights slam."
+      ],
+      "steps_review": true
+    },
+    "hip-flexor-stretch": {
+      "image": {
+        "file": "hip-flexor-stretch-a228ab80.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Half-kneeling hip flexor stretch: start on the left, end on the right"
+      },
+      "steps": [
+        "Kneel on one knee with the other foot flat on the floor in front of you.",
+        "Tuck your pelvis under, as if pulling your tailbone forward.",
+        "Squeeze the buttock of the back leg and shift your hips forward a little.",
+        "Hold for 30 to 60 seconds; you should feel a stretch at the front of the back hip.",
+        "Then switch legs and do the other side."
+      ],
+      "steps_review": true
+    },
+    "hip-thrust": {
+      "image": {
+        "file": "hip-thrust-995eaf01.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Barbell hip thrust: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit on the floor with your upper back against the edge of a bench.",
+        "Roll the barbell over your legs until it sits in the fold of your hips.",
+        "Bend your knees and put your feet flat on the floor, about hip-width apart.",
+        "Keep your chin tucked and push through your heels to lift your hips until they are fully straight.",
+        "Pause for 1 second at the top, then lower your hips under control."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "Zp26q4BY5HE",
+        "channel": "girls-gone-strong",
+        "title": "How To Do a Barbell Hip Thrust",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "hollow-body-hold": {
+      "image": {
+        "file": "hollow-body-hold-768e18c8.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Hollow body hold: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back and press your lower back into the floor.",
+        "Lift your shoulders, arms and legs a little off the floor.",
+        "Keep your arms and legs long and low, arms beside your ears.",
+        "Hold this shape with your lower back pressed down the whole time.",
+        "Bend your knees to make it easier."
+      ],
+      "steps_review": true
+    },
+    "incline-bench-press": {
+      "image": {
+        "file": "incline-bench-press-8a9ef0ce.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Incline barbell bench press: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the bench to about 30 degrees and lie back with your eyes under the bar.",
+        "Plant your feet, pinch your shoulder blades together and pull them down.",
+        "Grip the bar a little wider than your shoulders and lift it out of the rack.",
+        "Lower the bar under control to your upper chest.",
+        "Press the bar back up until your arms are straight, and put it back in the rack when you finish.",
+        "Use a spotter (a helper) or the rack's safety bars when the weight is heavy."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "BjGLs6KGWUc",
+        "channel": "nasm",
+        "title": "How to do a Incline Barbell Bench Press | Proper Form & Technique | NASM",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "incline-dumbbell-curl": {
+      "image": {
+        "file": "incline-dumbbell-curl-0aa955fc.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Incline dumbbell curl: start on the left, end on the right"
+      },
+      "steps": [
+        "Set a bench to an incline of 45 to 60 degrees and sit back on it.",
+        "Hold a dumbbell in each hand and let your arms hang down behind your body.",
+        "Keep your elbows still and curl the dumbbells up.",
+        "Lower them slowly until your arms are straight again."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "PAnypqTfEuU",
+        "channel": "colossus-fitness",
+        "title": "How To Do The Incline Dumbbell Curl Correctly",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "incline-dumbbell-press": {
+      "image": {
+        "file": "incline-dumbbell-press-f4f33c95.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Incline dumbbell press: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the bench to about 30 degrees and sit with a dumbbell on each thigh.",
+        "Lie back and bring the dumbbells up to the sides of your chest, feet flat on the floor.",
+        "Keep your elbows under your wrists and press the dumbbells up until your arms are straight.",
+        "Lower them slowly through the full range until you feel a stretch in your chest."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "hChjZQhX1Ls",
+        "channel": "scottherman-fitness",
+        "title": "How To: Dumbbell Incline Press | 3 GOLDEN RULES (MADE BETTER!)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "incline-push-up": {
+      "image": {
+        "file": "incline-push-up-8ee9973a.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Incline push-up (hands on a table or bench): start on the left, end on the right"
+      },
+      "steps": [
+        "Place your hands on a sturdy table, counter or bench that cannot slide, slightly wider than your shoulders.",
+        "Walk your feet back so your body is in one straight line.",
+        "Bend your elbows to lower your chest towards the edge.",
+        "Push back up until your arms are straight.",
+        "A lower surface makes it harder; a higher one makes it easier."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "uDvZtlstGu4",
+        "channel": "girls-gone-strong",
+        "title": "Incline Eccentric Push-Up with Full Reset",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "inverted-row": {
+      "image": {
+        "file": "inverted-row-f6721c65.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Inverted row (sturdy table or bar): start on the left, end on the right"
+      },
+      "steps": [
+        "Find a sturdy table or a low bar, and test first that it holds your weight.",
+        "Lie under it and hold the edge with both hands, a bit wider than your shoulders.",
+        "Keep your body stiff and straight from head to heels, heels on the floor.",
+        "Pull your chest up to the edge, then lower yourself slowly until your arms are straight.",
+        "Move your feet further forward to make it harder, or bend your knees to make it easier."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "VO-pt_XgFho",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Inverted Bodyweight Row ✅ #bodyweighttraining #calisthenics #gymworkout",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "isometric-lateral-raise": {
+      "steps": [
+        "Stand in a door frame with your arms straight down at your sides.",
+        "Press the backs of your wrists against the door frame.",
+        "Push out hard, as if you were raising your arms out to the sides.",
+        "Hold the push for 20 to 45 seconds at a hard effort.",
+        "Keep breathing normally; do not hold your breath."
+      ],
+      "steps_review": true
+    },
+    "isometric-towel-curl": {
+      "steps": [
+        "Stand on the middle of a towel and hold one end in each hand, palms up.",
+        "Bend your elbows to a right angle (90 degrees), elbows at your sides.",
+        "Pull up hard against the towel, as if doing a curl.",
+        "Hold the pull for 20 to 45 seconds.",
+        "Keep breathing the whole time."
+      ],
+      "steps_review": true
+    },
+    "jump-rope": {
+      "image": {
+        "file": "jump-rope-6382c244.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Jump rope: start on the left, end on the right"
+      },
+      "steps": [
+        "You need a skipping rope; hold one handle in each hand.",
+        "Keep your elbows close to your body and turn the rope with your wrists.",
+        "Make small jumps on the balls of your feet (the front part of the foot).",
+        "Land softly and keep a steady rhythm for the whole time."
+      ],
+      "steps_review": true
+    },
+    "jump-squat": {
+      "image": {
+        "file": "jump-squat-8b2a76cb.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Jump squat: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand with your feet about shoulder-width apart, arms at your sides.",
+        "Bend into a quarter to half squat (knees bent a little, up to halfway down).",
+        "Swing your arms and jump straight up.",
+        "Land softly on the balls of your feet (the front part) and bend your knees as you land.",
+        "Stand still and reset your position before the next jump."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "QQWsscOgGkU",
+        "channel": "nuffield-health",
+        "title": "How To Jump Squat | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "kettlebell-swing": {
+      "image": {
+        "file": "kettlebell-swing-840b2030.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Kettlebell swing: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand with your feet a little wider than your shoulders, kettlebell on the floor in front of you.",
+        "Push your hips back (a hinge, not a squat), hold the handle with both hands and swing the bell back between your legs.",
+        "Snap your hips forward hard so the kettlebell swings up to about chest height.",
+        "Let your arms hang loose like ropes; the power comes from your hips, not your arms.",
+        "At the top, stand tall like a plank, with your glutes (bottom muscles) and belly tight.",
+        "Let the bell swing back between your legs and go straight into the next swing."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "sN57oEreWAU",
+        "channel": "nuffield-health",
+        "title": "How To Kettlebell Swing | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "knee-push-up": {
+      "image": {
+        "file": "knee-push-up-83a40a20.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Knee push-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Kneel on a soft surface and place your hands on the floor slightly wider than your shoulders.",
+        "Walk your hands forward until your body is one straight line from knees to head.",
+        "Bend your elbows to lower your chest until it is about a fist's height from the floor.",
+        "Push back up until your arms are straight.",
+        "When this feels easy, move on to full push-ups on your toes."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "PDr5B2jLUOw",
+        "channel": "nasm",
+        "title": "How to do a Modified Push-Up | Proper Form & Technique | NASM",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "lat-pulldown": {
+      "image": {
+        "file": "lat-pulldown-4e883b44.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Lat pulldown: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit at the cable pulldown station and set the pad so your thighs are locked under it.",
+        "Hold the bar with palms facing away, hands wider than your shoulders.",
+        "Lean back a little, keep your chest up and pull the bar down to your upper chest.",
+        "Let the bar rise slowly until your arms are straight.",
+        "Do not swing your body; only your arms and back should move."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "CAwf7n6Luuc",
+        "channel": "scottherman-fitness",
+        "title": "How To: Lat Pulldown | 3 GOLDEN RULES",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "lateral-raise": {
+      "image": {
+        "file": "lateral-raise-991b34e9.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell lateral raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with a light dumbbell in each hand at your sides.",
+        "Raise your arms out to the sides, leading with your elbows.",
+        "Stop at shoulder height, then lower slowly.",
+        "Use a light weight and strict form; do not swing your body."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "-WEZj9ePTYI",
+        "channel": "nuffield-health",
+        "title": "Dumbbell Lateral Raise | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "leg-curl": {
+      "image": {
+        "file": "leg-curl-75d32b85.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Leg curl (lying or seated machine): start on the left, end on the right"
+      },
+      "steps": [
+        "Set the machine so your knees line up with its pivot (the turning point) and the pad sits just above your heels.",
+        "Press your hips down into the bench or seat and hold the handles.",
+        "Curl your heels towards your bottom through the full range of movement.",
+        "Lower the weight slowly back to the start, with full control."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "ELOCsoDSmrg",
+        "channel": "scottherman-fitness",
+        "title": "How To: Seated Leg Curl (Cybex)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "leg-extension": {
+      "image": {
+        "file": "leg-extension-36934e92.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Leg extension: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit in the machine and adjust it so your knees line up with the pivot (the turning point).",
+        "Place the pad on the front of your lower shins, just above your feet, and hold the handles.",
+        "Straighten your legs to lift the weight and pause at the top.",
+        "Lower the weight back down under control."
+      ],
+      "steps_review": true
+    },
+    "leg-press": {
+      "image": {
+        "file": "leg-press-6759ef49.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Leg press: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit in the machine with your back and hips flat on the pad.",
+        "Put your feet in the middle of the platform, about hip-width apart.",
+        "Release the safety handles and bend your knees to bring the platform down slowly.",
+        "Control the bottom: stop before your lower back starts to lift off the pad.",
+        "Push the platform up through your whole foot, but do not lock your knees hard at the top.",
+        "Put the safety handles back in place before you get out."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "K5n2vg3oZa4",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Leg Press (FIX YOUR FORM NOW)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "lying-leg-raise": {
+      "image": {
+        "file": "lying-leg-raise-41fd83f4.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Lying leg raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back with your hands under your hips and your legs straight up.",
+        "Press your lower back into the floor.",
+        "Lower your legs slowly, only as far as your back stays down.",
+        "Raise your legs back up to the start."
+      ],
+      "steps_review": true
+    },
+    "machine-calf-raise": {
+      "image": {
+        "file": "machine-calf-raise-468de4e6.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Standing calf raise (machine): start on the left, end on the right"
+      },
+      "steps": [
+        "Stand in the machine with the pads on your shoulders and the balls of your feet on the edge of the step.",
+        "Lower your heels slowly until you feel a full stretch in your calves.",
+        "Rise up onto your toes as high as you can and pause for 1 second at the top.",
+        "Lower slowly again; do not bounce at the bottom."
+      ],
+      "steps_review": true
+    },
+    "machine-chest-press": {
+      "image": {
+        "file": "machine-chest-press-1ba04641.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Machine chest press: start on the left, end on the right"
+      },
+      "steps": [
+        "Adjust the seat so the handles are at the middle of your chest.",
+        "Sit with your back on the pad and your shoulders down, away from your ears.",
+        "Push the handles forward until your arms are straight but not locked hard.",
+        "Let the handles come back slowly to the start."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "xUm0BiZCWlQ",
+        "channel": "scottherman-fitness",
+        "title": "How To: Chest Press (Cybex)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "machine-fly": {
+      "image": {
+        "file": "machine-fly-fca65181.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Machine fly (pec deck): start on the left, end on the right"
+      },
+      "steps": [
+        "Adjust the seat so the handles are at chest height.",
+        "Sit with your back on the pad and your shoulders down, and hold the handles.",
+        "Bring the handles together in front of your chest and squeeze for 1 second.",
+        "Let them open slowly back to the start."
+      ],
+      "steps_review": true
+    },
+    "machine-lateral-raise": {
+      "image": {
+        "file": "machine-lateral-raise-73409782.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Machine lateral raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the seat so your shoulders are level with the turning point of the machine arms.",
+        "Sit down and place the pads on the outside of your elbows.",
+        "Raise your arms out to the sides up to shoulder height.",
+        "Lower slowly back to the start."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "wRe2-fwSE_Y",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Use The Lateral Raise Machine #shoulderworkout #shoulder #shoulder",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "machine-row": {
+      "image": {
+        "file": "machine-row-0cfeca48.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Machine row: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the seat so the handles are at chest height, and rest your chest on the pad.",
+        "Hold the handles with straight arms.",
+        "Pull the handles back, leading with your elbows.",
+        "Pause for a moment with your shoulder blades squeezed together.",
+        "Let the handles go forward slowly until your arms are straight."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "FU6YQawma2Q",
+        "channel": "colossus-fitness",
+        "title": "How to Properly Use Chest Supported Row Machine (QUICK FIXES)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "machine-shoulder-press": {
+      "image": {
+        "file": "machine-shoulder-press-2daefe68.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Machine shoulder press: start on the left, end on the right"
+      },
+      "steps": [
+        "Adjust the seat so the handles are at shoulder height.",
+        "Sit with your back flat on the pad and hold the handles.",
+        "Press the handles up until your arms are straight.",
+        "Let them come back down slowly to the start."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "3R14MnZbcpw",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Shoulder Machine Press (LEARN FAST)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "mountain-climber": {
+      "image": {
+        "file": "mountain-climber-c6acb081.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Mountain climber: start on the left, end on the right"
+      },
+      "steps": [
+        "Start in a plank on straight arms, hands under your shoulders and body straight.",
+        "Drive one knee towards your chest, then switch legs quickly.",
+        "Keep your hips low and in line with your body.",
+        "Keep moving at a fast pace and keep breathing."
+      ],
+      "steps_review": true
+    },
+    "negative-pull-up": {
+      "image": {
+        "file": "negative-pull-up-135dd17e.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Negative pull-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold the bar with both hands and jump or step up so your chin is over the bar.",
+        "Keep your shoulders down and your body still.",
+        "Lower yourself slowly over 3 to 5 seconds until your arms are straight.",
+        "Put your feet down, reset, and repeat."
+      ],
+      "steps_review": true
+    },
+    "nordic-curl": {
+      "image": {
+        "file": "nordic-curl-c792245e.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Nordic hamstring curl: start on the left, end on the right"
+      },
+      "steps": [
+        "Kneel on a soft surface and hook your ankles under something heavy and stable, or have a partner hold them.",
+        "Keep a straight line from your knees to your head, with your hips straight.",
+        "Lean forward and lower your body as slowly as you can.",
+        "Catch yourself with your hands, then push back up with your hands to the start."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "_e9vFU9-tkc",
+        "channel": "e3-rehab",
+        "title": "How to Set Up, Perform, & Program Nordic Hamstring Curls (Progressions | Regressions | Alternatives)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "overhead-press": {
+      "image": {
+        "file": "overhead-press-283eb93f.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Standing barbell overhead press: start on the left, end on the right"
+      },
+      "steps": [
+        "Set the bar in the rack at about shoulder height and grip it just wider than your shoulders.",
+        "Lift the bar out, step back, and rest it on the front of your shoulders.",
+        "Squeeze your glutes (bottom muscles) and your belly so your body stays straight.",
+        "Press the bar straight up close to your face, moving your head back a little to let it pass.",
+        "At the top, push your head through (forward) so the bar is over the middle of your head.",
+        "Lower the bar under control to your shoulders, and put it back in the rack when you finish."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "cGnhixvC8uA",
+        "channel": "nasm",
+        "title": "How to do a Barbell Overhead Press",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "overhead-triceps-extension": {
+      "image": {
+        "file": "overhead-triceps-extension-5410497a.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Overhead dumbbell triceps extension: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit or stand tall and hold one dumbbell with both hands above your head.",
+        "Keep your elbows pointing forward and close to your head.",
+        "Bend your elbows and lower the dumbbell behind your head to a deep stretch.",
+        "Straighten your arms to push the dumbbell back up.",
+        "Keep your ribs down so your lower back does not arch."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "v1qDINLCb8Q",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Overhead Dumbbell Tricep Extension (FIX THIS!)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "pallof-press": {
+      "image": {
+        "file": "pallof-press-f207fcde.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Band Pallof press: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix the band at chest height and stand side-on to the anchor.",
+        "Hold the band with both hands at your chest and step away until it is tight.",
+        "Press your hands straight out in front of you without letting your body turn.",
+        "Hold for 2 seconds, then bring your hands back to your chest.",
+        "Finish one side, then turn around and do the other side."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "FJjzngyrXwY",
+        "channel": "girls-gone-strong",
+        "title": "Standing Pallof Press with Band",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "pike-push-up": {
+      "image": {
+        "file": "pike-push-up-8ff39024.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Pike push-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Start in a push-up position, then walk your feet in and lift your hips high into an upside-down V.",
+        "Bend your elbows and lower your head towards a point on the floor a little in front of your hands.",
+        "Push back up until your arms are straight, keeping your hips high.",
+        "To make it harder, put your feet on a box or a sturdy chair."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "XckEEwa1BPI",
+        "channel": "nasm",
+        "title": "How to do a Pike Push-Up",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "pistol-squat": {
+      "image": {
+        "file": "pistol-squat-c06ba2d5.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Pistol squat: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand on one leg and lift the other leg straight out in front of you.",
+        "Reach both arms forward to help with balance.",
+        "Bend the standing knee and lower yourself slowly, keeping the heel of that foot on the floor.",
+        "Go as low as you can control, then push up through the whole foot to stand.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "ZiCxehLje9g",
+        "channel": "hybrid-calisthenics",
+        "title": "You CAN do one leg squats, my friend!",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "plank": {
+      "image": {
+        "file": "plank-97da8a34.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Plank: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie face down and put your elbows on the floor under your shoulders.",
+        "Lift your body so it is straight from head to heels, resting on forearms and toes.",
+        "Squeeze your buttocks and keep your ribs pulled down.",
+        "Hold this position and keep breathing normally."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "QpOgJLqeo14",
+        "channel": "nuffield-health",
+        "title": "How To Plank | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "prone-t-raise": {
+      "image": {
+        "file": "prone-t-raise-33197bd5.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Prone T-raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie face down on the floor with your arms straight out to the sides, like a T.",
+        "Turn your thumbs up towards the ceiling.",
+        "Lift your arms off the floor by squeezing your shoulder blades together.",
+        "Pause for 2 seconds at the top, then lower slowly.",
+        "Keep your forehead down and your neck relaxed."
+      ],
+      "steps_review": true
+    },
+    "pull-up": {
+      "image": {
+        "file": "pull-up-ed57bf09.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Pull-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold the bar with palms facing away, hands a bit wider than your shoulders.",
+        "Start from a dead hang: arms straight and feet off the floor.",
+        "Pull yourself up by driving your elbows down towards your ribs.",
+        "Bring your chin over the bar, then lower yourself slowly to straight arms.",
+        "If you cannot do one yet, build up with a band or with slow lowering only (negatives)."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "Q5c9vxVF2HM",
+        "channel": "nuffield-health",
+        "title": "How to Perform a Wide Grip Pullup | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "push-up": {
+      "image": {
+        "file": "push-up-cad7a3df.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Push-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Place your hands on the floor slightly wider than your shoulders.",
+        "Step your feet back so your body forms one straight line from head to heels.",
+        "Bend your elbows to lower your chest until it is about a fist's height from the floor.",
+        "Push back up until your arms are straight, keeping your body in line.",
+        "To make it harder: lower more slowly, raise your hands on two stable objects to go deeper, or put your feet up."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "WDIpL0pjun0",
+        "channel": "nasm",
+        "title": "How to do a Push-Up | Proper Form & Technique | NASM",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "reverse-crunch": {
+      "image": {
+        "file": "reverse-crunch-44a49aea.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Reverse crunch: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back with your knees bent, feet off the floor and arms by your sides.",
+        "Roll your pelvis up towards your ribs, lifting your hips a little off the floor.",
+        "Lower your hips slowly back down.",
+        "Use your stomach muscles, not a swing of the legs."
+      ],
+      "steps_review": true
+    },
+    "reverse-fly": {
+      "image": {
+        "file": "reverse-fly-19a472ad.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell reverse fly: start on the left, end on the right"
+      },
+      "steps": [
+        "Hold a light dumbbell in each hand and bend forward from the hips, back flat.",
+        "Let your arms hang down with a slight bend in the elbows.",
+        "Raise your arms out to the sides, leading with your little fingers.",
+        "Squeeze your shoulder blades at the top, then lower slowly.",
+        "Use a light weight so the back of your shoulders does the work."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "buuYPLVXsJg",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Dumbbell Rear Delt Fly | Reverse Dumbbell Fly Tutorial",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "reverse-lunge": {
+      "image": {
+        "file": "reverse-lunge-6058fd84.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell reverse lunge: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with a dumbbell in each hand at your sides.",
+        "Take a step straight back with one foot, not out to the side.",
+        "Lower your back knee towards the floor while your front heel stays down.",
+        "Push through your front foot to come back to standing.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true
+    },
+    "reverse-nordic": {
+      "steps": [
+        "Kneel upright on a soft surface, knees hip-width apart, upper body tall.",
+        "Keep your hips straight so your body is one line from knees to head.",
+        "Lean back slowly as one line; you will feel the front of your thighs work.",
+        "Go back only as far as you can return from, then come back up to upright."
+      ],
+      "steps_review": true
+    },
+    "reverse-pec-deck": {
+      "image": {
+        "file": "reverse-pec-deck-e3bf90d5.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Reverse pec deck: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit facing the machine with your chest on the pad.",
+        "Hold the handles with long arms and a slight bend in the elbows.",
+        "Sweep your arms out wide and back.",
+        "Pause for 1 second, then return slowly."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "dC7jhEk-29A",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Reverse Pec Deck Fly (DO THIS)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "reverse-snow-angel": {
+      "image": {
+        "file": "reverse-snow-angel-885a849d.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Reverse snow angel: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie face down with your hands by your hips, palms facing down.",
+        "Lift your arms a little off the floor.",
+        "Sweep your arms out to the sides and up over your head in a wide arc.",
+        "Sweep them back down to your hips the same way.",
+        "Keep your arms off the floor the whole way."
+      ],
+      "steps_review": true
+    },
+    "romanian-deadlift": {
+      "image": {
+        "file": "romanian-deadlift-20dcc571.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Romanian deadlift: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall holding the bar in front of your thighs, hands just outside your legs.",
+        "Keep your knees slightly bent (soft) and push your hips back.",
+        "Let the bar slide down along your thighs while your back stays straight (neutral).",
+        "Stop when you feel a stretch in the back of your thighs (hamstrings).",
+        "Push your hips forward to stand back up tall."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "7j-2w4-P14I",
+        "channel": "nuffield-health",
+        "title": "Romanian Deadlift | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "rowing-machine": {
+      "image": {
+        "file": "rowing-machine-fe749337.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Rowing machine: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit on the seat, strap in your feet and hold the handle with straight arms.",
+        "Push with your legs first, then lean back a little, then pull the handle to your lower ribs.",
+        "Go back in reverse order: arms forward, lean forward, then bend your legs.",
+        "Do not yank the handle with your arms; your legs do most of the work.",
+        "Keep a smooth, steady rhythm for the whole time."
+      ],
+      "steps_review": true
+    },
+    "running": {
+      "image": {
+        "file": "running-2fac47a7.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Running (easy / intervals): start on the left, end on the right",
+        "shows": "on a treadmill"
+      },
+      "steps": [
+        "Walk for a few minutes first to warm up.",
+        "Run mostly at an easy pace where you can still talk.",
+        "Land softly with your feet under your body and keep your steps short.",
+        "Increase your weekly distance by no more than 10 percent.",
+        "Do faster intervals at most 1 to 2 times a week."
+      ],
+      "steps_review": true
+    },
+    "seated-cable-row": {
+      "image": {
+        "file": "seated-cable-row-36792767.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Seated cable row: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit at the cable row seat with your feet on the foot plates and your knees slightly bent.",
+        "Hold the handle with straight arms and sit up with your chest tall.",
+        "Pull the handle to your lower belly, bringing your elbows back.",
+        "Squeeze your shoulder blades together at the end.",
+        "Let the handle go forward slowly until your arms are straight again.",
+        "Keep your back straight; do not rock your body to move the weight."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "GZbfZ033f74",
+        "channel": "scottherman-fitness",
+        "title": "How To: Seated Low Row (LF Cable)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "seated-calf-raise": {
+      "image": {
+        "file": "seated-calf-raise-9b7517ea.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Seated calf raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Sit in the machine with the balls of your feet on the platform and the pad on your thighs, just above the knees.",
+        "Release the safety lever and lower your heels slowly as far as they go.",
+        "Pause in the stretch at the bottom.",
+        "Push up onto your toes as high as you can, using the full range.",
+        "Lower slowly back down, and put the safety lever back when you finish."
+      ],
+      "steps_review": true
+    },
+    "shrug": {
+      "image": {
+        "file": "shrug-99a3b305.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell shrug: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with a dumbbell in each hand at your sides.",
+        "Lift your shoulders straight up towards your ears.",
+        "Pause at the top, then lower slowly.",
+        "Do not roll your shoulders; move only up and down."
+      ],
+      "steps_review": true
+    },
+    "side-plank": {
+      "image": {
+        "file": "side-plank-b391856f.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Side plank: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your side with your elbow under your shoulder and your legs straight.",
+        "Lift your hips so your body is in a straight line from head to feet.",
+        "Hold your hips up and do not let them drop.",
+        "Keep breathing, then switch to the other side."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "2XjPWCwzppc",
+        "channel": "girls-gone-strong",
+        "title": "Side Plank",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "single-leg-calf-raise": {
+      "image": {
+        "file": "single-leg-calf-raise-750867a3.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Single-leg calf raise: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand on the ball of one foot on a step and hold a wall for balance.",
+        "Lift the other foot off the step.",
+        "Lower your heel until you feel a full stretch at the bottom.",
+        "Rise up onto your toes as high as you can and pause for 1 second at the top.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true
+    },
+    "single-leg-glute-bridge": {
+      "image": {
+        "file": "single-leg-glute-bridge-bcd2c1ff.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Single-leg glute bridge: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on your back with your knees bent and your feet flat on the floor.",
+        "Lift one foot off the floor and straighten that leg.",
+        "Push through the heel of the foot on the floor and lift your hips, keeping them level.",
+        "Lower your hips slowly back to the floor.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "vvOQMGh5Glw",
+        "channel": "nuffield-health",
+        "title": "How To Single Leg Hip Raise | Nuffield Health",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "single-leg-rdl": {
+      "image": {
+        "file": "single-leg-rdl-1218439e.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Single-leg Romanian deadlift: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand on one leg with a dumbbell in the opposite hand, standing knee slightly bent.",
+        "Lean your chest forward and reach the free leg back behind you.",
+        "Keep your hips square to the floor; do not let them turn open.",
+        "Move slowly, go down until you feel a stretch, then come back up.",
+        "Finish all reps on one leg, then switch sides."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "gPnUTh0k0kc",
+        "channel": "girls-gone-strong",
+        "title": "How to Do a Single-Leg Romanian Deadlift",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "single-leg-sliding-leg-curl": {
+      "steps": [
+        "Lie on your back on a smooth floor with one heel on a towel and the other leg lifted up.",
+        "Lift your hips up high and keep them there.",
+        "Pull the heel on the towel in towards your bottom.",
+        "Slide the foot back out over 3 seconds.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true
+    },
+    "sissy-squat": {
+      "steps": [
+        "Stand with your feet hip-width apart and hold a sturdy support, such as a door frame.",
+        "Rise onto the balls of your feet.",
+        "Let your knees travel forward and lean back, keeping your hips straight (do not bend at the hips).",
+        "Push back up to standing with the front of your thighs.",
+        "Use only part of the range at first, and go deeper over time."
+      ],
+      "steps_review": true
+    },
+    "skull-crusher": {
+      "image": {
+        "file": "skull-crusher-83e95d41.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "EZ-bar skull crusher: start on the left, end on the right"
+      },
+      "steps": [
+        "Lie on a bench and hold a curved (EZ) bar above your chest with straight arms.",
+        "Angle your upper arms slightly back towards your head.",
+        "Keep your elbows narrow and bend them to lower the bar to your forehead or just behind it.",
+        "Straighten your elbows to push the bar back up.",
+        "Move slowly and keep full control of the bar near your face."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "OQ4TWXkZjTc",
+        "channel": "renaissance-periodization",
+        "title": "THIS is a Proper Skullcrusher",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "sliding-leg-curl": {
+      "steps": [
+        "Lie on your back on a smooth floor with your heels on a towel and your arms at your sides.",
+        "Lift your hips up so your body forms a line from shoulders to knees.",
+        "Pull your heels in towards your bottom, keeping your hips up.",
+        "Slide your feet out slowly until your legs are straight again."
+      ],
+      "steps_review": true
+    },
+    "split-squat": {
+      "image": {
+        "file": "split-squat-0348b0f3.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Split squat: start on the left, end on the right",
+        "shows": "with dumbbells"
+      },
+      "steps": [
+        "Stand in a long stance: one foot forward, one foot back, toes pointing forward.",
+        "Lift the back heel so you stand on the ball of the back foot.",
+        "Lower your back knee straight down towards the floor, keeping your upper body tall.",
+        "Push through your front foot to rise back up without moving your feet.",
+        "Finish all reps on one leg, then switch sides."
+      ],
+      "steps_review": true
+    },
+    "stair-climb": {
+      "image": {
+        "file": "stair-climb-e6f67da7.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Stair climbing: start on the left, end on the right",
+        "shows": "on a stair machine"
+      },
+      "steps": [
+        "Find a set of stairs and stand tall at the bottom.",
+        "Put your whole foot on each step as you climb.",
+        "Use the rail only lightly, for balance.",
+        "Keep a steady pace and walk down carefully."
+      ],
+      "steps_review": true
+    },
+    "standing-dumbbell-press": {
+      "image": {
+        "file": "standing-dumbbell-press-a9c34898.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Standing dumbbell shoulder press: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand with your feet hip-width apart and hold the dumbbells at your shoulders.",
+        "Squeeze your glutes (bottom muscles) and keep your ribs down, so you do not arch your back.",
+        "Press the dumbbells straight up until your arms are straight.",
+        "Lower them under control back to your shoulders."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "vlFGTI5JzjI",
+        "channel": "colossus-fitness",
+        "title": "How To PROPERLY Dumbbell Shoulder Press (LEARN FAST)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "step-up": {
+      "image": {
+        "file": "step-up-3637df54.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Dumbbell step-up: start on the left, end on the right"
+      },
+      "steps": [
+        "Use a box, bench or stair step at knee height or lower, and hold a dumbbell in each hand.",
+        "Place one whole foot on the step, heel included.",
+        "Drive up with the top leg until you stand on the step; do not push off with the back foot.",
+        "Lower yourself slowly back down.",
+        "Finish all reps on one leg, then switch to the other leg."
+      ],
+      "steps_review": true
+    },
+    "suitcase-carry": {
+      "steps": [
+        "Pick up one dumbbell in one hand, like a suitcase.",
+        "Stand tall with your ribs down and your shoulders level.",
+        "Walk forward without leaning to either side.",
+        "Keep walking for the whole time, then switch hands and repeat."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "UFV61B5kwW8",
+        "channel": "colossus-fitness",
+        "title": "How to PROPERLY Do A Suitcase Carry (Farmers Walk Variation) #gripstrength #strengthtraining #gym",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "thoracic-rotation": {
+      "steps": [
+        "Lie on your side with your knees bent and stacked on top of each other.",
+        "Stretch both arms out in front of you, palms together.",
+        "Open your top arm up and over to the other side, like opening a book.",
+        "Follow your hand with your eyes and breathe out as you turn.",
+        "Keep your knees together, return slowly, and switch sides when you finish."
+      ],
+      "steps_review": true
+    },
+    "towel-door-row": {
+      "image": {
+        "file": "towel-door-row-e30766b2.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Towel door row: start on the left, end on the right",
+        "shows": "holding a door frame"
+      },
+      "steps": [
+        "Close a solid door and wrap a towel around both door handles.",
+        "Hold one end of the towel in each hand and stand with your feet close to the door.",
+        "Lean back until your arms are straight, keeping your body in a straight line.",
+        "Pull your chest towards the door, driving your elbows back.",
+        "Lower yourself back slowly until your arms are straight.",
+        "Stand on the side where you push the door to open it, so your pull keeps it shut."
+      ],
+      "steps_review": true
+    },
+    "trap-bar-deadlift": {
+      "image": {
+        "file": "trap-bar-deadlift-41ac933b.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Trap-bar deadlift: start on the left, end on the right"
+      },
+      "steps": [
+        "Step inside the trap bar (the six-sided bar) and stand in the centre, feet hip-width apart.",
+        "Bend down and hold the side handles with straight arms.",
+        "Lift your chest and keep your back straight.",
+        "Drive through the floor with your legs to stand up tall.",
+        "Lower the bar under control to the floor by bending your hips and knees."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "jhqMjJnpbQk",
+        "channel": "girls-gone-strong",
+        "title": "Trap Bar Deadlift - How To Do A Trap Bar Deadlift",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "triceps-pushdown": {
+      "image": {
+        "file": "triceps-pushdown-3ba72fa1.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Cable triceps pushdown: start on the left, end on the right"
+      },
+      "steps": [
+        "Fix a bar or rope to the high cable and stand facing it.",
+        "Hold it with your elbows pinned to your sides, forearms up.",
+        "Push down until your arms are fully straight.",
+        "Let your forearms come back up slowly, keeping your elbows still."
+      ],
+      "steps_review": true,
+      "video": {
+        "id": "_w-HpW70nSQ",
+        "channel": "scottherman-fitness",
+        "title": "HOW TO: Cable Triceps Pushdown || 3 Golden Rules (FOR GROWTH)",
+        "seconds": null,
+        "checked_on": "2026-11-29"
+      },
+      "video_review": true
+    },
+    "walking-lunge": {
+      "image": {
+        "file": "walking-lunge-224855bd.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Walking lunge (dumbbells): start on the left, end on the right"
+      },
+      "steps": [
+        "Stand tall with a dumbbell in each hand at your sides.",
+        "Take a controlled step forward and bend both knees.",
+        "Lower until your back knee is close to the floor, with your upper body tall.",
+        "Push through your front foot and bring your back foot forward into the next step.",
+        "Alternate legs with each step as you walk forward."
+      ],
+      "steps_review": true
+    },
+    "wall-sit": {
+      "image": {
+        "file": "wall-sit-1c4db0c3.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "Wall sit: start on the left, end on the right"
+      },
+      "steps": [
+        "Stand with your back against a wall and walk your feet forward.",
+        "Slide down until your thighs are parallel to the floor and your knees are over your ankles.",
+        "Keep your back flat on the wall and hold this position.",
+        "Breathe steadily the whole time; to progress, hold a lower position."
+      ],
+      "steps_review": true
+    },
+    "worlds-greatest-stretch": {
+      "image": {
+        "file": "worlds-greatest-stretch-c33eac27.png",
+        "w": 1024,
+        "h": 512,
+        "alt": "World's greatest stretch: start on the left, end on the right"
+      },
+      "steps": [
+        "Step one foot forward into a long lunge and put both hands on the floor.",
+        "Bring the elbow on the side of your front foot down towards the inside of that foot.",
+        "Turn your chest and reach that arm up to the sky, eyes following your hand.",
+        "Bring the hand back down, then step back and switch sides.",
+        "As a warm-up, do 5 on each side."
+      ],
+      "steps_review": true
+    }
+  }
+}

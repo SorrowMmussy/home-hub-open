@@ -1,0 +1,32 @@
+services:
+  hub:
+    build:
+      context: .
+      args:
+        # Feature modules to include, space-separated folder names under features/.
+        # Default: all of them. HUB_FEATURES="" builds the core alone.
+        HUB_FEATURES: "${HUB_FEATURES-hub-tasks hub-status hub-morning hub-gifts hub-fitness hub-trading}"
+    image: homehub:local
+    restart: unless-stopped
+    ports:
+      # Loopback only. Put a reverse proxy with HTTPS (Caddy, nginx) in front for remote access.
+      - "127.0.0.1:${HUB_HOST_PORT:-8100}:8100"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # The container must listen on all interfaces; the port mapping above limits exposure.
+      HUB_HOST: 0.0.0.0
+      HUB_DATABASE_URL: sqlite:////data/hub.db
+    volumes:
+      - hub-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+volumes:
+  hub-data:

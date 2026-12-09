@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node", "@testing-library/jest-dom"],
+    "typeRoots": ["../../web/node_modules/@types", "../../web/node_modules"],
+    "baseUrl": ".",
+    "paths": {
+      "@homehub/sdk": ["../../web/sdk/src/index.ts"],
+      "*": ["../../web/node_modules/@types/*", "../../web/node_modules/*"]
+    }
+  },
+  "include": ["ui", "vitest.config.ts", "vitest.setup.ts"]
+}

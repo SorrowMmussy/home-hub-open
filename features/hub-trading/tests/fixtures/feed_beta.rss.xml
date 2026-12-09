@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic RSS 2.0 feed carrying the same Fed story with other tracking. Made up. -->
+<rss version="2.0">
+  <channel>
+    <title>Beta Wire</title>
+    <item>
+      <title>Fed holds rates steady in an example story</title>
+      <link>http://www.news.example.com/2026/03/18/fed-holds-rates.html/?cmpid=beta</link>
+      <guid isPermaLink="false">beta-77</guid>
+      <description>Policymakers left rates unchanged and pointed to inflation.</description>
+      <pubDate>Wed, 18 Mar 2026 18:07:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tariffs on imported steel to rise next month, officials say</title>
+      <link>https://beta.example.com/tariffs-steel</link>
+      <pubDate>2026-03-18 15:00:00</pubDate>
+    </item>
+  </channel>
+</rss>

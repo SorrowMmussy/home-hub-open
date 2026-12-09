@@ -1,0 +1,5819 @@
+[
+  {
+    "id": "varskeciai-light",
+    "name_en": "Light quark pancakes (syrniki)",
+    "short_en": "Quark pancakes",
+    "name_lt": "Lengvi varškėčiai",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 25,
+    "total_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-9",
+        "amount": 400
+      },
+      {
+        "id": "eggs",
+        "amount": 1
+      },
+      {
+        "id": "oats",
+        "amount": 40
+      },
+      {
+        "id": "honey",
+        "amount": 10
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 5
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 100
+      },
+      {
+        "id": "frozen-berries",
+        "amount": 100
+      }
+    ],
+    "steps": [
+      "Mix quark, egg, oats (or blitz oats to flour) and honey into a thick dough.",
+      "Shape 8 small patties with wet hands.",
+      "Fry on a lightly oiled non-stick pan 3-4 min per side on medium heat (or bake 20 min at 190 °C).",
+      "Serve with yogurt and thawed berries."
+    ],
+    "tags": [
+      "lt-classic"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "griki-kosee-kefyras",
+    "name_en": "Buckwheat porridge with kefir",
+    "short_en": "Buckwheat & kefir",
+    "name_lt": "Grikių košė su kefyru",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 20,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "buckwheat",
+        "amount": 70
+      },
+      {
+        "id": "kefir",
+        "amount": 250
+      },
+      {
+        "id": "butter",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Rinse buckwheat, add 2x water and salt, bring to boil.",
+      "Cover and simmer 12-15 min until water is absorbed.",
+      "Stir in a little butter.",
+      "Serve with a glass of cold kefir (classic LT pairing)."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "overnight-oats",
+    "name_en": "Overnight oats",
+    "short_en": "Overnight oats",
+    "name_lt": "Per naktį brinkinta avižinė košė",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 5,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "oats",
+        "amount": 60
+      },
+      {
+        "id": "milk",
+        "amount": 150
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 100
+      },
+      {
+        "id": "chia",
+        "amount": 10
+      },
+      {
+        "id": "frozen-blueberries",
+        "amount": 80
+      },
+      {
+        "id": "honey",
+        "amount": 8
+      }
+    ],
+    "steps": [
+      "Mix oats, milk, yogurt and chia in a jar.",
+      "Top with frozen blueberries and honey.",
+      "Refrigerate overnight (min 4 h).",
+      "Eat cold or warm 1 min in microwave."
+    ],
+    "tags": [
+      "no-cook",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": "Soaks overnight in the fridge (not counted in total_min)."
+  },
+  {
+    "id": "protein-oats",
+    "name_en": "Protein porridge",
+    "short_en": "Protein porridge",
+    "name_lt": "Baltyminė avižinė košė",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 8,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "oats",
+        "amount": 60
+      },
+      {
+        "id": "milk",
+        "amount": 250
+      },
+      {
+        "id": "whey-protein",
+        "amount": 25
+      },
+      {
+        "id": "bananas",
+        "amount": 120
+      },
+      {
+        "id": "peanut-butter",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Cook oats in milk 3-5 min, stirring.",
+      "Take off heat, let cool 1 min, stir in whey (prevents clumping).",
+      "Top with sliced banana and peanut butter."
+    ],
+    "tags": [
+      "quick",
+      "high-fiber"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "omelette-veg",
+    "name_en": "Vegetable omelette",
+    "short_en": "Veggie omelette",
+    "name_lt": "Daržovių omletas",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 10,
+    "total_min": 10,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 3
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 60
+      },
+      {
+        "id": "spinach",
+        "amount": 30
+      },
+      {
+        "id": "semi-hard-cheese",
+        "amount": 20
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 1
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.5
+      }
+    ],
+    "steps": [
+      "Whisk eggs with salt and pepper.",
+      "Sauté diced pepper 2 min in oil, add spinach until wilted.",
+      "Pour in eggs, cook on low heat, lid on, 3-4 min.",
+      "Sprinkle grated cheese, fold and serve."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "scrambled-eggs-rye",
+    "name_en": "Scrambled eggs on rye",
+    "short_en": "Scrambled eggs on rye",
+    "name_lt": "Kiaušinienė su rugine duona",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 8,
+    "total_min": 8,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 3
+      },
+      {
+        "id": "rye-bread",
+        "amount": 60
+      },
+      {
+        "id": "tomatoes",
+        "amount": 120
+      },
+      {
+        "id": "green-onion",
+        "amount": 10
+      },
+      {
+        "id": "butter",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Melt butter on low heat, add whisked eggs and salt.",
+      "Stir slowly until just set (soft curds).",
+      "Serve on rye bread with sliced tomato and spring onion."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "varske-su-grietine",
+    "name_en": "Savoury quark bowl with radish and dill",
+    "short_en": "Savoury quark bowl",
+    "name_lt": "Varškė su grietine, krapais ir ridikėliais",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 5,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-9",
+        "amount": 200
+      },
+      {
+        "id": "sour-cream",
+        "amount": 30
+      },
+      {
+        "id": "dill",
+        "amount": 5
+      },
+      {
+        "id": "radish",
+        "amount": 60
+      },
+      {
+        "id": "rye-bread",
+        "amount": 40
+      }
+    ],
+    "steps": [
+      "Mash quark with sour cream and pinch of salt.",
+      "Add chopped dill and sliced radishes.",
+      "Eat with a slice of rye bread. Sweet version: skip dill/radish, add honey + berries."
+    ],
+    "tags": [
+      "no-cook",
+      "lt-classic",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "skyr-bowl",
+    "name_en": "Skyr bowl with berries and nuts",
+    "short_en": "Skyr berry bowl",
+    "name_lt": "Skyro dubenėlis su uogomis ir riešutais",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 3,
+    "total_min": 3,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "skyr",
+        "amount": 250
+      },
+      {
+        "id": "frozen-berries",
+        "amount": 100
+      },
+      {
+        "id": "walnuts",
+        "amount": 15
+      },
+      {
+        "id": "oats",
+        "amount": 20
+      },
+      {
+        "id": "honey",
+        "amount": 8
+      }
+    ],
+    "steps": [
+      "Spoon skyr into a bowl.",
+      "Top with thawed berries, oats and chopped walnuts.",
+      "Drizzle honey."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "cottage-pancakes-oat",
+    "name_en": "Oat-quark pancakes",
+    "short_en": "Oat-quark pancakes",
+    "name_lt": "Avižiniai blynai su varške",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 20,
+    "total_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "oats",
+        "amount": 80
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 250
+      },
+      {
+        "id": "eggs",
+        "amount": 2
+      },
+      {
+        "id": "milk",
+        "amount": 100
+      },
+      {
+        "id": "bananas",
+        "amount": 120
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 5
+      }
+    ],
+    "steps": [
+      "Blend oats, quark, eggs, milk and banana into batter.",
+      "Rest 5 min.",
+      "Fry small pancakes on lightly oiled pan 2 min per side.",
+      "Serve with the remaining banana or berries."
+    ],
+    "tags": [
+      "budget"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "millet-porridge-pumpkin",
+    "name_en": "Millet porridge with pumpkin",
+    "short_en": "Millet pumpkin porridge",
+    "name_lt": "Sorų košė su moliūgu",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 10,
+    "total_min": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "millet",
+        "amount": 100
+      },
+      {
+        "id": "pumpkin",
+        "amount": 200
+      },
+      {
+        "id": "milk",
+        "amount": 400
+      },
+      {
+        "id": "honey",
+        "amount": 15
+      },
+      {
+        "id": "cinnamon",
+        "amount": 1
+      },
+      {
+        "id": "butter",
+        "amount": 5
+      }
+    ],
+    "steps": [
+      "Rinse millet with boiling water.",
+      "Simmer diced pumpkin and millet in milk + 200 ml water ~20 min.",
+      "Season with honey, cinnamon and a knob of butter."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "egg-muffins",
+    "name_en": "Egg muffins with ham and pepper",
+    "short_en": "Egg muffins",
+    "name_lt": "Kiaušinių keksiukai (iš anksto)",
+    "meal_types": [
+      "breakfast",
+      "snack"
+    ],
+    "active_min": 10,
+    "total_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 6
+      },
+      {
+        "id": "ham-cooked",
+        "amount": 100
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 100
+      },
+      {
+        "id": "spinach",
+        "amount": 40
+      },
+      {
+        "id": "semi-hard-cheese",
+        "amount": 40
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Heat oven to 180 °C, grease a 12-hole muffin tin.",
+      "Divide chopped ham, pepper and spinach into holes.",
+      "Pour in whisked salted eggs, top with cheese.",
+      "Bake 18-20 min. Keeps 3 days in the fridge."
+    ],
+    "tags": [
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "kefir-smoothie",
+    "name_en": "Kefir berry smoothie",
+    "short_en": "Kefir berry smoothie",
+    "name_lt": "Kefyro ir uogų kokteilis",
+    "meal_types": [
+      "snack",
+      "breakfast"
+    ],
+    "active_min": 3,
+    "total_min": 3,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "kefir",
+        "amount": 300
+      },
+      {
+        "id": "frozen-berries",
+        "amount": 100
+      },
+      {
+        "id": "bananas",
+        "amount": 60
+      },
+      {
+        "id": "whey-protein",
+        "amount": 20
+      }
+    ],
+    "steps": [
+      "Blend everything until smooth.",
+      "Drink immediately."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "toast-cottage-egg",
+    "name_en": "Rye toast with cottage cheese & egg",
+    "short_en": "Rye toast, cottage & egg",
+    "name_lt": "Duona su grūdėtąja varške ir kiaušiniu",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 12,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "rye-bread",
+        "amount": 60
+      },
+      {
+        "id": "cottage-cheese-grainy",
+        "amount": 100
+      },
+      {
+        "id": "eggs",
+        "amount": 1
+      },
+      {
+        "id": "cucumbers",
+        "amount": 80
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.5
+      }
+    ],
+    "steps": [
+      "Boil egg 8 min, cool and slice.",
+      "Toast rye bread.",
+      "Spread cottage cheese, top with egg and cucumber, pepper."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-rice-bowl",
+    "name_en": "Chicken rice bowl",
+    "short_en": "Chicken rice bowl",
+    "name_lt": "Vištienos ir ryžių dubenėlis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "amount": 300
+      },
+      {
+        "id": "rice-basmati",
+        "amount": 140
+      },
+      {
+        "id": "frozen-broccoli",
+        "amount": 300
+      },
+      {
+        "id": "soy-sauce",
+        "amount": 20
+      },
+      {
+        "id": "honey",
+        "amount": 10
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Cook rice per pack (~12 min).",
+      "Cut chicken into strips, fry in oil 6-7 min.",
+      "Add minced garlic, soy sauce and honey; reduce 1 min to glaze.",
+      "Steam or microwave broccoli; assemble bowls."
+    ],
+    "tags": [
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "buckwheat-chicken-mushroom",
+    "name_en": "Buckwheat with chicken & mushrooms",
+    "short_en": "Chicken buckwheat mushroom",
+    "name_lt": "Grikiai su vištiena ir pievagrybiais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "buckwheat",
+        "amount": 140
+      },
+      {
+        "id": "chicken-thigh",
+        "amount": 300
+      },
+      {
+        "id": "mushrooms",
+        "amount": 250
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "sour-cream",
+        "amount": 40
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "dill",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Boil buckwheat (1:2 water) 15 min.",
+      "Brown diced chicken in oil 5 min, add onion and sliced mushrooms, cook 8 min.",
+      "Stir in sour cream, season.",
+      "Serve over buckwheat with dill."
+    ],
+    "tags": [
+      "lt-classic",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "saltibarsciai",
+    "name_en": "Cold beet soup",
+    "short_en": "Cold beet soup",
+    "name_lt": "Šaltibarščiai",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 35,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "kefir",
+        "amount": 1000
+      },
+      {
+        "id": "beetroot-cooked",
+        "amount": 300
+      },
+      {
+        "id": "cucumbers",
+        "amount": 200
+      },
+      {
+        "id": "eggs",
+        "amount": 3
+      },
+      {
+        "id": "dill",
+        "amount": 15
+      },
+      {
+        "id": "green-onion",
+        "amount": 20
+      },
+      {
+        "id": "potatoes",
+        "amount": 450
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Use pre-cooked vacuum beets (or boil 40 min, not active) and grate them.",
+      "Dice cucumber, chop dill and onion, boil eggs 9 min.",
+      "Mix with cold kefir and salt; chill.",
+      "Serve with boiled potatoes and halved eggs."
+    ],
+    "tags": [
+      "lt-classic"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": "Summer dish: cucumbers, dill and green onion are in season June-September."
+  },
+  {
+    "id": "tuna-pasta",
+    "name_en": "Tuna tomato pasta",
+    "short_en": "Tuna tomato pasta",
+    "name_lt": "Makaronai su tunu ir pomidorais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "pasta",
+        "amount": 160
+      },
+      {
+        "id": "tuna-canned",
+        "amount": 240
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 80
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "olive-oil",
+        "amount": 10
+      },
+      {
+        "id": "hard-cheese",
+        "amount": 15
+      }
+    ],
+    "steps": [
+      "Boil pasta.",
+      "Soften onion and garlic in oil 3 min, add tomatoes, simmer 8 min.",
+      "Stir in drained tuna, heat 1 min.",
+      "Toss with pasta; top with grated Džiugas."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "turkey-bolognese",
+    "name_en": "Turkey bolognese",
+    "short_en": "Turkey bolognese",
+    "name_lt": "Kalakutienos bolonija su viso grūdo makaronais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 35,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "minced-turkey",
+        "amount": 800
+      },
+      {
+        "id": "pasta-wholegrain",
+        "amount": 320
+      },
+      {
+        "id": "passata",
+        "amount": 680
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "garlic",
+        "amount": 8
+      },
+      {
+        "id": "olive-oil",
+        "amount": 15
+      },
+      {
+        "id": "hard-cheese",
+        "amount": 30
+      },
+      {
+        "id": "oregano-dried",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Sauté diced onion and grated carrot in the oil 4 min.",
+      "Add the turkey mince and brown it 6 min, breaking it up.",
+      "Add garlic, oregano and passata; simmer 15 min.",
+      "Serve over whole-wheat pasta with grated cheese."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chili-con-carne",
+    "name_en": "Chili con carne",
+    "short_en": "Chili con carne",
+    "name_lt": "Čili su jautiena ir pupelėmis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 40,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "minced-beef",
+        "amount": 400
+      },
+      {
+        "id": "kidney-beans-canned",
+        "amount": 400
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 150
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 5
+      },
+      {
+        "id": "rice-white",
+        "amount": 240
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "cumin",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Fry onion and pepper in oil 4 min.",
+      "Add beef, brown 6 min, add paprika and cumin.",
+      "Add tomatoes and drained beans; simmer 15 min.",
+      "Serve with rice."
+    ],
+    "tags": [
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "salmon-potatoes",
+    "name_en": "Salmon with potatoes & cucumber salad",
+    "short_en": "Salmon & potatoes",
+    "name_lt": "Lašiša su bulvėmis ir agurkų salotomis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "salmon",
+        "amount": 300
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "cucumbers",
+        "amount": 200
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 80
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "lemons",
+        "amount": 50
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Boil potatoes 20 min.",
+      "Season salmon, bake 12-15 min at 200 °C (or pan-fry 4 min per side).",
+      "Mix sliced cucumber with yogurt, dill, salt.",
+      "Serve with lemon wedges."
+    ],
+    "tags": [],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "cod-veg-tray",
+    "name_en": "Cod & veg traybake",
+    "short_en": "Cod veg traybake",
+    "name_lt": "Menkė su daržovėmis orkaitėje",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 40,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "cod",
+        "amount": 350
+      },
+      {
+        "id": "zucchini",
+        "amount": 250
+      },
+      {
+        "id": "cherry-tomatoes",
+        "amount": 200
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "olive-oil",
+        "amount": 15
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "lemons",
+        "amount": 50
+      }
+    ],
+    "steps": [
+      "Heat oven to 210 °C; toss sliced potatoes with half the oil, roast 15 min (passive).",
+      "Add zucchini, tomatoes, garlic; place cod on top, drizzle oil.",
+      "Roast 12-15 min more.",
+      "Squeeze lemon over."
+    ],
+    "tags": [],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "hake-frozen-veg",
+    "name_en": "Hake with frozen veg",
+    "short_en": "Hake, veg & rice",
+    "name_lt": "Jūrų lydeka su šaldytomis daržovėmis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "frozen-hake",
+        "amount": 350
+      },
+      {
+        "id": "frozen-veg-mix",
+        "amount": 400
+      },
+      {
+        "id": "rice-white",
+        "amount": 120
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "lemons",
+        "amount": 30
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Cook rice.",
+      "Pan-fry thawed hake 3-4 min per side.",
+      "Stir-fry frozen veg 6-8 min.",
+      "Serve with lemon."
+    ],
+    "tags": [
+      "high-fiber"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "pork-loin-cabbage",
+    "name_en": "Pork loin with braised cabbage",
+    "short_en": "Pork loin, braised cabbage",
+    "name_lt": "Kiaulienos nugarinė su troškintais kopūstais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 45,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "pork-loin",
+        "amount": 450
+      },
+      {
+        "id": "cabbage-white",
+        "amount": 600
+      },
+      {
+        "id": "carrots",
+        "amount": 100
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 30
+      },
+      {
+        "id": "caraway",
+        "amount": 2
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "potatoes",
+        "amount": 450
+      }
+    ],
+    "steps": [
+      "Slice cabbage, carrot, onion; braise in oil with caraway, tomato paste and a splash of water 20 min.",
+      "Meanwhile boil potatoes.",
+      "Season pork steaks, pan-fry 4 min per side, rest 3 min.",
+      "Serve together."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "sauerkraut-stew",
+    "name_en": "Sauerkraut & pork stew (light troškinys)",
+    "short_en": "Sauerkraut pork stew",
+    "name_lt": "Troškinti rauginti kopūstai su kiauliena",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 60,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "sauerkraut",
+        "amount": 600
+      },
+      {
+        "id": "pork-neck",
+        "amount": 300
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "carrots",
+        "amount": 100
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 30
+      },
+      {
+        "id": "caraway",
+        "amount": 2
+      },
+      {
+        "id": "rye-bread",
+        "amount": 120
+      }
+    ],
+    "steps": [
+      "Brown diced pork 5 min.",
+      "Add onion and grated carrot 3 min.",
+      "Add drained sauerkraut, tomato paste, caraway, 150 ml water; simmer 20 min (mostly passive).",
+      "Serve with rye bread."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "lentil-soup",
+    "name_en": "Red lentil soup",
+    "short_en": "Red lentil soup",
+    "name_lt": "Raudonųjų lęšių sriuba",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 35,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "lentils-red",
+        "amount": 250
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "bouillon-veg",
+        "amount": 10
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "lemons",
+        "amount": 30
+      }
+    ],
+    "steps": [
+      "Sauté onion, carrot, garlic in oil 4 min.",
+      "Add rinsed lentils, tomatoes, 1 l water and stock cube.",
+      "Simmer 15-18 min; blend partly if you like.",
+      "Finish with lemon juice."
+    ],
+    "tags": [
+      "budget",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "pea-soup",
+    "name_en": "Split pea soup",
+    "short_en": "Split pea soup with ham",
+    "name_lt": "Žirnių sriuba su kumpiu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 75,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "split-peas",
+        "amount": 250
+      },
+      {
+        "id": "potatoes",
+        "amount": 300
+      },
+      {
+        "id": "carrots",
+        "amount": 100
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "ham-cooked",
+        "amount": 120
+      },
+      {
+        "id": "bouillon-veg",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Rinse peas (soak overnight if not quick-cook).",
+      "Simmer peas in 1.5 l water 40 min (passive), then add diced potato, carrot, onion and stock 15 min.",
+      "Add diced ham at the end."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": "Passive simmer about 55 min."
+  },
+  {
+    "id": "chicken-wrap",
+    "name_en": "Chicken wrap",
+    "short_en": "Chicken wraps",
+    "name_lt": "Vištienos tortilija",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "tortilla",
+        "amount": 130
+      },
+      {
+        "id": "chicken-breast",
+        "amount": 250
+      },
+      {
+        "id": "lettuce",
+        "amount": 50
+      },
+      {
+        "id": "tomatoes",
+        "amount": 120
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 60
+      },
+      {
+        "id": "garlic-powder",
+        "amount": 1
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 2
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Season chicken strips with paprika and salt, fry 6-7 min.",
+      "Mix yogurt with garlic powder.",
+      "Fill tortillas with lettuce, tomato, chicken and sauce; roll."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "greek-salad-chickpea",
+    "name_en": "Chickpea Greek-style salad",
+    "short_en": "Chickpea Greek salad",
+    "name_lt": "Graikiškos salotos su avinžirniais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 10,
+    "total_min": 10,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "chickpeas-canned",
+        "amount": 240
+      },
+      {
+        "id": "cucumbers",
+        "amount": 200
+      },
+      {
+        "id": "tomatoes",
+        "amount": 240
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 100
+      },
+      {
+        "id": "onions",
+        "amount": 40
+      },
+      {
+        "id": "mozzarella",
+        "amount": 125
+      },
+      {
+        "id": "olive-oil",
+        "amount": 15
+      },
+      {
+        "id": "lemons",
+        "amount": 20
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Drain and rinse chickpeas.",
+      "Chop vegetables; tear mozzarella.",
+      "Dress with oil, lemon, salt and pepper."
+    ],
+    "tags": [
+      "no-cook",
+      "quick",
+      "high-fiber"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "tuna-salad-egg",
+    "name_en": "Tuna egg salad",
+    "short_en": "Tuna & egg salad",
+    "name_lt": "Tuno salotos su kiaušiniu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 12,
+    "total_min": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "tuna-canned",
+        "amount": 240
+      },
+      {
+        "id": "eggs",
+        "amount": 2
+      },
+      {
+        "id": "corn-canned",
+        "amount": 100
+      },
+      {
+        "id": "cucumbers",
+        "amount": 150
+      },
+      {
+        "id": "lettuce",
+        "amount": 80
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 60
+      },
+      {
+        "id": "mustard",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Boil eggs 9 min, cool, chop.",
+      "Mix yogurt and mustard as dressing.",
+      "Toss lettuce, cucumber, corn, tuna and egg with dressing."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "herring-potatoes",
+    "name_en": "Herring with potatoes",
+    "short_en": "Herring & potatoes",
+    "name_lt": "Silkė su bulvėmis ir svogūnais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 10,
+    "total_min": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "herring-salted",
+        "amount": 200
+      },
+      {
+        "id": "potatoes",
+        "amount": 500
+      },
+      {
+        "id": "onions",
+        "amount": 60
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "sour-cream",
+        "amount": 40
+      },
+      {
+        "id": "rye-bread",
+        "amount": 60
+      }
+    ],
+    "steps": [
+      "Boil potatoes in skins 20 min.",
+      "Slice herring and red/yellow onion.",
+      "Serve with dill and a spoon of sour cream, plus rye bread."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "pork-buckwheat-stew",
+    "name_en": "Buckwheat with pork goulash",
+    "short_en": "Pork goulash & buckwheat",
+    "name_lt": "Grikiai su kiaulienos troškiniu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 50,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "buckwheat",
+        "amount": 180
+      },
+      {
+        "id": "pork-neck",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 150
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 40
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 4
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Boil buckwheat.",
+      "Brown cubed pork 6 min, add onion and pepper 4 min.",
+      "Add tomato paste, paprika and 200 ml water; simmer 20 min (lid on).",
+      "Serve over buckwheat."
+    ],
+    "tags": [
+      "lt-classic",
+      "meal-prep",
+      "budget",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-curry-light",
+    "name_en": "Light chicken curry",
+    "short_en": "Light chicken curry",
+    "name_lt": "Lengvas vištienos karis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 35,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "amount": 450
+      },
+      {
+        "id": "coconut-milk",
+        "amount": 200
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "frozen-spinach",
+        "amount": 200
+      },
+      {
+        "id": "garlic",
+        "amount": 8
+      },
+      {
+        "id": "rice-basmati",
+        "amount": 210
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "curry-powder",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Soften onion and garlic in the oil; stir in the curry powder for 1 min.",
+      "Add the diced chicken and cook 5 min.",
+      "Add tomatoes, coconut milk and spinach; simmer 12 min.",
+      "Serve with rice."
+    ],
+    "tags": [
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "shrimp-stirfry",
+    "name_en": "Shrimp veg stir-fry",
+    "short_en": "Shrimp stir-fry",
+    "name_lt": "Krevečių ir daržovių keptinis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "frozen-shrimp",
+        "amount": 300
+      },
+      {
+        "id": "frozen-veg-mix",
+        "amount": 400
+      },
+      {
+        "id": "rice-white",
+        "amount": 140
+      },
+      {
+        "id": "soy-sauce",
+        "amount": 25
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Cook rice.",
+      "Stir-fry frozen veg in hot oil 5 min.",
+      "Add thawed shrimp and garlic 3 min, then soy sauce.",
+      "Serve over rice."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "liver-onions",
+    "name_en": "Chicken liver with onions",
+    "short_en": "Liver, onions & buckwheat",
+    "name_lt": "Vištų kepenėlės su svogūnais ir grikiais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "chicken-liver",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 200
+      },
+      {
+        "id": "buckwheat",
+        "amount": 120
+      },
+      {
+        "id": "sour-cream",
+        "amount": 40
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Boil buckwheat.",
+      "Caramelise sliced onions in oil 8 min.",
+      "Add cleaned livers, fry 4-5 min (pink inside is fine, not raw).",
+      "Stir in sour cream; serve."
+    ],
+    "tags": [
+      "budget",
+      "lt-classic"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "turkey-quinoa-bowl",
+    "name_en": "Turkey quinoa bowl",
+    "short_en": "Turkey quinoa bowl",
+    "name_lt": "Kalakutienos ir bolivinės balandos dubenėlis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "turkey-breast",
+        "amount": 300
+      },
+      {
+        "id": "quinoa",
+        "amount": 120
+      },
+      {
+        "id": "avocado",
+        "amount": 1
+      },
+      {
+        "id": "cherry-tomatoes",
+        "amount": 150
+      },
+      {
+        "id": "cucumbers",
+        "amount": 150
+      },
+      {
+        "id": "lemons",
+        "amount": 30
+      },
+      {
+        "id": "olive-oil",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Rinse quinoa, cook 15 min in 2x water.",
+      "Season and pan-fry turkey 5 min per side, slice.",
+      "Assemble bowls with sliced avocado, tomato, cucumber; dress with oil + lemon."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "bean-veg-stew",
+    "name_en": "Bean & veg stew",
+    "short_en": "Bean & veg stew",
+    "name_lt": "Pupelių ir daržovių troškinys",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 35,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "kidney-beans-canned",
+        "amount": 400
+      },
+      {
+        "id": "chickpeas-canned",
+        "amount": 240
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "zucchini",
+        "amount": 250
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 4
+      },
+      {
+        "id": "olive-oil",
+        "amount": 10
+      },
+      {
+        "id": "rye-bread",
+        "amount": 120
+      }
+    ],
+    "steps": [
+      "Soften onion in oil.",
+      "Add diced zucchini 3 min, paprika.",
+      "Add tomatoes and drained beans/chickpeas; simmer 15 min.",
+      "Serve with rye bread."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "tofu-stirfry",
+    "name_en": "Tofu veg stir-fry",
+    "short_en": "Tofu stir-fry",
+    "name_lt": "Tofu su daržovėmis ir ryžiais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "tofu",
+        "amount": 300
+      },
+      {
+        "id": "frozen-veg-mix",
+        "amount": 400
+      },
+      {
+        "id": "rice-brown",
+        "amount": 140
+      },
+      {
+        "id": "soy-sauce",
+        "amount": 25
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "sunflower-seeds",
+        "amount": 15
+      }
+    ],
+    "steps": [
+      "Cook brown rice (~25 min, passive).",
+      "Press and cube tofu; fry in oil 6-8 min until golden.",
+      "Add veg and garlic 5 min, then soy sauce.",
+      "Top with sunflower seeds."
+    ],
+    "tags": [
+      "high-fiber"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "baked-potato-cottage",
+    "name_en": "Baked potato with herby quark",
+    "short_en": "Baked potato, herb quark",
+    "name_lt": "Kepta bulvė su varške ir krapais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 10,
+    "total_min": 55,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "potatoes",
+        "amount": 500
+      },
+      {
+        "id": "cottage-cheese-9",
+        "amount": 250
+      },
+      {
+        "id": "sour-cream",
+        "amount": 40
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "green-onion",
+        "amount": 15
+      },
+      {
+        "id": "garlic",
+        "amount": 4
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Microwave potatoes 8-10 min (prick first) or bake 45 min passive.",
+      "Mix quark, sour cream, dill, onion, grated garlic, salt.",
+      "Split potatoes and fill."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-sweetpotato-tray",
+    "name_en": "Chicken thighs & sweet potato traybake",
+    "short_en": "Chicken sweet potato tray",
+    "name_lt": "Vištienos šlaunelės su batatais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 45,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "amount": 400
+      },
+      {
+        "id": "sweet-potato",
+        "amount": 400
+      },
+      {
+        "id": "broccoli",
+        "amount": 300
+      },
+      {
+        "id": "olive-oil",
+        "amount": 15
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 3
+      },
+      {
+        "id": "garlic-powder",
+        "amount": 2
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Heat oven to 210 °C.",
+      "Toss cubed sweet potato and chicken with oil and spices on a tray.",
+      "Roast 20 min, add broccoli florets, roast 10 min more."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "beef-burrito-bowl",
+    "name_en": "Beef burrito bowl",
+    "short_en": "Beef burrito bowl",
+    "name_lt": "Jautienos „burrito“ dubenėlis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "minced-beef",
+        "amount": 400
+      },
+      {
+        "id": "rice-white",
+        "amount": 180
+      },
+      {
+        "id": "kidney-beans-canned",
+        "amount": 400
+      },
+      {
+        "id": "corn-canned",
+        "amount": 150
+      },
+      {
+        "id": "tomatoes",
+        "amount": 240
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 100
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 4
+      },
+      {
+        "id": "lettuce",
+        "amount": 80
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      },
+      {
+        "id": "garlic-powder",
+        "amount": 1.5
+      }
+    ],
+    "steps": [
+      "Cook rice.",
+      "Brown beef with paprika, salt, garlic powder 7 min; add drained beans 2 min.",
+      "Assemble with rice, corn, diced tomato, lettuce and a spoon of yogurt."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "cold-cabbage-salad",
+    "name_en": "Cabbage-carrot slaw",
+    "short_en": "Cabbage-carrot slaw",
+    "name_lt": "Kopūstų ir morkų salotos",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 10,
+    "total_min": 10,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "cabbage-white",
+        "amount": 400
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "vinegar-apple",
+        "amount": 15
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Finely shred cabbage, grate carrot.",
+      "Massage with salt 1 min.",
+      "Dress with vinegar, oil and dill."
+    ],
+    "tags": [
+      "no-cook",
+      "budget",
+      "lt-classic"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": true,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "beet-salad",
+    "name_en": "Beet salad with cottage cheese and walnuts",
+    "short_en": "Beet & cottage salad",
+    "name_lt": "Burokėlių salotos su grūdėtąja varške ir riešutais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 10,
+    "total_min": 10,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "beetroot-cooked",
+        "amount": 400
+      },
+      {
+        "id": "cottage-cheese-grainy",
+        "amount": 150
+      },
+      {
+        "id": "walnuts",
+        "amount": 20
+      },
+      {
+        "id": "garlic",
+        "amount": 4
+      },
+      {
+        "id": "olive-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Grate or dice cooked beets.",
+      "Mix with grated garlic, oil and salt.",
+      "Top with cottage cheese and chopped walnuts."
+    ],
+    "tags": [
+      "no-cook",
+      "lt-classic"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": "Uses ready-cooked vacuum-packed beetroot."
+  },
+  {
+    "id": "egg-fried-rice",
+    "name_en": "Egg fried rice",
+    "short_en": "Egg fried rice",
+    "name_lt": "Kepti ryžiai su kiaušiniu ir žirneliais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "rice-white",
+        "amount": 140
+      },
+      {
+        "id": "eggs",
+        "amount": 4
+      },
+      {
+        "id": "frozen-peas",
+        "amount": 200
+      },
+      {
+        "id": "carrots",
+        "amount": 80
+      },
+      {
+        "id": "soy-sauce",
+        "amount": 20
+      },
+      {
+        "id": "green-onion",
+        "amount": 15
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Use cold cooked rice (cook earlier or day before).",
+      "Scramble eggs in oil, set aside.",
+      "Stir-fry carrot and peas 3 min, add rice 3 min.",
+      "Add eggs, soy sauce, onions."
+    ],
+    "tags": [
+      "budget"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "pasta-cottage",
+    "name_en": "Pasta with quark-spinach sauce",
+    "short_en": "Quark-spinach pasta",
+    "name_lt": "Makaronai su varškės ir špinatų padažu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "pasta",
+        "amount": 160
+      },
+      {
+        "id": "cottage-cheese-9",
+        "amount": 200
+      },
+      {
+        "id": "frozen-spinach",
+        "amount": 200
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "hard-cheese",
+        "amount": 20
+      },
+      {
+        "id": "olive-oil",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Boil pasta; keep 100 ml pasta water.",
+      "Warm garlic in oil, add spinach until thawed.",
+      "Off heat stir in quark and pasta water to make a creamy sauce.",
+      "Toss with pasta, top with Džiugas."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "mackerel-rye-plate",
+    "name_en": "Smoked mackerel plate",
+    "short_en": "Smoked mackerel plate",
+    "name_lt": "Rūkyta skumbrė su rugine duona ir daržovėmis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 5,
+    "total_min": 5,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "mackerel-smoked",
+        "amount": 120
+      },
+      {
+        "id": "rye-bread",
+        "amount": 60
+      },
+      {
+        "id": "cucumbers",
+        "amount": 100
+      },
+      {
+        "id": "tomatoes",
+        "amount": 120
+      },
+      {
+        "id": "horseradish",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Flake mackerel off the bone.",
+      "Serve on rye with sliced vegetables and horseradish."
+    ],
+    "tags": [
+      "no-cook",
+      "quick",
+      "lt-classic"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "sprats-sandwich",
+    "name_en": "Sprat & egg rye sandwich",
+    "short_en": "Sprat & egg sandwich",
+    "name_lt": "Sumuštinis su šprotais ir kiaušiniu",
+    "meal_types": [
+      "snack",
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 12,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "sprats",
+        "amount": 60
+      },
+      {
+        "id": "rye-bread",
+        "amount": 60
+      },
+      {
+        "id": "eggs",
+        "amount": 1
+      },
+      {
+        "id": "cucumbers",
+        "amount": 60
+      },
+      {
+        "id": "dill",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Boil egg 9 min, slice.",
+      "Top rye with egg, sprats, cucumber and dill."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "cottage-cheese-honey",
+    "name_en": "Cottage cheese with honey & nuts",
+    "short_en": "Cottage cheese & honey",
+    "name_lt": "Grūdėtoji varškė su medumi ir riešutais",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 2,
+    "total_min": 2,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-grainy",
+        "amount": 200
+      },
+      {
+        "id": "honey",
+        "amount": 10
+      },
+      {
+        "id": "almonds",
+        "amount": 15
+      }
+    ],
+    "steps": [
+      "Spoon the cottage cheese into a bowl.",
+      "Drizzle with honey and scatter the chopped almonds on top."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "apple-pb",
+    "name_en": "Apple with peanut butter",
+    "short_en": "Apple & peanut butter",
+    "name_lt": "Obuolys su žemės riešutų sviestu",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 2,
+    "total_min": 2,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "apples",
+        "amount": 180
+      },
+      {
+        "id": "peanut-butter",
+        "amount": 20
+      }
+    ],
+    "steps": [
+      "Core the apple and cut it into wedges.",
+      "Dip the wedges in peanut butter or spread it thinly on top."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "hummus-veg",
+    "name_en": "Hummus with veg sticks",
+    "short_en": "Hummus & veg sticks",
+    "name_lt": "Humusas su daržovių lazdelėmis",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 5,
+    "total_min": 5,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "hummus",
+        "amount": 60
+      },
+      {
+        "id": "carrots",
+        "amount": 100
+      },
+      {
+        "id": "cucumbers",
+        "amount": 100
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 80
+      }
+    ],
+    "steps": [
+      "Cut vegetables into sticks.",
+      "Serve with hummus."
+    ],
+    "tags": [
+      "no-cook"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "greek-yogurt-chia",
+    "name_en": "Yogurt chia pudding",
+    "short_en": "Yogurt chia pudding",
+    "name_lt": "Jogurto ir chia pudingas",
+    "meal_types": [
+      "snack",
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 15,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "greek-yogurt",
+        "amount": 200
+      },
+      {
+        "id": "chia",
+        "amount": 15
+      },
+      {
+        "id": "milk",
+        "amount": 60
+      },
+      {
+        "id": "frozen-berries",
+        "amount": 80
+      },
+      {
+        "id": "honey",
+        "amount": 5
+      }
+    ],
+    "steps": [
+      "Mix yogurt, milk and chia; leave 15+ min or overnight.",
+      "Top with berries and honey."
+    ],
+    "tags": [
+      "no-cook",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "rice-cakes-ham",
+    "name_en": "Rice cakes with quark & ham",
+    "short_en": "Rice cakes, quark & ham",
+    "name_lt": "Ryžių trapučiai su varške ir kumpiu",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 3,
+    "total_min": 3,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "rice-cakes",
+        "amount": 20
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 80
+      },
+      {
+        "id": "ham-cooked",
+        "amount": 40
+      },
+      {
+        "id": "cucumbers",
+        "amount": 50
+      }
+    ],
+    "steps": [
+      "Spread quark on rice cakes.",
+      "Top with ham and cucumber slices."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "buttermilk-protein",
+    "name_en": "Buttermilk protein shake",
+    "short_en": "Buttermilk protein shake",
+    "name_lt": "Pasukos su baltymais",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 2,
+    "total_min": 2,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "buttermilk",
+        "amount": 400
+      },
+      {
+        "id": "whey-protein",
+        "amount": 25
+      }
+    ],
+    "steps": [
+      "Pour the buttermilk into a shaker or jar and add the protein powder.",
+      "Shake 20 s until smooth and drink cold."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "cepelinai-not-easy",
+    "name_en": "Cepelinai (weekend project)",
+    "short_en": "Cepelinai",
+    "name_lt": "Cepelinai",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 75,
+    "total_min": 100,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "potatoes",
+        "amount": 2000
+      },
+      {
+        "id": "minced-pork-beef",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 150
+      },
+      {
+        "id": "sour-cream",
+        "amount": 150
+      },
+      {
+        "id": "salt",
+        "amount": 8
+      }
+    ],
+    "steps": [
+      "Peel and finely grate the potatoes; squeeze the mass in a cloth and keep the starch that settles from the juice.",
+      "Mix the starch back into the potato mass with salt; season the mince with grated onion and salt.",
+      "Shape palm-sized patties of potato around a spoon of mince and seal them well.",
+      "Simmer in salted, barely boiling water 25-30 min.",
+      "Fry the rest of the onion and serve with sour cream and the onion."
+    ],
+    "tags": [
+      "lt-classic",
+      "high-fiber"
+    ],
+    "fridge_days": 2,
+    "easy": false,
+    "side": false,
+    "retired": false,
+    "note": "Not easy: about 75 min hands-on. Browsable, never planned automatically."
+  },
+  {
+    "id": "quark-oat-bowl",
+    "name_en": "Quark, oat and banana bowl",
+    "short_en": "Quark oat banana bowl",
+    "name_lt": "Varškė su avižiniais dribsniais ir bananu",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 5,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 250
+      },
+      {
+        "id": "oats",
+        "amount": 50
+      },
+      {
+        "id": "bananas",
+        "amount": 120
+      },
+      {
+        "id": "honey",
+        "amount": 10
+      },
+      {
+        "id": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Stir the quark with a splash of water until creamy.",
+      "Slice the banana; top the quark with oats, banana, honey and cinnamon."
+    ],
+    "tags": [
+      "no-cook",
+      "quick",
+      "budget",
+      "high-fiber"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "quark-berry-bowl",
+    "name_en": "Quark with berries and flaxseed",
+    "short_en": "Quark berry bowl",
+    "name_lt": "Varškė su uogomis ir sėmenimis",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 10,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 250
+      },
+      {
+        "id": "frozen-berries",
+        "amount": 80
+      },
+      {
+        "id": "honey",
+        "amount": 15
+      },
+      {
+        "id": "flaxseed",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Thaw the berries in a bowl (microwave 1 min or overnight in the fridge).",
+      "Stir the quark smooth, fold in half of the berries and the honey.",
+      "Top with the rest of the berries and the flaxseed."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "tofu-scramble-rye",
+    "name_en": "Tofu scramble with spinach on rye",
+    "short_en": "Tofu scramble on rye",
+    "name_lt": "Tofu plakinys su špinatais ir rugine duona",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 12,
+    "total_min": 12,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "tofu",
+        "amount": 180
+      },
+      {
+        "id": "onions",
+        "amount": 60
+      },
+      {
+        "id": "frozen-spinach",
+        "amount": 100
+      },
+      {
+        "id": "rye-bread",
+        "amount": 80
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 8
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 1
+      },
+      {
+        "id": "salt",
+        "amount": 1
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.5
+      }
+    ],
+    "steps": [
+      "Chop the onion and soften it in the oil for 3 min.",
+      "Crumble the tofu into the pan with paprika, salt and pepper; fry 4 min.",
+      "Add the frozen spinach and cook until hot and dry, 3 min.",
+      "Serve on the rye bread."
+    ],
+    "tags": [
+      "quick",
+      "high-fiber"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "pb-banana-oats",
+    "name_en": "Oat-drink porridge with peanut butter and banana",
+    "short_en": "Peanut butter oats",
+    "name_lt": "Avižinė košė su avižų gėrimu, žemės riešutų sviestu ir bananu",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 5,
+    "total_min": 8,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "oats",
+        "amount": 70
+      },
+      {
+        "id": "oat-drink",
+        "amount": 250
+      },
+      {
+        "id": "bananas",
+        "amount": 120
+      },
+      {
+        "id": "peanut-butter",
+        "amount": 20
+      },
+      {
+        "id": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Simmer the oats in the oat drink for 4-5 min, stirring.",
+      "Slice the banana on top, add the peanut butter and cinnamon."
+    ],
+    "tags": [
+      "quick",
+      "budget",
+      "high-fiber"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "buckwheat-apple-porridge",
+    "name_en": "Buckwheat porridge with apple and oat drink",
+    "short_en": "Buckwheat apple porridge",
+    "name_lt": "Grikių košė su obuoliu ir avižų gėrimu",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 8,
+    "total_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "buckwheat",
+        "amount": 140
+      },
+      {
+        "id": "oat-drink",
+        "amount": 400
+      },
+      {
+        "id": "apples",
+        "amount": 300
+      },
+      {
+        "id": "honey",
+        "amount": 20
+      },
+      {
+        "id": "cinnamon",
+        "amount": 2
+      },
+      {
+        "id": "sunflower-seeds",
+        "amount": 20
+      }
+    ],
+    "steps": [
+      "Rinse the buckwheat, cover with 300 ml water and simmer 12 min until the water is gone.",
+      "Grate or dice the apples and stir them in with the oat drink and cinnamon; warm 3 min.",
+      "Serve with honey and sunflower seeds. The second portion keeps 2 days in the fridge."
+    ],
+    "tags": [
+      "budget",
+      "high-fiber"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "shakshuka-beans",
+    "name_en": "Shakshuka with white beans",
+    "short_en": "Shakshuka with beans",
+    "name_lt": "Šakšuka su baltosiomis pupelėmis",
+    "meal_types": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 6
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 800
+      },
+      {
+        "id": "white-beans-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 180
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 3
+      },
+      {
+        "id": "cumin",
+        "amount": 2
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Dice the onion and pepper and soften them in the oil for 6 min.",
+      "Add paprika, cumin, the canned tomatoes and the drained beans; simmer 8 min.",
+      "Make 6 hollows, crack in the eggs, cover and cook 6-8 min until the whites set.",
+      "Season and serve from the pan."
+    ],
+    "tags": [
+      "high-fiber"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "grikiu-blynai",
+    "name_en": "Buckwheat pancakes with quark",
+    "short_en": "Buckwheat pancakes",
+    "name_lt": "Grikių blynai su varške",
+    "meal_types": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 40,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "buckwheat",
+        "amount": 150
+      },
+      {
+        "id": "eggs",
+        "amount": 3
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 250
+      },
+      {
+        "id": "wheat-flour",
+        "amount": 40
+      },
+      {
+        "id": "onions",
+        "amount": 80
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 20
+      },
+      {
+        "id": "sour-cream",
+        "amount": 100
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Boil the buckwheat in 300 ml salted water for 15 min; let it cool a little.",
+      "Grate the onion; mix buckwheat, quark, eggs, onion and flour into a thick batter.",
+      "Fry spoonfuls in the oil, 3 min per side on medium heat.",
+      "Serve with sour cream."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "ham-egg-rye",
+    "name_en": "Eggs, ham and rye",
+    "short_en": "Eggs, ham & rye",
+    "name_lt": "Kiaušiniai su kumpiu ir rugine duona",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 10,
+    "total_min": 10,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 3
+      },
+      {
+        "id": "ham-cooked",
+        "amount": 50
+      },
+      {
+        "id": "rye-bread",
+        "amount": 60
+      },
+      {
+        "id": "tomatoes",
+        "amount": 120
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 3
+      },
+      {
+        "id": "salt",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Fry the eggs in a lightly oiled pan to your liking.",
+      "Serve with the ham, rye bread and sliced tomato."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "egg-avocado-rye",
+    "name_en": "Avocado and egg rye toast",
+    "short_en": "Avocado egg toast",
+    "name_lt": "Ruginė duona su avokadu ir kiaušiniais",
+    "meal_types": [
+      "breakfast"
+    ],
+    "active_min": 10,
+    "total_min": 10,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 2
+      },
+      {
+        "id": "avocado",
+        "amount": 1
+      },
+      {
+        "id": "rye-bread",
+        "amount": 80
+      },
+      {
+        "id": "tomatoes",
+        "amount": 120
+      },
+      {
+        "id": "salt",
+        "amount": 1
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.3
+      }
+    ],
+    "steps": [
+      "Boil the eggs 7-8 min (or fry them).",
+      "Mash the avocado with salt and pepper and spread it on the rye.",
+      "Top with sliced egg and tomato."
+    ],
+    "tags": [
+      "quick",
+      "high-fiber"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "quark-apple-snack",
+    "name_en": "Quark with apple and cinnamon",
+    "short_en": "Quark, apple & cinnamon",
+    "name_lt": "Varškė su obuoliu ir cinamonu",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 3,
+    "total_min": 3,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 180
+      },
+      {
+        "id": "apples",
+        "amount": 120
+      },
+      {
+        "id": "honey",
+        "amount": 5
+      },
+      {
+        "id": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Dice the apple.",
+      "Stir the quark smooth and top with apple, honey and cinnamon."
+    ],
+    "tags": [
+      "no-cook",
+      "quick",
+      "budget"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "kefir-quark-shake",
+    "name_en": "Kefir quark shake",
+    "short_en": "Kefir quark shake",
+    "name_lt": "Kefyro ir varškės kokteilis",
+    "meal_types": [
+      "snack",
+      "breakfast"
+    ],
+    "active_min": 3,
+    "total_min": 3,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "kefir",
+        "amount": 300
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 100
+      },
+      {
+        "id": "bananas",
+        "amount": 60
+      },
+      {
+        "id": "cinnamon",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Blend the kefir, quark and banana until smooth (30 s).",
+      "Dust with cinnamon and drink cold."
+    ],
+    "tags": [
+      "no-cook",
+      "quick",
+      "budget"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "egg-rye-snack",
+    "name_en": "Boiled eggs on rye with mustard",
+    "short_en": "Eggs on rye",
+    "name_lt": "Virti kiaušiniai su rugine duona",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 3,
+    "total_min": 12,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 2
+      },
+      {
+        "id": "rye-bread",
+        "amount": 50
+      },
+      {
+        "id": "mustard",
+        "amount": 5
+      },
+      {
+        "id": "green-onion",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 0.5
+      }
+    ],
+    "steps": [
+      "Boil the eggs 9 min, cool in cold water and peel (or use eggs boiled ahead).",
+      "Spread the rye with mustard, top with sliced egg, green onion and a pinch of salt."
+    ],
+    "tags": [
+      "budget"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "quark-spread-rye",
+    "name_en": "Herb quark spread on rye",
+    "short_en": "Quark spread on rye",
+    "name_lt": "Varškės užtepėlė su laiškiniais svogūnais ant duonos",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 5,
+    "total_min": 5,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 150
+      },
+      {
+        "id": "rye-bread",
+        "amount": 60
+      },
+      {
+        "id": "green-onion",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 0.5
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.2
+      }
+    ],
+    "steps": [
+      "Mash the quark with chopped green onion, salt and pepper.",
+      "Spread thickly on the rye bread."
+    ],
+    "tags": [
+      "no-cook",
+      "quick",
+      "budget",
+      "lt-classic"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "smoked-chicken-crispbread",
+    "name_en": "Crispbread with smoked chicken and quark",
+    "short_en": "Smoked chicken crispbread",
+    "name_lt": "Trapučiai su rūkyta vištiena ir varške",
+    "meal_types": [
+      "snack"
+    ],
+    "active_min": 4,
+    "total_min": 4,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "crispbread",
+        "amount": 30
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 60
+      },
+      {
+        "id": "smoked-chicken-breast",
+        "amount": 50
+      },
+      {
+        "id": "tomatoes",
+        "amount": 60
+      }
+    ],
+    "steps": [
+      "Spread the quark on the crispbread.",
+      "Top with sliced smoked chicken and tomato."
+    ],
+    "tags": [
+      "no-cook",
+      "quick"
+    ],
+    "fridge_days": 0,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-buckwheat-skillet",
+    "name_en": "Chicken and buckwheat skillet",
+    "short_en": "Chicken buckwheat skillet",
+    "name_lt": "Grikiai su vištiena ir morkomis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "amount": 500
+      },
+      {
+        "id": "buckwheat",
+        "amount": 200
+      },
+      {
+        "id": "onions",
+        "amount": 150
+      },
+      {
+        "id": "carrots",
+        "amount": 200
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "bouillon-chicken",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      },
+      {
+        "id": "black-pepper",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Rinse the buckwheat and simmer it in 400 ml water with the stock cube for 15 min.",
+      "Meanwhile dice the chicken, onion and carrots; fry the chicken in the oil 5 min.",
+      "Add the onion and carrot and cook 8 min more until soft.",
+      "Fold in the buckwheat, season and serve."
+    ],
+    "tags": [
+      "meal-prep",
+      "lt-classic",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "drumstick-potato-tray",
+    "name_en": "Chicken drumsticks with potatoes and carrots",
+    "short_en": "Drumstick potato traybake",
+    "name_lt": "Keptos blauzdelės su bulvėmis ir morkomis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 55,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "chicken-drumsticks",
+        "amount": 1000
+      },
+      {
+        "id": "potatoes",
+        "amount": 800
+      },
+      {
+        "id": "carrots",
+        "amount": 300
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 4
+      },
+      {
+        "id": "garlic-powder",
+        "amount": 2
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Cut the potatoes and carrots into chunks and the onion into wedges; toss with half the oil and salt.",
+      "Rub the drumsticks with the rest of the oil, paprika, garlic and salt; lay them on the vegetables.",
+      "Bake 40-45 min until the chicken is golden and the juices run clear."
+    ],
+    "tags": [
+      "budget",
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-noodle-soup",
+    "name_en": "Chicken noodle soup",
+    "short_en": "Chicken noodle soup",
+    "name_lt": "Vištienos sriuba su makaronais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 50,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "chicken-drumsticks",
+        "amount": 600
+      },
+      {
+        "id": "egg-noodles",
+        "amount": 150
+      },
+      {
+        "id": "potatoes",
+        "amount": 300
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "bouillon-chicken",
+        "amount": 10
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "bay-leaves",
+        "amount": 1
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Cover the drumsticks with 1.8 l water, add the stock cube and bay leaf; simmer 25 min, skimming.",
+      "Lift out the drumsticks; add diced potatoes, carrots and onion and cook 10 min.",
+      "Strip the meat from the bones back into the pot, add the noodles and cook 6 min.",
+      "Season and finish with chopped dill."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget",
+      "meal-prep"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "turkey-buckwheat-skillet",
+    "name_en": "Turkey mince and buckwheat skillet",
+    "short_en": "Turkey buckwheat skillet",
+    "name_lt": "Grikiai su kalakutienos faršu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 30,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "minced-turkey",
+        "amount": 800
+      },
+      {
+        "id": "buckwheat",
+        "amount": 240
+      },
+      {
+        "id": "onions",
+        "amount": 150
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 40
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 3
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Simmer the buckwheat in 480 ml salted water for 15 min.",
+      "Brown the mince in the oil, breaking it up, 6 min.",
+      "Add diced onion and grated carrot, paprika and tomato paste; cook 6 min.",
+      "Mix in the buckwheat and serve."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-patties-mash",
+    "name_en": "Chicken patties with mashed potatoes",
+    "short_en": "Chicken patties & mash",
+    "name_lt": "Vištienos kotletai su bulvių koše",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 30,
+    "total_min": 40,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "minced-chicken",
+        "amount": 800
+      },
+      {
+        "id": "eggs",
+        "amount": 1
+      },
+      {
+        "id": "oats",
+        "amount": 40
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "potatoes",
+        "amount": 1000
+      },
+      {
+        "id": "milk",
+        "amount": 150
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 20
+      },
+      {
+        "id": "salt",
+        "amount": 4
+      },
+      {
+        "id": "black-pepper",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Peel and boil the potatoes in salted water for 20 min.",
+      "Mix the mince with the egg, oats, grated onion, salt and pepper; shape 8 patties.",
+      "Fry the patties in the oil 5 min per side on medium heat.",
+      "Mash the potatoes with the warm milk and serve with the patties."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget",
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "lazy-cabbage-rolls",
+    "name_en": "Lazy cabbage rolls in a pan",
+    "short_en": "Lazy cabbage rolls",
+    "name_lt": "Tingūs balandėliai keptuvėje",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 45,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "minced-chicken",
+        "amount": 800
+      },
+      {
+        "id": "cabbage-white",
+        "amount": 800
+      },
+      {
+        "id": "rice-white",
+        "amount": 150
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 40
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 4
+      },
+      {
+        "id": "bay-leaves",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Brown the mince with the diced onion and grated carrot in the oil, 8 min.",
+      "Add the shredded cabbage and cook 5 min until it wilts.",
+      "Stir in the rinsed rice, tomatoes, tomato paste, bay leaf, salt and 300 ml water.",
+      "Cover and simmer 20 min until the rice is tender."
+    ],
+    "tags": [
+      "lt-classic",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-barley-peas",
+    "name_en": "Chicken and pearl barley with peas",
+    "short_en": "Chicken barley & peas",
+    "name_lt": "Perlinės kruopos su vištiena ir žirneliais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 45,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "amount": 500
+      },
+      {
+        "id": "pearl-barley",
+        "amount": 200
+      },
+      {
+        "id": "frozen-peas",
+        "amount": 200
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "carrots",
+        "amount": 100
+      },
+      {
+        "id": "bouillon-chicken",
+        "amount": 10
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Rinse the barley and simmer it in 700 ml water with the stock cube for 35 min.",
+      "Meanwhile dice the chicken, onion and carrot and fry them in the oil for 10 min.",
+      "Stir the chicken mix and the peas into the barley for the last 5 min; season."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-bean-stew",
+    "name_en": "Chicken and white bean stew",
+    "short_en": "Chicken white bean stew",
+    "name_lt": "Vištienos ir baltųjų pupelių troškinys",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 40,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "amount": 500
+      },
+      {
+        "id": "white-beans-canned",
+        "amount": 800
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "garlic",
+        "amount": 8
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 3
+      },
+      {
+        "id": "oregano-dried",
+        "amount": 1
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Dice the chicken, onion and carrots; brown the chicken in the oil 5 min.",
+      "Add onion, carrot, garlic, paprika and oregano and cook 4 min.",
+      "Add the tomatoes and drained beans; simmer 25 min. Season."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-quark-dill",
+    "name_en": "Chicken in quark-dill sauce with potatoes",
+    "short_en": "Chicken, quark-dill sauce",
+    "name_lt": "Vištiena varškės ir krapų padaže su bulvėmis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 30,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "amount": 500
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 250
+      },
+      {
+        "id": "potatoes",
+        "amount": 1000
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Boil the potatoes in salted water for 20 min.",
+      "Slice the chicken and onion and fry them in the oil for 8 min.",
+      "Take off the heat, stir in the quark loosened with 100 ml water, garlic and dill; warm through gently.",
+      "Serve with the potatoes."
+    ],
+    "tags": [
+      "lt-classic"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-noodle-stirfry",
+    "name_en": "Chicken noodle stir-fry with cabbage",
+    "short_en": "Chicken noodle stir-fry",
+    "name_lt": "Vištiena su kiaušininiais makaronais ir kopūstais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 25,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "amount": 400
+      },
+      {
+        "id": "egg-noodles",
+        "amount": 250
+      },
+      {
+        "id": "cabbage-white",
+        "amount": 300
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "soy-sauce",
+        "amount": 30
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      }
+    ],
+    "steps": [
+      "Cook the noodles 5 min; drain.",
+      "Fry the sliced chicken in the oil over high heat 5 min.",
+      "Add shredded cabbage, carrot and garlic and stir-fry 5 min.",
+      "Toss in the noodles and soy sauce for 1 min."
+    ],
+    "tags": [],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-meatballs-tomato",
+    "name_en": "Chicken meatballs in tomato sauce with rice",
+    "short_en": "Chicken meatballs & rice",
+    "name_lt": "Vištienos kukuliai pomidorų padaže su ryžiais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 35,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "minced-chicken",
+        "amount": 800
+      },
+      {
+        "id": "eggs",
+        "amount": 1
+      },
+      {
+        "id": "oats",
+        "amount": 40
+      },
+      {
+        "id": "passata",
+        "amount": 680
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "rice-white",
+        "amount": 200
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "oregano-dried",
+        "amount": 1
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Cook the rice.",
+      "Mix the mince with the egg, oats, half the grated onion and salt; roll 20 meatballs.",
+      "Brown them in the oil 5 min, add the rest of the onion, passata and oregano; simmer covered 15 min.",
+      "Serve over the rice."
+    ],
+    "tags": [
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "pork-schnitzel-sauerkraut",
+    "name_en": "Pork schnitzel with potatoes and sauerkraut",
+    "short_en": "Pork schnitzel & kraut",
+    "name_lt": "Kiaulienos karbonadas su bulvėmis ir raugintais kopūstais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 25,
+    "total_min": 30,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "pork-loin",
+        "amount": 600
+      },
+      {
+        "id": "eggs",
+        "amount": 1
+      },
+      {
+        "id": "wheat-flour",
+        "amount": 30
+      },
+      {
+        "id": "potatoes",
+        "amount": 900
+      },
+      {
+        "id": "sauerkraut",
+        "amount": 400
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 20
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      },
+      {
+        "id": "black-pepper",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Boil the potatoes in salted water for 20 min.",
+      "Cut the loin into 8 slices, pound thin, season; dip in flour then beaten egg.",
+      "Fry in the oil 3 min per side.",
+      "Serve with the potatoes and sauerkraut."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "smoked-chicken-salad",
+    "name_en": "Smoked chicken, egg and pea salad",
+    "short_en": "Smoked chicken salad",
+    "name_lt": "Rūkytos vištienos salotos su kiaušiniais ir žirneliais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 25,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "smoked-chicken-breast",
+        "amount": 300
+      },
+      {
+        "id": "eggs",
+        "amount": 3
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "green-peas-canned",
+        "amount": 400
+      },
+      {
+        "id": "pickles",
+        "amount": 150
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 150
+      },
+      {
+        "id": "mustard",
+        "amount": 10
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Boil the potatoes and eggs (eggs 9 min, potatoes 15 min); cool.",
+      "Dice the chicken, potatoes, eggs and pickles; add the drained peas.",
+      "Mix with yogurt, mustard and chopped dill."
+    ],
+    "tags": [
+      "lt-classic"
+    ],
+    "fridge_days": 2,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "pollock-potato-bake",
+    "name_en": "Pollock and potato bake",
+    "short_en": "Pollock potato bake",
+    "name_lt": "Polakas orkaitėje su bulvėmis ir morkomis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 45,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "frozen-pollock",
+        "amount": 800
+      },
+      {
+        "id": "potatoes",
+        "amount": 800
+      },
+      {
+        "id": "carrots",
+        "amount": 200
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "sour-cream",
+        "amount": 100
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C. Thaw the pollock in cold water.",
+      "Slice potatoes, carrots and onion thinly, toss with oil and salt and bake 20 min.",
+      "Lay the fish on top, spread with sour cream mixed with dill, and bake 15 min more."
+    ],
+    "tags": [],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "fish-soup-pollock",
+    "name_en": "Pollock fish soup",
+    "short_en": "Fish soup (žuvienė)",
+    "name_lt": "Žuvienė su polaku",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 35,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "frozen-pollock",
+        "amount": 400
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "leek",
+        "amount": 150
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "bay-leaves",
+        "amount": 1
+      },
+      {
+        "id": "bouillon-veg",
+        "amount": 10
+      },
+      {
+        "id": "black-pepper",
+        "amount": 1
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Bring 1.5 l water with the stock cube and bay leaf to the boil.",
+      "Add diced potatoes, carrots and sliced leek; simmer 15 min.",
+      "Add the pollock in chunks and simmer 6 min. Season and add chopped dill."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "herring-beet-salad",
+    "name_en": "Light herring and beet salad",
+    "short_en": "Herring & beet salad",
+    "name_lt": "Silkė su burokėliais ir bulvėmis (lengva)",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 35,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "herring-salted",
+        "amount": 280
+      },
+      {
+        "id": "beetroot-cooked",
+        "amount": 400
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "eggs",
+        "amount": 2
+      },
+      {
+        "id": "onions",
+        "amount": 60
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 150
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Boil the potatoes 15 min and the eggs 9 min; cool. Use ready-cooked beetroot.",
+      "Dice the herring, potatoes, beetroot, eggs and onion.",
+      "Fold everything with the yogurt and dill."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "mackerel-potato-salad",
+    "name_en": "Smoked mackerel potato salad",
+    "short_en": "Mackerel potato salad",
+    "name_lt": "Rūkytos skumbrės ir bulvių salotos",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "mackerel-smoked",
+        "amount": 300
+      },
+      {
+        "id": "potatoes",
+        "amount": 600
+      },
+      {
+        "id": "pickles",
+        "amount": 150
+      },
+      {
+        "id": "onions",
+        "amount": 60
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 150
+      },
+      {
+        "id": "dill",
+        "amount": 10
+      },
+      {
+        "id": "mustard",
+        "amount": 10
+      }
+    ],
+    "steps": [
+      "Boil the potatoes in their skins for 15 min; cool and dice.",
+      "Skin and flake the mackerel, removing bones; dice pickles and onion.",
+      "Mix with the yogurt, mustard and dill."
+    ],
+    "tags": [
+      "lt-classic"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "tuna-buckwheat-salad",
+    "name_en": "Tuna, buckwheat and egg salad",
+    "short_en": "Tuna buckwheat salad",
+    "name_lt": "Grikių salotos su tunu ir kiaušiniais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "tuna-canned",
+        "amount": 160
+      },
+      {
+        "id": "buckwheat",
+        "amount": 120
+      },
+      {
+        "id": "eggs",
+        "amount": 2
+      },
+      {
+        "id": "corn-canned",
+        "amount": 100
+      },
+      {
+        "id": "green-onion",
+        "amount": 20
+      },
+      {
+        "id": "greek-yogurt",
+        "amount": 100
+      },
+      {
+        "id": "mustard",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Simmer the buckwheat 15 min in 240 ml salted water; cool. Boil the eggs 9 min.",
+      "Mix buckwheat with the drained tuna and corn, chopped eggs and green onion.",
+      "Dress with yogurt and mustard."
+    ],
+    "tags": [],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "lentil-quark-patties",
+    "name_en": "Lentil and quark patties with carrot salad",
+    "short_en": "Lentil-quark patties",
+    "name_lt": "Lęšių ir varškės kotletai su morkų salotomis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 30,
+    "total_min": 40,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "lentils-red",
+        "amount": 250
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 500
+      },
+      {
+        "id": "eggs",
+        "amount": 2
+      },
+      {
+        "id": "oats",
+        "amount": 60
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "carrots",
+        "amount": 300
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 20
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 3
+      },
+      {
+        "id": "salt",
+        "amount": 4
+      }
+    ],
+    "steps": [
+      "Simmer the lentils in 500 ml water for 12 min until thick and dry; cool 5 min.",
+      "Mix lentils, quark, eggs, oats, grated onion, paprika and salt; shape 12 patties.",
+      "Fry 4 min per side in the oil (or bake 20 min at 200 °C).",
+      "Grate the carrots, season with salt and a drop of oil, and serve alongside."
+    ],
+    "tags": [
+      "budget",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "bean-chili-veg",
+    "name_en": "Bean and lentil chili with quark",
+    "short_en": "Bean & lentil chili",
+    "name_lt": "Pupelių ir lęšių čili su varške",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 45,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "kidney-beans-canned",
+        "amount": 800
+      },
+      {
+        "id": "lentils-red",
+        "amount": 150
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "bell-pepper",
+        "amount": 180
+      },
+      {
+        "id": "rice-white",
+        "amount": 200
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 250
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 4
+      },
+      {
+        "id": "cumin",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Soften the diced onion and pepper in the oil 6 min; add paprika and cumin.",
+      "Add the rinsed lentils, drained beans, tomatoes and 400 ml water; simmer 25 min.",
+      "Cook the rice meanwhile.",
+      "Serve the chili over rice with a spoon of quark."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "tofu-buckwheat-bowl",
+    "name_en": "Tofu and buckwheat bowl with green beans",
+    "short_en": "Tofu buckwheat bowl",
+    "name_lt": "Tofu ir grikių dubenėlis su šparaginėmis pupelėmis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 25,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "tofu",
+        "amount": 500
+      },
+      {
+        "id": "buckwheat",
+        "amount": 200
+      },
+      {
+        "id": "frozen-green-beans",
+        "amount": 400
+      },
+      {
+        "id": "soy-sauce",
+        "amount": 30
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 20
+      },
+      {
+        "id": "sunflower-seeds",
+        "amount": 20
+      }
+    ],
+    "steps": [
+      "Simmer the buckwheat in 400 ml salted water for 15 min.",
+      "Cube the tofu and fry it in the oil until golden, 8 min; add garlic and soy sauce.",
+      "Steam or pan-cook the green beans 5 min.",
+      "Serve buckwheat, tofu and beans in bowls topped with sunflower seeds."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "egg-pea-curry",
+    "name_en": "Egg, chickpea and pea curry with rice",
+    "short_en": "Egg & pea curry",
+    "name_lt": "Kiaušinių, avinžirnių ir žirnelių karis su ryžiais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 30,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "amount": 8
+      },
+      {
+        "id": "frozen-peas",
+        "amount": 400
+      },
+      {
+        "id": "chickpeas-canned",
+        "amount": 400
+      },
+      {
+        "id": "coconut-milk",
+        "amount": 200
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "rice-basmati",
+        "amount": 200
+      },
+      {
+        "id": "curry-powder",
+        "amount": 10
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Hard-boil the eggs 9 min; cool and peel. Cook the rice.",
+      "Soften the diced onion in the oil 5 min, add the curry powder for 1 min.",
+      "Add tomatoes, coconut milk and drained chickpeas; simmer 10 min. Add the peas for 3 min.",
+      "Halve the eggs into the curry and serve with rice."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "cottage-pasta-bake",
+    "name_en": "Cottage cheese pasta bake with spinach",
+    "short_en": "Cottage pasta bake",
+    "name_lt": "Makaronų apkepas su varške ir špinatais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 45,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "pasta",
+        "amount": 300
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 500
+      },
+      {
+        "id": "eggs",
+        "amount": 3
+      },
+      {
+        "id": "frozen-spinach",
+        "amount": 400
+      },
+      {
+        "id": "semi-hard-cheese",
+        "amount": 60
+      },
+      {
+        "id": "milk",
+        "amount": 200
+      },
+      {
+        "id": "garlic",
+        "amount": 6
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      },
+      {
+        "id": "black-pepper",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Heat the oven to 190 °C. Cook the pasta 2 min less than the pack says; drain.",
+      "Thaw the spinach in a pan and squeeze it dry.",
+      "Whisk quark, eggs, milk, garlic, salt and pepper; fold in pasta and spinach.",
+      "Pour into a dish, top with grated cheese and bake 25 min."
+    ],
+    "tags": [
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chickpea-spinach-stew",
+    "name_en": "Chickpea and spinach stew with rice and skyr",
+    "short_en": "Chickpea spinach stew",
+    "name_lt": "Avinžirnių ir špinatų troškinys su ryžiais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 30,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "chickpeas-canned",
+        "amount": 800
+      },
+      {
+        "id": "frozen-spinach",
+        "amount": 400
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "garlic",
+        "amount": 8
+      },
+      {
+        "id": "rice-white",
+        "amount": 200
+      },
+      {
+        "id": "skyr",
+        "amount": 300
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "cumin",
+        "amount": 3
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Cook the rice.",
+      "Soften the diced onion and garlic in the oil 5 min; add cumin.",
+      "Add the drained chickpeas, tomatoes and spinach; simmer 12 min until thick.",
+      "Serve over rice with a spoon of skyr."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "bean-burritos",
+    "name_en": "Bean and cheese burritos",
+    "short_en": "Bean & cheese burritos",
+    "name_lt": "Burito su pupelėmis ir sūriu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 25,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "tortilla",
+        "amount": 320
+      },
+      {
+        "id": "kidney-beans-canned",
+        "amount": 400
+      },
+      {
+        "id": "corn-canned",
+        "amount": 150
+      },
+      {
+        "id": "semi-hard-cheese",
+        "amount": 80
+      },
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 200
+      },
+      {
+        "id": "onions",
+        "amount": 80
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 3
+      },
+      {
+        "id": "cumin",
+        "amount": 2
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 5
+      }
+    ],
+    "steps": [
+      "Soften the onion in the oil; add the drained beans, paprika and cumin and mash roughly, 5 min.",
+      "Stir in the corn.",
+      "Spread each tortilla with quark, add the bean mix and grated cheese, and roll up.",
+      "Toast seam-side down in a dry pan 2 min per side."
+    ],
+    "tags": [
+      "high-fiber"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "lentil-bolognese",
+    "name_en": "Lentil bolognese",
+    "short_en": "Lentil bolognese",
+    "name_lt": "Lęšių bolonija su makaronais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 35,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "lentils-red",
+        "amount": 200
+      },
+      {
+        "id": "pasta-wholegrain",
+        "amount": 300
+      },
+      {
+        "id": "passata",
+        "amount": 680
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "garlic",
+        "amount": 8
+      },
+      {
+        "id": "hard-cheese",
+        "amount": 40
+      },
+      {
+        "id": "olive-oil",
+        "amount": 15
+      },
+      {
+        "id": "oregano-dried",
+        "amount": 2
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Soften the diced onion, grated carrot and garlic in the oil 6 min.",
+      "Add the rinsed lentils, passata, oregano and 300 ml water; simmer 20 min.",
+      "Cook the pasta meanwhile.",
+      "Serve the sauce on the pasta with grated cheese."
+    ],
+    "tags": [
+      "budget",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "white-bean-soup",
+    "name_en": "White bean and vegetable soup",
+    "short_en": "White bean soup",
+    "name_lt": "Baltųjų pupelių sriuba",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 35,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "white-beans-canned",
+        "amount": 800
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "celery",
+        "amount": 100
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 40
+      },
+      {
+        "id": "bouillon-veg",
+        "amount": 10
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "parsley",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Soften the diced onion, carrot and celery in the oil 5 min; stir in the tomato paste.",
+      "Add 1.5 l water, the stock cube and diced potatoes; simmer 15 min.",
+      "Add the drained beans for 5 min, mash a few against the side, season and add parsley."
+    ],
+    "tags": [
+      "budget",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "tofu-veg-curry",
+    "name_en": "Tofu and vegetable coconut curry",
+    "short_en": "Tofu veg curry",
+    "name_lt": "Tofu ir daržovių karis su kokosų pienu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "tofu",
+        "amount": 360
+      },
+      {
+        "id": "frozen-veg-mix",
+        "amount": 400
+      },
+      {
+        "id": "coconut-milk",
+        "amount": 200
+      },
+      {
+        "id": "tomatoes-canned",
+        "amount": 400
+      },
+      {
+        "id": "rice-basmati",
+        "amount": 180
+      },
+      {
+        "id": "curry-powder",
+        "amount": 10
+      },
+      {
+        "id": "onions",
+        "amount": 100
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Cook the rice.",
+      "Fry the cubed tofu in the oil until golden, 6 min; set aside.",
+      "Soften the onion with the curry powder, add tomatoes, coconut milk and frozen veg; simmer 10 min.",
+      "Return the tofu and serve over rice."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "potato-egg-hash",
+    "name_en": "Potato, egg and pea hash",
+    "short_en": "Potato egg & pea hash",
+    "name_lt": "Keptos bulvės su kiaušiniais ir žirneliais",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "potatoes",
+        "amount": 800
+      },
+      {
+        "id": "eggs",
+        "amount": 6
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "frozen-peas",
+        "amount": 200
+      },
+      {
+        "id": "semi-hard-cheese",
+        "amount": 60
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      },
+      {
+        "id": "black-pepper",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Dice the potatoes small and fry them in the oil, covered, 12 min, turning.",
+      "Add the onion and peas and cook 4 min.",
+      "Make hollows, crack in the eggs, scatter the cheese, cover and cook 5 min until set."
+    ],
+    "tags": [
+      "budget",
+      "high-fiber"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "beef-barley-stew",
+    "name_en": "Beef and pearl barley stew",
+    "short_en": "Beef & barley stew",
+    "name_lt": "Jautienos troškinys su perlinėmis kruopomis",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 120,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "beef-stew",
+        "amount": 600
+      },
+      {
+        "id": "pearl-barley",
+        "amount": 150
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "carrots",
+        "amount": 200
+      },
+      {
+        "id": "onions",
+        "amount": 150
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 40
+      },
+      {
+        "id": "bouillon-veg",
+        "amount": 10
+      },
+      {
+        "id": "bay-leaves",
+        "amount": 1
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      }
+    ],
+    "steps": [
+      "Cube the beef and brown it in the oil in batches, 6 min.",
+      "Add the diced onion and tomato paste for 2 min, then 1.2 l water, the stock cube and bay leaf.",
+      "Cover and simmer 60 min.",
+      "Add the rinsed barley, potato and carrot chunks; simmer 35 min more until tender. Season."
+    ],
+    "tags": [
+      "lt-classic",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": "Mostly passive: about 100 min on the hob."
+  },
+  {
+    "id": "macaroni-mince",
+    "name_en": "Macaroni with mince",
+    "short_en": "Macaroni with mince",
+    "name_lt": "Makaronai su faršu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 25,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "minced-pork-beef",
+        "amount": 400
+      },
+      {
+        "id": "pasta",
+        "amount": 300
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 40
+      },
+      {
+        "id": "semi-hard-cheese",
+        "amount": 40
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 5
+      },
+      {
+        "id": "salt",
+        "amount": 3
+      },
+      {
+        "id": "black-pepper",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Cook the pasta.",
+      "Brown the mince in the oil, breaking it up, 6 min; add diced onion and grated carrot and cook 6 min.",
+      "Stir in the tomato paste and 100 ml pasta water, then the pasta.",
+      "Serve with grated cheese."
+    ],
+    "tags": [
+      "lt-classic",
+      "budget",
+      "meal-prep"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-bulgur-pilaf",
+    "name_en": "Chicken bulgur pilaf",
+    "short_en": "Chicken bulgur pilaf",
+    "name_lt": "Vištienos plovas su bulguru",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 35,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "amount": 500
+      },
+      {
+        "id": "bulgur",
+        "amount": 200
+      },
+      {
+        "id": "carrots",
+        "amount": 200
+      },
+      {
+        "id": "onions",
+        "amount": 120
+      },
+      {
+        "id": "garlic",
+        "amount": 8
+      },
+      {
+        "id": "bouillon-chicken",
+        "amount": 10
+      },
+      {
+        "id": "cumin",
+        "amount": 2
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Dice the chicken and fry it in the oil 5 min.",
+      "Add the onion and carrot cut in strips, garlic and cumin; cook 6 min.",
+      "Stir in the bulgur, 450 ml water and the stock cube; cover and simmer 15 min, then rest 5 min."
+    ],
+    "tags": [
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 3,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "green-lentil-mushroom-stew",
+    "name_en": "Green lentil and mushroom stew",
+    "short_en": "Lentil mushroom stew",
+    "name_lt": "Žaliųjų lęšių ir pievagrybių troškinys",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 20,
+    "total_min": 45,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "lentils-green",
+        "amount": 250
+      },
+      {
+        "id": "mushrooms",
+        "amount": 500
+      },
+      {
+        "id": "onions",
+        "amount": 150
+      },
+      {
+        "id": "carrots",
+        "amount": 150
+      },
+      {
+        "id": "potatoes",
+        "amount": 400
+      },
+      {
+        "id": "tomato-paste",
+        "amount": 40
+      },
+      {
+        "id": "garlic",
+        "amount": 8
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 15
+      },
+      {
+        "id": "rye-bread",
+        "amount": 200
+      },
+      {
+        "id": "bay-leaves",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      "Fry the sliced mushrooms in the oil over high heat 6 min; add onion, carrot and garlic for 4 min.",
+      "Add the rinsed lentils, diced potatoes, tomato paste, bay leaf and 900 ml water.",
+      "Simmer 30 min until the lentils are soft; season.",
+      "Serve with rye bread."
+    ],
+    "tags": [
+      "budget",
+      "meal-prep",
+      "high-fiber"
+    ],
+    "fridge_days": 4,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "chicken-pita",
+    "name_en": "Chicken pita with garlic yogurt",
+    "short_en": "Chicken pita",
+    "name_lt": "Pita su vištiena ir česnakiniu jogurtu",
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "active_min": 15,
+    "total_min": 15,
+    "servings": 4,
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "amount": 400
+      },
+      {
+        "id": "pita",
+        "amount": 320
+      },
+      {
+        "id": "yogurt-natural",
+        "amount": 200
+      },
+      {
+        "id": "cucumbers",
+        "amount": 150
+      },
+      {
+        "id": "tomatoes",
+        "amount": 200
+      },
+      {
+        "id": "garlic",
+        "amount": 4
+      },
+      {
+        "id": "paprika-powder",
+        "amount": 3
+      },
+      {
+        "id": "rapeseed-oil",
+        "amount": 10
+      },
+      {
+        "id": "salt",
+        "amount": 2
+      }
+    ],
+    "steps": [
+      "Slice the chicken thin, season with paprika and salt, and fry in the oil 6 min.",
+      "Mix the yogurt with grated garlic and salt.",
+      "Warm the pitas, fill with chicken, sliced cucumber and tomato, and spoon in the sauce."
+    ],
+    "tags": [
+      "quick"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  },
+  {
+    "id": "cocoa-quark-cream",
+    "name_en": "Cocoa quark cream",
+    "short_en": "Cocoa quark cream",
+    "name_lt": "Kakavinė varškė",
+    "meal_types": [
+      "snack",
+      "breakfast"
+    ],
+    "active_min": 3,
+    "total_min": 3,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "cottage-cheese-lean",
+        "amount": 180
+      },
+      {
+        "id": "milk",
+        "amount": 50
+      },
+      {
+        "id": "cocoa",
+        "amount": 6
+      },
+      {
+        "id": "honey",
+        "amount": 12
+      },
+      {
+        "id": "bananas",
+        "amount": 60
+      }
+    ],
+    "steps": [
+      "Whisk the quark with the milk, cocoa and honey until smooth.",
+      "Top with sliced banana."
+    ],
+    "tags": [
+      "no-cook",
+      "quick",
+      "budget"
+    ],
+    "fridge_days": 1,
+    "easy": true,
+    "side": false,
+    "retired": false,
+    "note": ""
+  }
+]

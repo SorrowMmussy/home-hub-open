@@ -1,0 +1,1047 @@
+{
+  "templates": [
+    {
+      "id": "full_body",
+      "name": "Full body",
+      "days": [
+        {
+          "name": "Full body A",
+          "slots": [
+            {
+              "pattern": "squat",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "h-push",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 1,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "hip-ext",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "side-delt",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "core-brace",
+              "priority": 3,
+              "reps": [
+                30,
+                60
+              ],
+              "rest_s": 60,
+              "measure": "seconds"
+            }
+          ]
+        },
+        {
+          "name": "Full body B",
+          "slots": [
+            {
+              "pattern": "hinge",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "v-push",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "v-pull",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "lunge",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper_lower",
+      "name": "Upper / lower",
+      "days": [
+        {
+          "name": "Upper A",
+          "slots": [
+            {
+              "pattern": "h-push",
+              "priority": 1,
+              "reps": [
+                5,
+                8
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "v-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "v-pull",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Lower A",
+          "slots": [
+            {
+              "pattern": "squat",
+              "priority": 1,
+              "reps": [
+                6,
+                8
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "hinge",
+              "priority": 2,
+              "reps": [
+                8,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "squat",
+              "priority": 3,
+              "reps": [
+                10,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "knee-flex",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "calf",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "core-brace",
+              "priority": 3,
+              "reps": [
+                30,
+                60
+              ],
+              "rest_s": 60,
+              "measure": "seconds"
+            }
+          ]
+        },
+        {
+          "name": "Upper B",
+          "slots": [
+            {
+              "pattern": "v-pull",
+              "priority": 1,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-push",
+              "priority": 1,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 2,
+              "reps": [
+                10,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "chest-iso",
+              "priority": 3,
+              "reps": [
+                12,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "side-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "rear-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            }
+          ]
+        },
+        {
+          "name": "Lower B",
+          "slots": [
+            {
+              "pattern": "hinge",
+              "priority": 1,
+              "reps": [
+                5,
+                8
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "lunge",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "hip-ext",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "knee-ext",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "calf",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "core-flex",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppl_ul",
+      "name": "Push / pull / legs + upper / lower",
+      "days": [
+        {
+          "name": "Push",
+          "slots": [
+            {
+              "pattern": "h-push",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "v-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "h-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "side-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                12,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Pull",
+          "slots": [
+            {
+              "pattern": "v-pull",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 1,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 2,
+              "reps": [
+                10,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "rear-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                12,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Legs",
+          "slots": [
+            {
+              "pattern": "squat",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "hinge",
+              "priority": 2,
+              "reps": [
+                8,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "lunge",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "knee-flex",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "calf",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            }
+          ]
+        },
+        {
+          "name": "Upper",
+          "slots": [
+            {
+              "pattern": "h-push",
+              "priority": 1,
+              "reps": [
+                5,
+                8
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "v-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "v-pull",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Lower",
+          "slots": [
+            {
+              "pattern": "hinge",
+              "priority": 1,
+              "reps": [
+                5,
+                8
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "lunge",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "hip-ext",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "knee-ext",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "calf",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "core-flex",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppl",
+      "name": "Push / pull / legs",
+      "days": [
+        {
+          "name": "Push A",
+          "slots": [
+            {
+              "pattern": "h-push",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "v-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "h-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "side-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                12,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Pull A",
+          "slots": [
+            {
+              "pattern": "v-pull",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 1,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 2,
+              "reps": [
+                10,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "rear-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                12,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Legs A",
+          "slots": [
+            {
+              "pattern": "squat",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "hinge",
+              "priority": 2,
+              "reps": [
+                8,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "lunge",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "knee-flex",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "calf",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            }
+          ]
+        },
+        {
+          "name": "Push B",
+          "slots": [
+            {
+              "pattern": "h-push",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "v-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "h-push",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "side-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "triceps",
+              "priority": 3,
+              "reps": [
+                12,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Pull B",
+          "slots": [
+            {
+              "pattern": "v-pull",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 1,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "h-pull",
+              "priority": 2,
+              "reps": [
+                10,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "rear-delt",
+              "priority": 3,
+              "reps": [
+                12,
+                20
+              ],
+              "rest_s": 60
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "biceps",
+              "priority": 3,
+              "reps": [
+                12,
+                15
+              ],
+              "rest_s": 75
+            }
+          ]
+        },
+        {
+          "name": "Legs B",
+          "slots": [
+            {
+              "pattern": "squat",
+              "priority": 1,
+              "reps": [
+                6,
+                10
+              ],
+              "rest_s": 180
+            },
+            {
+              "pattern": "hinge",
+              "priority": 2,
+              "reps": [
+                8,
+                10
+              ],
+              "rest_s": 150
+            },
+            {
+              "pattern": "lunge",
+              "priority": 2,
+              "reps": [
+                8,
+                12
+              ],
+              "rest_s": 120
+            },
+            {
+              "pattern": "knee-flex",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 75
+            },
+            {
+              "pattern": "calf",
+              "priority": 3,
+              "reps": [
+                10,
+                15
+              ],
+              "rest_s": 60
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "by_days": {
+    "2": "full_body",
+    "3": "full_body",
+    "4": "upper_lower",
+    "5": "ppl_ul",
+    "6": "ppl"
+  },
+  "substitutes": {
+    "v-pull": "h-pull",
+    "v-push": "h-push",
+    "knee-flex": "hinge",
+    "knee-ext": "squat",
+    "chest-iso": "h-push",
+    "hip-ext": "hinge"
+  },
+  "substitute_texts": {
+    "v-pull": "No vertical pull without a pull-up bar or bands: using a row (inverted or towel row) instead.",
+    "v-push": "No overhead press for this equipment: using a horizontal press instead.",
+    "knee-flex": "No leg curl for this equipment: using a hip hinge for the hamstrings instead.",
+    "knee-ext": "No knee extension for this equipment: using a squat for the quads instead.",
+    "chest-iso": "No chest fly for this equipment: using another push-up or press instead.",
+    "hip-ext": "No glute bridge or hip thrust for this equipment: using a hip hinge instead."
+  },
+  "sets": {
+    "new": {
+      "1": 3,
+      "2": 2,
+      "3": 2
+    },
+    "some": {
+      "1": 3,
+      "2": 3,
+      "3": 2
+    },
+    "experienced": {
+      "1": 4,
+      "2": 3,
+      "3": 3
+    }
+  },
+  "max_lifting_days_new": 4
+}

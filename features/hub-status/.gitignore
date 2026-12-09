@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+.env
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+node_modules/
+.vite/
+.vitest-cache/

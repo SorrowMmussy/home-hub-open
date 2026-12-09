@@ -1,0 +1,197 @@
+/*
+ * Color themes. One block per theme id in src/themes.ts; each sets the complete token set, so a theme
+ * never depends on :root/.dark. Imported by main.tsx AFTER index.css (same specificity, later wins).
+ * Flat colors only. Accents are tuned so every pair in tokens.test.ts passes AA.
+ */
+
+/* Light group */
+[data-theme='sage'] {
+  --bg: #f2f8f4; --surface: #fcfdfc; --surface-2: #e9f1ec; --line: #c7d6cc;
+  --fg: #111d15; --fg-2: #3b4e42; --fg-3: #516157;
+  --accent: #227745; --accent-hover: #1a5b35; --accent-fg: #ffffff;
+  --out: #b91c1c; --in: #166534;
+  --warn: #92400e;
+  --viz-in: #3358d4; --viz-out: #cc4e00; --viz-invest: #53b9ab;
+  --viz-in-1: #1f2d5c; --viz-in-2: #3358d4; --viz-in-3: #8da4ef;
+}
+
+[data-theme='apricot'] {
+  --bg: #f8f5f2; --surface: #fdfcfc; --surface-2: #f1ede9; --line: #d6cfc7;
+  --fg: #1d1711; --fg-2: #4e453b; --fg-3: #615951;
+  --accent: #aa4c0e; --accent-hover: #893d0b; --accent-fg: #ffffff;
+  --out: #b91c1c; --in: #166534;
+  --warn: #92400e;
+  --viz-in: #3358d4; --viz-out: #cc4e00; --viz-invest: #53b9ab;
+  --viz-in-1: #1f2d5c; --viz-in-2: #3358d4; --viz-in-3: #8da4ef;
+}
+
+[data-theme='lavender'] {
+  --bg: #f4f2f8; --surface: #fcfcfd; --surface-2: #ece9f1; --line: #cdc7d6;
+  --fg: #16111d; --fg-2: #433b4e; --fg-3: #585161;
+  --accent: #6b33cc; --accent-hover: #5c2caf; --accent-fg: #ffffff;
+  --out: #b91c1c; --in: #166534;
+  --warn: #92400e;
+  --viz-in: #3358d4; --viz-out: #cc4e00; --viz-invest: #53b9ab;
+  --viz-in-1: #1f2d5c; --viz-in-2: #3358d4; --viz-in-3: #8da4ef;
+}
+
+[data-theme='sky'] {
+  --bg: #f2f5f8; --surface: #fcfdfd; --surface-2: #e9eef1; --line: #c7d0d6;
+  --fg: #11181d; --fg-2: #3b464e; --fg-3: #515b61;
+  --accent: #0d6ba5; --accent-hover: #0b5684; --accent-fg: #ffffff;
+  --out: #b91c1c; --in: #166534;
+  --warn: #92400e;
+  --viz-in: #3358d4; --viz-out: #cc4e00; --viz-invest: #53b9ab;
+  --viz-in-1: #1f2d5c; --viz-in-2: #3358d4; --viz-in-3: #8da4ef;
+}
+
+[data-theme='rose'] {
+  --bg: #f8f2f3; --surface: #fdfcfc; --surface-2: #f1e9eb; --line: #d6c7cb;
+  --fg: #1d1114; --fg-2: #4e3b40; --fg-3: #615155;
+  --accent: #c32258; --accent-hover: #a51d4a; --accent-fg: #ffffff;
+  --out: #b91c1c; --in: #166534;
+  --warn: #92400e;
+  --viz-in: #3358d4; --viz-out: #cc4e00; --viz-invest: #53b9ab;
+  --viz-in-1: #1f2d5c; --viz-in-2: #3358d4; --viz-in-3: #8da4ef;
+}
+
+[data-theme='sand'] {
+  --bg: #f8f6f2; --surface: #fdfdfc; --surface-2: #f1efe9; --line: #d6d2c7;
+  --fg: #1d1911; --fg-2: #4e493b; --fg-3: #615c51;
+  --accent: #8a5f14; --accent-hover: #6b490f; --accent-fg: #ffffff;
+  --out: #b91c1c; --in: #166534;
+  --warn: #92400e;
+  --viz-in: #3358d4; --viz-out: #cc4e00; --viz-invest: #53b9ab;
+  --viz-in-1: #1f2d5c; --viz-in-2: #3358d4; --viz-in-3: #8da4ef;
+}
+
+/* Dark group */
+[data-theme='ember'] {
+  --bg: #1a120f; --surface: #221916; --surface-2: #2e221f; --line: #4a3b36;
+  --fg: #eee9e8; --fg-2: #bfb4b0; --fg-3: #aba09c;
+  --accent: #f45d2f; --accent-hover: #f67b55; --accent-fg: #1a120f;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='ruby'] {
+  --bg: #1a0f11; --surface: #221618; --surface-2: #2e1f21; --line: #4a3639;
+  --fg: #eee8e9; --fg-2: #bfb0b3; --fg-3: #ab9c9e;
+  --accent: #ed5a72; --accent-hover: #f17e92; --accent-fg: #1a0f11;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='forest'] {
+  --bg: #0f1a14; --surface: #16221c; --surface-2: #1f2e26; --line: #364a40;
+  --fg: #e8eeeb; --fg-2: #b0bfb8; --fg-3: #9caba3;
+  --accent: #2eb860; --accent-hover: #3fcf74; --accent-fg: #0f1a14;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='midnight'] {
+  --bg: #0f121a; --surface: #161922; --surface-2: #1f222e; --line: #363b4a;
+  --fg: #e8e9ee; --fg-2: #b0b4bf; --fg-3: #9ca0ab;
+  --accent: #5f8bf2; --accent-hover: #84a6f5; --accent-fg: #0f121a;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='violet'] {
+  --bg: #140f1a; --surface: #1c1622; --surface-2: #261f2e; --line: #40364a;
+  --fg: #ebe8ee; --fg-2: #b8b0bf; --fg-3: #a39cab;
+  --accent: #ac71ef; --accent-hover: #c195f3; --accent-fg: #140f1a;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='copper'] {
+  --bg: #1a140f; --surface: #221b16; --surface-2: #2e251f; --line: #4a3e36;
+  --fg: #eeeae8; --fg-2: #bfb6b0; --fg-3: #aba29c;
+  --accent: #da762b; --accent-hover: #e08d4d; --accent-fg: #1a140f;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='slate'] {
+  --bg: #111418; --surface: #181b20; --surface-2: #22252b; --line: #3b3f45;
+  --fg: #e8eaee; --fg-2: #b0b6bf; --fg-3: #9ca2ab;
+  --accent: #7994af; --accent-hover: #93a8be; --accent-fg: #111418;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='teal'] {
+  --bg: #0f191a; --surface: #162122; --surface-2: #1f2d2e; --line: #36484a;
+  --fg: #e8edee; --fg-2: #b0bebf; --fg-3: #9ca9ab;
+  --accent: #17cfbc; --accent-hover: #27e7d4; --accent-fg: #0f191a;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='amber'] {
+  --bg: #1a160f; --surface: #221e16; --surface-2: #2e291f; --line: #4a4336;
+  --fg: #eeece8; --fg-2: #bfbab0; --fg-3: #aba69c;
+  --accent: #da9c0b; --accent-hover: #f3b21b; --accent-fg: #1a160f;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='indigo'] {
+  --bg: #0f0f1a; --surface: #161622; --surface-2: #1f1f2e; --line: #36364a;
+  --fg: #e8e8ee; --fg-2: #b0b1bf; --fg-3: #9c9cab;
+  --accent: #7a82f0; --accent-hover: #9fa4f4; --accent-fg: #0f0f1a;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+/* Extras (dark base) */
+[data-theme='aurora'] {
+  --bg: #0d161b; --surface: #141d24; --surface-2: #1c2831; --line: #30424f;
+  --fg: #e8ebee; --fg-2: #b0b9bf; --fg-3: #9ca4ab;
+  --accent: #1dc98f; --accent-hover: #2de1a5; --accent-fg: #0d161b;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+[data-theme='nebula'] {
+  --bg: #160d1c; --surface: #1e1325; --surface-2: #281b32; --line: #432f50;
+  --fg: #ebe8ee; --fg-2: #b9b0bf; --fg-3: #a49cab;
+  --accent: #eb47b4; --accent-hover: #ef6cc3; --accent-fg: #160d1c;
+  --out: #f87171; --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd; --viz-out: #f76b15; --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff; --viz-in-2: #3e63dd; --viz-in-3: #3a4f97;
+}
+
+/* Picker swatch: a circle split diagonally, top-left = the theme's bg, bottom-right = its accent.
+   The only gradient in the app; it is a preview, not a surface. The element carries data-theme. */
+.theme-swatch {
+  background: linear-gradient(135deg, var(--bg) 50%, var(--accent) 50%);
+}
+.theme-swatch-system {
+  background: linear-gradient(135deg, #f6f7f9 50%, #0f1115 50%);
+}

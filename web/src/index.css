@@ -1,0 +1,556 @@
+@import 'tailwindcss';
+@import './compat-v3.css';
+
+/* Hub design v2 ("Board"). This file holds its tokens. */
+
+/* Tailwind scans the SDK and every feature UI for class names. */
+@source '../sdk/src';
+@source '../../features';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* "On touch": a coarse pointer at any width, or the phone layout. The kit builds
+   its 44px heights, hit areas and 16px field text with it. Block form on purpose: the one-line form
+   splits at the comma. */
+@custom-variant touch {
+  @media (pointer: coarse), (width < 48rem) {
+    @slot;
+  }
+}
+
+/* Funnel Sans (self-hosted: no external requests). latin-ext covers Central and Eastern European letters.
+   400 to 700 are static files with TrueType hints (scripts/build-fonts.py): the variable files have
+   none, so small text is soft in Windows Chrome. Every other weight stays variable. */
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-hinted-400.woff2') format('woff2');
+  unicode-range: U+0000-02CC, U+02CE-02D7, U+02DA, U+02DC-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+    U+1E00-1E9F, U+1EF2-1EFF, U+2000-206F, U+20A0-20C0, U+2113, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+2C60-2C7F, U+A720-A7FF, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-hinted-500.woff2') format('woff2');
+  unicode-range: U+0000-02CC, U+02CE-02D7, U+02DA, U+02DC-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+    U+1E00-1E9F, U+1EF2-1EFF, U+2000-206F, U+20A0-20C0, U+2113, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+2C60-2C7F, U+A720-A7FF, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-hinted-600.woff2') format('woff2');
+  unicode-range: U+0000-02CC, U+02CE-02D7, U+02DA, U+02DC-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+    U+1E00-1E9F, U+1EF2-1EFF, U+2000-206F, U+20A0-20C0, U+2113, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+2C60-2C7F, U+A720-A7FF, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-hinted-700.woff2') format('woff2');
+  unicode-range: U+0000-02CC, U+02CE-02D7, U+02DA, U+02DC-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+    U+1E00-1E9F, U+1EF2-1EFF, U+2000-206F, U+20A0-20C0, U+2113, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+2C60-2C7F, U+A720-A7FF, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 300 399;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308,
+    U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,
+    U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 701 800;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308,
+    U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,
+    U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 300 399;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Funnel Sans Variable';
+  font-style: normal;
+  font-weight: 701 800;
+  font-display: swap;
+  src: url('/fonts/funnel-sans-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Metric-matched fallback, so text keeps its place while Funnel Sans loads. */
+@font-face {
+  font-family: 'Funnel Sans Fallback';
+  src: local('Arial'), local('Liberation Sans'), local('Helvetica Neue'), local('Roboto');
+  size-adjust: 103%;
+  ascent-override: 97%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+
+/* 1. Theme colours. Light values are the default; .dark overrides them. The other 18
+   themes are in themes.css. v2 changes no value here and renames nothing.
+   --warn = needs attention. --viz-* = chart marks only, never text. */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f2f4f7;
+  --line: #d3d8e0;
+  --fg: #12151b;
+  --fg-2: #3f4654;
+  --fg-3: #586070;
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-fg: #ffffff;
+  --out: #b91c1c;
+  --in: #15803d;
+  --warn: #92400e;
+  --viz-in: #3358d4;
+  --viz-out: #cc4e00;
+  --viz-invest: #53b9ab;
+  --viz-in-1: #1f2d5c;
+  --viz-in-2: #3358d4;
+  --viz-in-3: #8da4ef;
+  --shadow-rgb: 30 40 70;
+  --shadow-a: 0.16;
+}
+
+.dark,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f1115;
+  --surface: #171a21;
+  --surface-2: #20242d;
+  --line: #2f3541;
+  --fg: #e6e8ec;
+  --fg-2: #a8afbb;
+  --fg-3: #8f97a5;
+  --accent: #3b82f6;
+  --accent-hover: #5b97f8;
+  --accent-fg: #0f1115;
+  --out: #f87171;
+  --in: #4ade80;
+  --warn: #fbbf24;
+  --viz-in: #3e63dd;
+  --viz-out: #f76b15;
+  --viz-invest: #0eb39e;
+  --viz-in-1: #9eb1ff;
+  --viz-in-2: #3e63dd;
+  --viz-in-3: #3a4f97;
+  --shadow-rgb: 0 0 0;
+  --shadow-a: 0.55;
+}
+
+/* 2. Derived colours. Computed from the theme tokens, on every theme scope, so all 20
+   themes and a nested theme preview get them. tokens.test.ts pins their contrast in every theme. */
+:root,
+[data-theme] {
+  --line-strong: color-mix(in oklab, var(--fg-3) 72%, var(--surface)); /* control borders */
+  --hover: color-mix(in oklab, var(--fg) 6%, transparent); /* state layers, painted over any surface */
+  --press: color-mix(in oklab, var(--fg) 10%, transparent);
+  --accent-soft: color-mix(in oklab, var(--accent) 14%, var(--surface));
+  --accent-ink: color-mix(in oklab, var(--accent) 75%, var(--fg));
+  --in-soft: color-mix(in oklab, var(--in) 14%, var(--surface));
+  --in-ink: color-mix(in oklab, var(--in) 75%, var(--fg));
+  --out-soft: color-mix(in oklab, var(--out) 14%, var(--surface));
+  --out-ink: color-mix(in oklab, var(--out) 75%, var(--fg));
+  --warn-soft: color-mix(in oklab, var(--warn) 14%, var(--surface));
+  --warn-ink: color-mix(in oklab, var(--warn) 75%, var(--fg));
+  --out-fg: var(--surface); /* text on a solid --out fill */
+  --ring: var(--accent); /* focus ring */
+  --track: color-mix(in oklab, var(--fg) 10%, transparent); /* the empty part of a meter or a progress bar */
+  --scrim: rgb(var(--shadow-rgb) / 0.5); /* behind dialogs */
+  /* The frame's wash. Weaker in light themes, so control borders keep 3:1 on it. */
+  --backdrop:
+    radial-gradient(
+      60rem 30rem at 100% -6rem,
+      light-dark(color-mix(in oklab, var(--accent) 5%, transparent), color-mix(in oklab, var(--accent) 13%, transparent)),
+      transparent 70%
+    ),
+    radial-gradient(
+      40rem 24rem at 0% 0%,
+      light-dark(color-mix(in oklab, var(--accent) 3%, transparent), color-mix(in oklab, var(--accent) 7%, transparent)),
+      transparent 70%
+    );
+  --elev-1: 0 1px 2px rgb(var(--shadow-rgb) / calc(var(--shadow-a) * 0.5));
+  --elev-2: 0 6px 16px -4px rgb(var(--shadow-rgb) / var(--shadow-a)), 0 0 0 1px var(--line);
+  --elev-3: 0 20px 48px -12px rgb(var(--shadow-rgb) / calc(var(--shadow-a) * 1.5)), 0 0 0 1px var(--line);
+
+  /* Chart colours: 1 to 3 are the theme's own; 4 to 8, the ramp and "Other" follow the
+     theme's light or dark base. Marks only, never text. */
+  --viz-1: var(--viz-in);
+  --viz-2: var(--viz-out);
+  --viz-3: var(--viz-invest);
+  --viz-4: light-dark(#ab6400, #ffc53d);
+  --viz-5: light-dark(#cf91d8, #ab4aba);
+  --viz-6: light-dark(#3e9b4f, #46a758);
+  --viz-7: light-dark(#8145b5, #8e4ec6);
+  --viz-8: light-dark(#e5484d, #e5484d);
+  --viz-seq-1: light-dark(#5eb1ef, #205d9e);
+  --viz-seq-2: light-dark(#0090ff, #2870bd);
+  --viz-seq-3: light-dark(#0d74ce, #0090ff);
+  --viz-seq-4: light-dark(#0f5699, #70b8ff);
+  --viz-seq-5: light-dark(#113264, #c2e6ff);
+  --viz-other: color-mix(in oklab, var(--fg-3) 45%, var(--surface));
+}
+
+/* 3. Space, motion and the frame. */
+:root {
+  --page-x: 2rem;
+  --page-max: 75rem; /* 1200 */
+  --card-pad: 1.25rem;
+  --grid-gap: 1rem;
+  --control-h: 2.25rem; /* 36; 44 on touch */
+  --row-h: 3rem; /* 48 */
+  --sidebar-w: 14.5rem; /* 232 */
+  --rail-w: 4.5rem; /* 72 */
+  --dock-h: 3.5rem; /* 56, plus the safe area */
+
+  --dur-1: 100ms; /* hover and press colour */
+  --dur-2: 160ms; /* small things appear */
+  --dur-3: 220ms; /* larger things appear */
+  --dur-4: 300ms; /* a bottom sheet slides in; the longest allowed */
+
+  /* What the shell takes from each edge. Modules stick and fix things with these, never a number. */
+  --shell-left: 0px;
+  --shell-bottom: 0px;
+  --shell-top: 0px;
+}
+@media (pointer: coarse), (width < 48rem) {
+  :root {
+    --control-h: 2.75rem; /* 44 */
+  }
+}
+@media (width < 48rem) {
+  :root {
+    --page-x: 1rem;
+    --card-pad: 1rem;
+    --grid-gap: 0.75rem;
+  }
+  :root[data-shell] {
+    --shell-bottom: calc(var(--dock-h) + env(safe-area-inset-bottom, 0px));
+  }
+}
+@media (width >= 48rem) {
+  :root[data-shell] {
+    --shell-left: var(--rail-w);
+  }
+}
+@media (width >= 80rem) {
+  :root[data-shell] {
+    --shell-left: var(--sidebar-w);
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-fg-2: var(--fg-2);
+  --color-fg-3: var(--fg-3);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-out: var(--out);
+  --color-out-soft: var(--out-soft);
+  --color-out-ink: var(--out-ink);
+  --color-out-fg: var(--out-fg);
+  --color-in: var(--in);
+  --color-in-soft: var(--in-soft);
+  --color-in-ink: var(--in-ink);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-warn-ink: var(--warn-ink);
+  --color-hover: var(--hover);
+  --color-press: var(--press);
+  --color-ring: var(--ring);
+  --color-track: var(--track);
+  --color-scrim: var(--scrim);
+  --color-viz-in: var(--viz-in);
+  --color-viz-out: var(--viz-out);
+  --color-viz-invest: var(--viz-invest);
+  --color-viz-in-1: var(--viz-in-1);
+  --color-viz-in-2: var(--viz-in-2);
+  --color-viz-in-3: var(--viz-in-3);
+  --color-viz-1: var(--viz-1);
+  --color-viz-2: var(--viz-2);
+  --color-viz-3: var(--viz-3);
+  --color-viz-4: var(--viz-4);
+  --color-viz-5: var(--viz-5);
+  --color-viz-6: var(--viz-6);
+  --color-viz-7: var(--viz-7);
+  --color-viz-8: var(--viz-8);
+  --color-viz-seq-1: var(--viz-seq-1);
+  --color-viz-seq-2: var(--viz-seq-2);
+  --color-viz-seq-3: var(--viz-seq-3);
+  --color-viz-seq-4: var(--viz-seq-4);
+  --color-viz-seq-5: var(--viz-seq-5);
+  --color-viz-other: var(--viz-other);
+  --shadow-elev-1: var(--elev-1);
+  --shadow-elev-2: var(--elev-2);
+  --shadow-elev-3: var(--elev-3);
+  --font-sans: 'Funnel Sans Variable', 'Funnel Sans Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, monospace;
+}
+
+/* 4. Type roles. A role is size, line height, weight and tracking together, so
+   `text-title` is the whole role. Not inline: the phone sizes below override the variables.
+   Tailwind's own sizes (text-sm ...) stay until the last module has moved. */
+@theme {
+  --text-micro: 0.75rem; /* 12/16 */
+  --text-micro--line-height: 1rem;
+  --text-meta: 0.8125rem; /* 13/18 */
+  --text-meta--line-height: 1.125rem;
+  --text-body: 0.9375rem; /* 15/22 */
+  --text-body--line-height: 1.375rem;
+  --text-field: 1rem; /* 16/24: the text inside a field on touch, nothing else */
+  --text-field--line-height: 1.5rem;
+  --text-lead: 1.0625rem; /* 17/26 */
+  --text-lead--line-height: 1.625rem;
+  --text-heading: 1.125rem; /* 18/24 */
+  --text-heading--line-height: 1.5rem;
+  --text-heading--font-weight: 600;
+  --text-heading--letter-spacing: -0.01em;
+  --text-title: 1.5rem; /* 24/30; phone 22/28 */
+  --text-title--line-height: 1.875rem;
+  --text-title--font-weight: 600;
+  --text-title--letter-spacing: -0.015em;
+  --text-figure: 1.75rem; /* 28/32 */
+  --text-figure--line-height: 2rem;
+  --text-figure--font-weight: 600;
+  --text-figure--letter-spacing: -0.01em;
+  --text-display: 3rem; /* 48/52; phone 40/44 */
+  --text-display--line-height: 3.25rem;
+  --text-display--font-weight: 600;
+  --text-display--letter-spacing: -0.02em;
+
+  /* Motion. Entering eases out; leaving eases in and takes two thirds of the time. */
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-in: cubic-bezier(0.3, 0, 1, 1);
+  --animate-fade-in: hh-fade-in var(--dur-2) var(--ease-out) both;
+  --animate-fade-out: hh-fade-out calc(var(--dur-2) * 2 / 3) var(--ease-in) both;
+  --animate-dialog-in: hh-rise-in var(--dur-3) var(--ease-out) both;
+  --animate-dialog-out: hh-fade-out calc(var(--dur-3) * 2 / 3) var(--ease-in) both; /* leaving only fades */
+  --animate-sheet-in: hh-sheet-in var(--dur-4) var(--ease-out) both;
+  --animate-sheet-out: hh-sheet-out calc(var(--dur-4) * 2 / 3) var(--ease-in) both;
+  --animate-menu-in: hh-menu-in var(--dur-2) var(--ease-out) both;
+  --animate-menu-out: hh-fade-out calc(var(--dur-2) * 2 / 3) var(--ease-in) both;
+  --animate-open: hh-open var(--dur-3) var(--ease-out) both; /* a row opens by height */
+  --animate-pulse: hh-pulse 1.2s ease-in-out infinite; /* opacity only, no shimmer sweep */
+  --animate-spin: hh-spin 0.8s linear infinite; /* the spinner only */
+  /* A skeleton shows only after 300 ms (a fast answer never flashes one), then pulses. */
+  --animate-skeleton: hh-late 1ms linear 300ms backwards, hh-pulse 1.2s ease-in-out 300ms infinite;
+  /* Hover and press colours change over --dur-1: a bare `transition-colors` is the system's speed. */
+  --default-transition-duration: var(--dur-1);
+  --default-transition-timing-function: var(--ease-out);
+}
+
+/* Funnel Sans has a narrow word space that narrows further as weight goes up: the two heading roles
+   widen it. Standalone numbers are proportional; everything else keeps the tabular default. */
+@utility text-heading {
+  word-spacing: 0.08em;
+}
+@utility text-title {
+  word-spacing: 0.08em;
+}
+@utility text-figure {
+  font-variant-numeric: proportional-nums;
+}
+@utility text-display {
+  font-variant-numeric: proportional-nums;
+}
+
+@keyframes hh-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes hh-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes hh-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@keyframes hh-sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes hh-sheet-out {
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes hh-menu-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+@keyframes hh-open {
+  from {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+  to {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+}
+@keyframes hh-pulse {
+  50% {
+    opacity: 0.55;
+  }
+}
+@keyframes hh-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes hh-late {
+  from {
+    visibility: hidden;
+  }
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    /* A thing that takes focus is never left under the phone dock (WCAG 2.4.11): the page scrolls it clear. */
+    scroll-padding-bottom: calc(var(--shell-bottom) + 1rem);
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-variant-numeric: tabular-nums;
+    /* The backdrop is a still wash at the top of the frame; it never sits inside a sheet. */
+    background: var(--backdrop), var(--bg);
+    background-repeat: no-repeat;
+  }
+  /* Phone sizes of the two big roles. */
+  @media (width < 48rem) {
+    :root {
+      --text-title: 1.375rem; /* 22/28 */
+      --text-title--line-height: 1.75rem;
+      --text-display: 2.5rem; /* 40/44 */
+      --text-display--line-height: 2.75rem;
+    }
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--accent) 28%, transparent);
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in oklab, var(--fg) 18%, transparent);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  /* Reduced motion: nothing moves. A slide, a rise, a scale and a height change are
+     replaced by a 100 ms fade; colour changes stay; nothing loops (the kit's spinner and skeletons stand
+     still by themselves, and anything else that loops runs once and stops). */
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      --dur-2: var(--dur-1);
+      --dur-3: var(--dur-1);
+      --dur-4: var(--dur-1);
+    }
+    *,
+    *::before,
+    *::after {
+      transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, opacity !important;
+      transition-duration: var(--dur-1) !important;
+      transition-delay: 0s !important;
+      animation-duration: var(--dur-1) !important;
+      animation-delay: 0s !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+/* The same enter and leave animations without the movement. */
+@media (prefers-reduced-motion: reduce) {
+  @keyframes hh-rise-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes hh-sheet-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes hh-sheet-out {
+    to {
+      opacity: 0;
+    }
+  }
+  @keyframes hh-menu-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes hh-open {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+/* The panel beside the sign-in form: the theme's accent as two soft lights on a raised ground. */
+.auth-wash {
+  background:
+    radial-gradient(90% 70% at 18% 12%, color-mix(in oklab, var(--accent) 62%, transparent), transparent 72%),
+    radial-gradient(80% 80% at 92% 88%, color-mix(in oklab, var(--accent) 34%, transparent), transparent 70%),
+    var(--surface-2);
+}

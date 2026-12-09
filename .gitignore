@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+/data/
+.env
+node_modules/
+dist/
+web/src/features.generated.ts
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/

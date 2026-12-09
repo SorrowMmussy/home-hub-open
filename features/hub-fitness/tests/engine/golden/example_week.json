@@ -1,0 +1,307 @@
+{
+ "generator_version": "mealplan-2",
+ "seed": 5624498519715305193,
+ "key": [
+  0,
+  0,
+  43.216785
+ ],
+ "cost": 54.91,
+ "waste": 0.99,
+ "used_baseline": false,
+ "warnings": [],
+ "entries": [
+  {
+   "day": "2026-11-30",
+   "slot": "breakfast",
+   "kind": "cook",
+   "recipe_id": "quark-oat-bowl",
+   "portion": 0.75,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-11-30",
+   "slot": "lunch",
+   "kind": "cook",
+   "recipe_id": "chicken-noodle-stirfry",
+   "portion": 1.5,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-11-30",
+   "slot": "snack",
+   "kind": "cook",
+   "recipe_id": "quark-apple-snack",
+   "portion": 1.75,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-11-30",
+   "slot": "dinner",
+   "kind": "cook",
+   "recipe_id": "liver-onions",
+   "portion": 1.25,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-01",
+   "slot": "breakfast",
+   "kind": "cook",
+   "recipe_id": "cottage-pancakes-oat",
+   "portion": 1.5,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-01",
+   "slot": "lunch",
+   "kind": "leftover",
+   "recipe_id": "liver-onions",
+   "portion": 1.25,
+   "leftover_of": [
+    "2026-11-30",
+    "dinner"
+   ],
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-01",
+   "slot": "snack",
+   "kind": "cook",
+   "recipe_id": "cocoa-quark-cream",
+   "portion": 1.25,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-01",
+   "slot": "dinner",
+   "kind": "cook",
+   "recipe_id": "turkey-buckwheat-skillet",
+   "portion": 1.25,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-02",
+   "slot": "breakfast",
+   "kind": "cook",
+   "recipe_id": "kefir-quark-shake",
+   "portion": 2.0,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-02",
+   "slot": "lunch",
+   "kind": "leftover",
+   "recipe_id": "turkey-buckwheat-skillet",
+   "portion": 1.5,
+   "leftover_of": [
+    "2026-12-01",
+    "dinner"
+   ],
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-02",
+   "slot": "snack",
+   "kind": "cook",
+   "recipe_id": "quark-apple-snack",
+   "portion": 1.0,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-02",
+   "slot": "dinner",
+   "kind": "cook",
+   "recipe_id": "pork-loin-cabbage",
+   "portion": 1.5,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-03",
+   "slot": "breakfast",
+   "kind": "cook",
+   "recipe_id": "quark-oat-bowl",
+   "portion": 0.75,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-03",
+   "slot": "lunch",
+   "kind": "leftover",
+   "recipe_id": "pork-loin-cabbage",
+   "portion": 1.5,
+   "leftover_of": [
+    "2026-12-02",
+    "dinner"
+   ],
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-03",
+   "slot": "snack",
+   "kind": "cook",
+   "recipe_id": "smoked-chicken-crispbread",
+   "portion": 1.75,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-03",
+   "slot": "dinner",
+   "kind": "cook",
+   "recipe_id": "liver-onions",
+   "portion": 1.5,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-04",
+   "slot": "breakfast",
+   "kind": "cook",
+   "recipe_id": "quark-oat-bowl",
+   "portion": 0.75,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-04",
+   "slot": "lunch",
+   "kind": "cook",
+   "recipe_id": "lazy-cabbage-rolls",
+   "portion": 2.0,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-04",
+   "slot": "snack",
+   "kind": "cook",
+   "recipe_id": "cocoa-quark-cream",
+   "portion": 0.5,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-04",
+   "slot": "dinner",
+   "kind": "cook",
+   "recipe_id": "turkey-buckwheat-skillet",
+   "portion": 1.25,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-05",
+   "slot": "breakfast",
+   "kind": "cook",
+   "recipe_id": "cottage-pancakes-oat",
+   "portion": 2.0,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-05",
+   "slot": "lunch",
+   "kind": "cook",
+   "recipe_id": "hake-frozen-veg",
+   "portion": 1.25,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-05",
+   "slot": "snack",
+   "kind": "cook",
+   "recipe_id": "cocoa-quark-cream",
+   "portion": 0.5,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-05",
+   "slot": "dinner",
+   "kind": "cook",
+   "recipe_id": "chicken-noodle-stirfry",
+   "portion": 1.25,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-06",
+   "slot": "breakfast",
+   "kind": "cook",
+   "recipe_id": "cottage-pancakes-oat",
+   "portion": 1.75,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-06",
+   "slot": "lunch",
+   "kind": "leftover",
+   "recipe_id": "chicken-noodle-stirfry",
+   "portion": 1.0,
+   "leftover_of": [
+    "2026-12-05",
+    "dinner"
+   ],
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-06",
+   "slot": "snack",
+   "kind": "cook",
+   "recipe_id": "kefir-quark-shake",
+   "portion": 1.25,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  },
+  {
+   "day": "2026-12-06",
+   "slot": "dinner",
+   "kind": "cook",
+   "recipe_id": "pork-loin-cabbage",
+   "portion": 1.5,
+   "leftover_of": null,
+   "locked": false,
+   "fixed": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "catalog_version": "2026.12.1",
+  "prices_as_of": "2026-11-01",
+  "price_source": "rough estimate",
+  "sections": [
+    {"id": "produce", "name": "Fruit & veg"},
+    {"id": "bakery", "name": "Bread"},
+    {"id": "meat-fish", "name": "Meat & fish"},
+    {"id": "dairy-eggs", "name": "Dairy & eggs"},
+    {"id": "dry", "name": "Dry goods"},
+    {"id": "cans-jars", "name": "Cans & jars"},
+    {"id": "sauces-oils-spices", "name": "Sauces, oils & spices"},
+    {"id": "frozen", "name": "Frozen"}
+  ],
+  "exclusion_groups": [
+    {"id": "pork", "name": "Pork", "groups": ["pork"]},
+    {"id": "beef", "name": "Beef", "groups": ["beef"]},
+    {"id": "poultry", "name": "Poultry", "groups": ["poultry"]},
+    {"id": "fish", "name": "Fish", "groups": ["fish"]},
+    {"id": "seafood", "name": "Seafood", "groups": ["shellfish"]},
+    {"id": "dairy", "name": "Dairy", "groups": ["dairy"]},
+    {"id": "eggs", "name": "Eggs", "groups": ["egg"]},
+    {"id": "gluten", "name": "Gluten", "groups": ["gluten"]},
+    {"id": "nuts", "name": "Nuts", "groups": ["nuts", "peanuts"]},
+    {"id": "soy", "name": "Soy", "groups": ["soy"]},
+    {"id": "mushrooms", "name": "Mushrooms", "groups": ["mushroom"]},
+    {"id": "offal", "name": "Offal", "groups": ["offal"]}
+  ],
+  "slot_labels": {
+    "breakfast": "Breakfast",
+    "snack1": "Morning snack",
+    "lunch": "Lunch",
+    "snack": "Snack",
+    "snack_after_snack1": "Afternoon snack",
+    "dinner": "Dinner"
+  },
+  "same_name_ok": [],
+  "coverage_exempt": [],
+  "media_exempt": [
+    {"id": "reverse-nordic", "reason": "No licence-clean line drawing of a reverse Nordic exists (Workout Guide, Everkinetic, wger checked 2026-11-29); steps and video carry it"},
+    {"id": "suitcase-carry", "reason": "No licence-clean one-hand carry drawing; the farmer carry picture holds two weights, which teaches the wrong thing"}
+  ]
+}

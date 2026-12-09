@@ -1,0 +1,265 @@
+import {
+  Activity,
+  AlarmClock,
+  ArrowDown,
+  ArrowLeft,
+  ArrowRight,
+  ArrowUp,
+  ArrowUpDown,
+  Baby,
+  Ban,
+  Bell,
+  BookOpen,
+  Calendar,
+  Car,
+  ChartColumn,
+  Check,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
+  Circle,
+  CircleCheck,
+  CircleExclamationPoint,
+  CircleQuestionMark,
+  CircleX,
+  Clock,
+  Copy,
+  CreditCard,
+  Download,
+  Dumbbell,
+  Ellipsis,
+  EllipsisVertical,
+  ExternalLink,
+  Eye,
+  EyeOff,
+  FaceSlightlySmiling,
+  FileText,
+  Flag,
+  Folder,
+  Funnel,
+  Gift,
+  GripVertical,
+  Heart,
+  HeartPulse,
+  Hourglass,
+  House,
+  Inbox,
+  Info,
+  Link,
+  ListChecks,
+  LoaderCircle,
+  Lock,
+  LockOpen,
+  LogIn,
+  LogOut,
+  Mail,
+  Menu,
+  MessageSquare,
+  Milestone,
+  Minus,
+  Moon,
+  Palette,
+  Paperclip,
+  Pause,
+  PawPrint,
+  Pencil,
+  PiggyBank,
+  Play,
+  Plus,
+  Receipt,
+  RefreshCw,
+  Repeat,
+  Save,
+  Scale,
+  Search,
+  Send,
+  Settings,
+  Share2,
+  ShoppingBag,
+  ShoppingCart,
+  Shuffle,
+  SquareCheck,
+  Star,
+  Sun,
+  Tag,
+  Timer,
+  Trash,
+  TrendingDown,
+  TrendingUp,
+  TriangleExclamationPoint,
+  Umbrella,
+  Upload,
+  User,
+  Users,
+  Utensils,
+  Wallet,
+  X,
+  type LucideIcon,
+} from 'lucide-react'
+import { cn } from './cn'
+
+/*
+ * The Hub's one icon set: Lucide.
+ *
+ * A key is its Lucide name (`house`, `square-check`, `chart-column`).
+ * The names the kit had before v2 keep working and keep their drawing, because saved Budget categories
+ * and module menus use them (`home`, `chart`, `more`, `fork`, `piggy` ...). Five of those old names are
+ * also Lucide's name for ANOTHER drawing, and they keep the drawing they have today:
+ *   check = square-check, file = file-text, book = book-open, list = list-checks, cross = ban.
+ * New code writes the Lucide name for those drawings. The plain tick (Lucide `check`) is `tick`; close is `x`.
+ *
+ * One meaning, one icon: look for the meaning here before you add an icon. Named imports only.
+ * Keep the keys alphabetical.
+ */
+const registry: Record<string, LucideIcon> = {
+  activity: Activity,
+  'alarm-clock': AlarmClock,
+  alert: TriangleExclamationPoint,
+  'arrow-down': ArrowDown,
+  'arrow-left': ArrowLeft,
+  'arrow-right': ArrowRight,
+  'arrow-up': ArrowUp,
+  'arrow-up-down': ArrowUpDown,
+  baby: Baby,
+  ban: Ban,
+  bear: Baby,
+  bell: Bell,
+  book: BookOpen,
+  'book-open': BookOpen,
+  calendar: Calendar,
+  car: Car,
+  card: CreditCard,
+  cart: ShoppingCart,
+  chart: ChartColumn,
+  'chart-column': ChartColumn,
+  check: SquareCheck,
+  'chevron-down': ChevronDown,
+  'chevron-left': ChevronLeft,
+  'chevron-right': ChevronRight,
+  'chevron-up': ChevronUp,
+  circle: Circle,
+  'circle-check': CircleCheck,
+  'circle-exclamation-point': CircleExclamationPoint,
+  'circle-question-mark': CircleQuestionMark,
+  'circle-x': CircleX,
+  clock: Clock,
+  copy: Copy,
+  'credit-card': CreditCard,
+  cross: Ban,
+  download: Download,
+  dumbbell: Dumbbell,
+  ellipsis: Ellipsis,
+  'ellipsis-vertical': EllipsisVertical,
+  external: ExternalLink,
+  'external-link': ExternalLink,
+  eye: Eye,
+  'eye-off': EyeOff,
+  file: FileText,
+  'file-text': FileText,
+  flag: Flag,
+  folder: Folder,
+  fork: Utensils,
+  funnel: Funnel,
+  gift: Gift,
+  'grip-vertical': GripVertical,
+  heart: Heart,
+  'heart-pulse': HeartPulse,
+  home: House,
+  hourglass: Hourglass,
+  house: House,
+  inbox: Inbox,
+  info: Info,
+  link: Link,
+  list: ListChecks,
+  'list-checks': ListChecks,
+  'loader-circle': LoaderCircle,
+  lock: Lock,
+  'lock-open': LockOpen,
+  'log-in': LogIn,
+  'log-out': LogOut,
+  mail: Mail,
+  menu: Menu,
+  'message-square': MessageSquare,
+  milestone: Milestone,
+  minus: Minus,
+  moon: Moon,
+  more: Ellipsis,
+  palette: Palette,
+  paperclip: Paperclip,
+  pause: Pause,
+  paw: PawPrint,
+  'paw-print': PawPrint,
+  pencil: Pencil,
+  piggy: PiggyBank,
+  'piggy-bank': PiggyBank,
+  play: Play,
+  plus: Plus,
+  question: CircleQuestionMark,
+  receipt: Receipt,
+  refresh: RefreshCw,
+  'refresh-cw': RefreshCw,
+  repeat: Repeat,
+  save: Save,
+  savings: PiggyBank,
+  scale: Scale,
+  search: Search,
+  send: Send,
+  settings: Settings,
+  'share-2': Share2,
+  'shopping-bag': ShoppingBag,
+  'shopping-cart': ShoppingCart,
+  shuffle: Shuffle,
+  smile: FaceSlightlySmiling,
+  'square-check': SquareCheck,
+  star: Star,
+  sun: Sun,
+  tag: Tag,
+  tick: Check,
+  timer: Timer,
+  trash: Trash,
+  'trending-down': TrendingDown,
+  'trending-up': TrendingUp,
+  'triangle-exclamation-point': TriangleExclamationPoint,
+  umbrella: Umbrella,
+  unlock: LockOpen,
+  upload: Upload,
+  user: User,
+  users: Users,
+  utensils: Utensils,
+  wallet: Wallet,
+  x: X,
+}
+
+/** Every icon name a feature can use (`nav[].icon`, a panel's `icon`, `<Icon name>`). */
+export const iconNames = Object.keys(registry)
+
+/** The three sizes icons are drawn at (IC-R6): 16 in small things, 20 by default, 24 in the dock and empty states. */
+export type IconSize = 16 | 20 | 24
+
+export type IconProps = {
+  /** A key of the registry. An unknown name draws a plain circle. */
+  name: string
+  /** 20 by default. 16 in small buttons, badges, chips and meta text; 24 in the dock and as an empty state's one icon. */
+  size?: IconSize
+  /** Spacing and colour only. Old code sizes icons here (`h-4 w-4`); new code uses `size`. */
+  className?: string
+}
+
+/**
+ * Draws a named icon at one stroke (1.75). It is decorative: the words beside it carry the meaning
+ * (IC-R12), and it takes its parent's text colour (IC-R7).
+ */
+export function Icon({ name, size = 20, className }: IconProps) {
+  const Component = registry[name] ?? Circle
+  return (
+    <Component
+      aria-hidden="true"
+      focusable="false"
+      width={size}
+      height={size}
+      strokeWidth={1.75}
+      className={cn('shrink-0', className)}
+    />
+  )
+}

@@ -1,0 +1,89 @@
+/* v3 compat: remove once no module uses it */
+
+/*
+ * The v3 class names and variables that unmigrated modules still write, drawn flat so those modules
+ * look close to v2 until they move.
+ * New code never uses anything in this file: the design check reports every one of these names.
+ */
+:root {
+  --glow: transparent;
+  --glow-soft: transparent;
+  --hairline: var(--line);
+  --glass: var(--surface);
+  --card-shadow: 0 0 0 0 transparent;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/*
+ * Budget and Fitness stick their tab band at `top-16` on a phone, under the 64px top bar of the v3 shell,
+ * and hand `64 + band height` down to what sticks under the band. The v2 shell has no top bar there, so
+ * the band would float 64px down with the page showing above it. Outside any layer, so it beats the
+ * utility. The 64 comes off only while the band still says `top-16`, so a module that moves first is not
+ * shifted twice. Remove when Budget and Fitness use `--shell-top`.
+ */
+@media (max-width: 767.98px) {
+  main .sticky.top-16 {
+    top: var(--shell-top);
+  }
+  [data-testid='budget-frame']:has(> .sticky.top-16) {
+    --compat-sticky-top: calc(var(--budget-sticky-top, 64px) - 64px + var(--shell-top));
+  }
+  [data-testid='budget-frame']:has(> .sticky.top-16) > * {
+    --budget-sticky-top: var(--compat-sticky-top);
+  }
+  [data-testid='fitness-frame']:has(> .sticky.top-16) {
+    --compat-sticky-top: calc(var(--fitness-sticky-top, 64px) - 64px + var(--shell-top));
+  }
+  [data-testid='fitness-frame']:has(> .sticky.top-16) > * {
+    --fitness-sticky-top: var(--compat-sticky-top);
+  }
+}
+
+@layer components {
+  /* A bare file input, as modules write it today. The kit's FileField replaces it. */
+  input[type='file'] {
+    font-size: 0.8125rem;
+    color: var(--fg-2);
+  }
+  input[type='file']::file-selector-button {
+    margin-right: 12px;
+    cursor: pointer;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font: inherit;
+    font-weight: 500;
+    color: var(--fg);
+    background: var(--surface);
+    transition: background-color 100ms;
+  }
+  input[type='file']::file-selector-button:hover {
+    background: var(--surface-2);
+  }
+
+  /* Was a lit glass card: now the plain v2 card. */
+  .hub-card {
+    position: relative;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .hub-card-interactive {
+    transition: border-color 100ms;
+  }
+  .hub-card-interactive:hover {
+    border-color: var(--line-strong);
+  }
+  .glass {
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .accent-text {
+    color: inherit;
+  }
+  /* .btn-primary-glow, .rise, .grow-x and .grow-y draw and animate nothing now. */
+  .shimmer,
+  .pulse-dot {
+    animation: hh-pulse 1.2s ease-in-out infinite;
+  }
+}

@@ -1,0 +1,103 @@
+{
+ "source": "Garmin Connect Personal API OpenAPI 3.0.1, \"Garmin Connect Personal API\" 1.0.0, from developer.garmin.com/gc-developer-program/personal/swagger-docs/ (read 2026-11-30). Only the names the code reads; no values.",
+ "servers": [
+  "https://personal.connectapi.garmin.com",
+  "https://personal.connectapi.garmin.cn"
+ ],
+ "token": {
+  "method": "POST",
+  "path": "/personalapitoken-service/personal-api/personal-api-key/token",
+  "header": "Authorization: ApiKey <key>",
+  "answer": "the token (a JWT) as the body; its exp claim is its end",
+  "source": "the Personal API FAQ and Garmin's connect-personal-api-python (Apache-2.0)"
+ },
+ "data_calls": {
+  "header": "Authorization: Bearer <token>"
+ },
+ "paths": {
+  "/activitylist-service/activities/search/activities": {
+   "params": [
+    "startDate",
+    "endDate",
+    "start",
+    "limit"
+   ],
+   "200": {
+    "application/json": "[SummarizedActivityDTO]"
+   }
+  },
+  "/download-service/files/activity/{activityId}": {
+   "params": [
+    "activityId"
+   ],
+   "200": {
+    "application/x-zip-compressed": null
+   }
+  },
+  "/sleep-service/sleep/dailySleep": {
+   "params": [
+    "date"
+   ],
+   "200": {
+    "application/json": "DailySleepDTO"
+   }
+  },
+  "/hrv-service/hrv/{calendarDate}": {
+   "params": [
+    "calendarDate"
+   ],
+   "200": {
+    "application/json": "HrvChartDTO"
+   }
+  },
+  "/usersummary-service/usersummary/daily": {
+   "params": [
+    "calendarDate"
+   ],
+   "200": {
+    "application/json": "UserDailySummaryDto"
+   }
+  }
+ },
+ "schemas": {
+  "SummarizedActivityDTO": {
+   "activityId": "integer",
+   "startTimeGMT": "string",
+   "beginTimestamp": "integer",
+   "activityType": "ActivityTypeDTO",
+   "duration": "number",
+   "elapsedDuration": "number",
+   "movingDuration": "number",
+   "calories": "number",
+   "averageHR": "number",
+   "maxHR": "number",
+   "hrTimeInZone_1": "number",
+   "hrTimeInZone_2": "number",
+   "hrTimeInZone_3": "number",
+   "hrTimeInZone_4": "number",
+   "hrTimeInZone_5": "number",
+   "aerobicTrainingEffect": "number",
+   "anaerobicTrainingEffect": "number",
+   "activityTrainingLoad": "number",
+   "manufacturer": "string"
+  },
+  "ActivityTypeDTO": {
+   "typeKey": "string"
+  },
+  "DailySleepDTO": {
+   "sleepTimeSeconds": "integer"
+  },
+  "HrvChartDTO": {
+   "hrvSummary": "HrvSummaryDTO"
+  },
+  "HrvSummaryDTO": {
+   "lastNightAvg": "integer"
+  },
+  "UserDailySummaryDto": {
+   "restingHeartRate": "integer",
+   "bodyBatteryHighestValue": "integer",
+   "bodyBatteryLowestValue": "integer",
+   "averageStressLevel": "integer"
+  }
+ }
+}

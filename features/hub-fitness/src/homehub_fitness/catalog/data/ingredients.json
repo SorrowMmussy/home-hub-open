@@ -1,0 +1,7986 @@
+[
+  {
+    "id": "chicken-breast",
+    "name_lt": "Vištienos krūtinėlės filė",
+    "name_en": "Chicken breast fillet",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 120,
+      "protein": 22.5,
+      "fat": 2.6,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "chicken-thigh",
+    "name_lt": "Vištienos šlaunelių filė",
+    "name_en": "Chicken thigh fillet (skinless, boneless)",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 121,
+      "protein": 19.7,
+      "fat": 4.1,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "turkey-breast",
+    "name_lt": "Kalakutienos krūtinėlės filė",
+    "name_en": "Turkey breast fillet",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 114,
+      "protein": 23.7,
+      "fat": 1.5,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pork-loin",
+    "name_lt": "Kiaulienos nugarinė be kaulo",
+    "name_en": "Pork loin, boneless",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "≈500 g piece"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 100,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 172,
+      "protein": 20.5,
+      "fat": 9.6,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "meat",
+      "pork"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pork-neck",
+    "name_lt": "Kiaulienos sprandinė",
+    "name_en": "Pork neck (collar)",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "≈500 g piece"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 100,
+    "price": {
+      "per": "kg",
+      "min": 4.0,
+      "max": 6.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 230,
+      "protein": 17,
+      "fat": 18,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "meat",
+      "pork"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "minced-pork-beef",
+    "name_lt": "Kiaulienos ir jautienos faršas",
+    "name_en": "Mixed pork & beef mince",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 250,
+      "protein": 17,
+      "fat": 20,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "beef",
+      "meat",
+      "pork"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "minced-beef",
+    "name_lt": "Jautienos faršas",
+    "name_en": "Beef mince",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 215,
+      "protein": 18.6,
+      "fat": 15,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "beef",
+      "meat"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "minced-chicken",
+    "name_lt": "Vištienos faršas",
+    "name_en": "Chicken mince",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.0,
+      "max": 6.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 143,
+      "protein": 17.4,
+      "fat": 8.1,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "beef-stew",
+    "name_lt": "Jautiena troškinimui",
+    "name_en": "Beef for stewing",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 170,
+      "protein": 20,
+      "fat": 10,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "beef",
+      "meat"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "chicken-liver",
+    "name_lt": "Vištų kepenėlės",
+    "name_en": "Chicken liver",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 119,
+      "protein": 16.9,
+      "fat": 4.8,
+      "carbs": 0.7,
+      "fiber": 0
+    },
+    "groups": [
+      "meat",
+      "offal",
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "eggs",
+    "name_lt": "Kiaušiniai (M)",
+    "name_en": "Eggs, medium",
+    "category": "protein",
+    "section": "dairy-eggs",
+    "unit": "pcs",
+    "piece_g": 50,
+    "packs": [
+      {
+        "amount": 10,
+        "label": "10 pcs"
+      },
+      {
+        "amount": 6,
+        "label": "6 pcs"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "pc",
+      "min": 0.2,
+      "max": 0.3,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 143,
+      "protein": 12.6,
+      "fat": 9.5,
+      "carbs": 0.7,
+      "fiber": 0
+    },
+    "groups": [
+      "egg"
+    ],
+    "staple": false,
+    "keeps_days": 28,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "salmon",
+    "name_lt": "Lašišos filė",
+    "name_en": "Atlantic salmon fillet",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 250,
+        "label": "250 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 100,
+    "price": {
+      "per": "kg",
+      "min": 16.0,
+      "max": 24.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 208,
+      "protein": 20.4,
+      "fat": 13.4,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cod",
+    "name_lt": "Menkės filė",
+    "name_en": "Cod fillet",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 250,
+        "label": "250 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 82,
+      "protein": 17.8,
+      "fat": 0.7,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "herring-salted",
+    "name_lt": "Sūdytos silkės filė",
+    "name_en": "Salted herring fillet",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 280,
+        "label": "280 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.0,
+      "max": 6.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 218,
+      "protein": 16,
+      "fat": 17,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "mackerel-smoked",
+    "name_lt": "Karštai rūkyta skumbrė",
+    "name_en": "Hot-smoked mackerel",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "≈300 g fish"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 100,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 290,
+      "protein": 19,
+      "fat": 24,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "ham-cooked",
+    "name_lt": "Virtas kiaulienos kumpis",
+    "name_en": "Cooked ham (sliced)",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g"
+      },
+      {
+        "amount": 200,
+        "label": "200 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 120,
+      "protein": 18,
+      "fat": 4.5,
+      "carbs": 1.5,
+      "fiber": 0
+    },
+    "groups": [
+      "meat",
+      "pork"
+    ],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "tofu",
+    "name_lt": "Tofu",
+    "name_en": "Tofu (firm)",
+    "category": "protein",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 180,
+        "label": "180 g"
+      },
+      {
+        "amount": 250,
+        "label": "250 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 144,
+      "protein": 17.3,
+      "fat": 8.7,
+      "carbs": 1.9,
+      "fiber": 2.3
+    },
+    "groups": [
+      "soy"
+    ],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "whey-protein",
+    "name_lt": "Išrūgų baltymai",
+    "name_en": "Whey protein powder",
+    "category": "protein",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 750,
+        "label": "750 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 24.0,
+      "max": 36.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 390,
+      "protein": 75,
+      "fat": 6,
+      "carbs": 8,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cottage-cheese-9",
+    "name_lt": "Varškė 9 %",
+    "name_en": "Quark / farmer's cheese 9% fat",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 180,
+        "label": "180 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 155,
+      "protein": 16.5,
+      "fat": 9,
+      "carbs": 2.5,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cottage-cheese-lean",
+    "name_lt": "Liesa varškė 0,5 %",
+    "name_en": "Lean quark 0.5% fat",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 180,
+        "label": "180 g"
+      },
+      {
+        "amount": 250,
+        "label": "250 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 75,
+      "protein": 15.5,
+      "fat": 0.5,
+      "carbs": 2.5,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cottage-cheese-grainy",
+    "name_lt": "Grūdėtoji varškė",
+    "name_en": "Cottage cheese (grainy)",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 350,
+        "label": "350 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 105,
+      "protein": 12.5,
+      "fat": 5,
+      "carbs": 2.5,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "kefir",
+    "name_lt": "Kefyras 2,5 %",
+    "name_en": "Kefir 2.5%",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 950,
+        "label": "950 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 50,
+      "protein": 3.2,
+      "fat": 2.5,
+      "carbs": 4.0,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "buttermilk",
+    "name_lt": "Pasukos",
+    "name_en": "Buttermilk",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 37,
+      "protein": 3.3,
+      "fat": 0.5,
+      "carbs": 4.6,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "milk",
+    "name_lt": "Pienas 2,5 %",
+    "name_en": "Milk 2.5%",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 ml"
+      },
+      {
+        "amount": 1000,
+        "label": "1 l"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 52,
+      "protein": 3.3,
+      "fat": 2.5,
+      "carbs": 4.7,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 6,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "yogurt-natural",
+    "name_lt": "Natūralus jogurtas",
+    "name_en": "Natural yogurt (plain)",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 140,
+        "label": "140 g"
+      },
+      {
+        "amount": 350,
+        "label": "350 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 63,
+      "protein": 4.0,
+      "fat": 3.0,
+      "carbs": 4.7,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 10,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "greek-yogurt",
+    "name_lt": "Graikiškas jogurtas",
+    "name_en": "Greek-style yogurt",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 180,
+        "label": "180 g"
+      },
+      {
+        "amount": 370,
+        "label": "370 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 80,
+      "protein": 8,
+      "fat": 3.5,
+      "carbs": 4,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 10,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "skyr",
+    "name_lt": "Skyras (natūralus)",
+    "name_en": "Skyr, plain",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 150,
+        "label": "150 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 63,
+      "protein": 11,
+      "fat": 0.2,
+      "carbs": 4,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 14,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "sour-cream",
+    "name_lt": "Grietinė 30 %",
+    "name_en": "Sour cream 30%",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 292,
+      "protein": 2.4,
+      "fat": 30,
+      "carbs": 3.2,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 10,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "butter",
+    "name_lt": "Sviestas 82 %",
+    "name_en": "Butter 82%",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 180,
+        "label": "180 g"
+      },
+      {
+        "amount": 200,
+        "label": "200 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 740,
+      "protein": 0.6,
+      "fat": 82,
+      "carbs": 0.7,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "hard-cheese",
+    "name_lt": "Kietasis sūris (Džiugas)",
+    "name_en": "Hard cheese (Džiugas-type)",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g",
+        "price_min": 3.0,
+        "price_max": 4.0
+      },
+      {
+        "amount": 180,
+        "label": "180 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 20.0,
+      "max": 30.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 390,
+      "protein": 32,
+      "fat": 29,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "semi-hard-cheese",
+    "name_lt": "Fermentinis sūris (Gouda tipo)",
+    "name_en": "Semi-hard cheese (Gouda-type)",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 240,
+        "label": "240 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 9.6,
+      "max": 14.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 356,
+      "protein": 25,
+      "fat": 27.4,
+      "carbs": 2.2,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 21,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "mozzarella",
+    "name_lt": "Mocarela",
+    "name_en": "Mozzarella (fresh)",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 125,
+        "label": "125 g"
+      },
+      {
+        "amount": 150,
+        "label": "150 g"
+      },
+      {
+        "amount": 210,
+        "label": "210 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 250,
+      "protein": 18,
+      "fat": 19,
+      "carbs": 1,
+      "fiber": 0
+    },
+    "groups": [
+      "dairy"
+    ],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "buckwheat",
+    "name_lt": "Grikių kruopos",
+    "name_en": "Buckwheat groats",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 800,
+        "label": "800 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 343,
+      "protein": 12.6,
+      "fat": 3.3,
+      "carbs": 62,
+      "fiber": 10
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "buckwheat-bags",
+    "name_lt": "Grikių kruopos maišeliuose",
+    "name_en": "Buckwheat in boil-in-bags",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "4 × 100 g"
+      },
+      {
+        "amount": 500,
+        "label": "4 × 125 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 343,
+      "protein": 12.6,
+      "fat": 3.3,
+      "carbs": 62,
+      "fiber": 10
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "oats",
+    "name_lt": "Avižiniai dribsniai",
+    "name_en": "Rolled oats",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 372,
+      "protein": 13,
+      "fat": 7,
+      "carbs": 60,
+      "fiber": 10
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 270,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "rice-white",
+    "name_lt": "Ilgagrūdžiai ryžiai",
+    "name_en": "Long-grain white rice",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 800,
+        "label": "800 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 360,
+      "protein": 7,
+      "fat": 0.6,
+      "carbs": 79,
+      "fiber": 1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "rice-basmati",
+    "name_lt": "Basmati ryžiai",
+    "name_en": "Basmati rice",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 355,
+      "protein": 8.5,
+      "fat": 0.6,
+      "carbs": 78,
+      "fiber": 1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "rice-brown",
+    "name_lt": "Rudieji ryžiai",
+    "name_en": "Brown rice",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 350,
+      "protein": 7.5,
+      "fat": 2.7,
+      "carbs": 72,
+      "fiber": 3.5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 270,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pasta",
+    "name_lt": "Makaronai (spagečiai)",
+    "name_en": "Pasta (spaghetti, durum)",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 355,
+      "protein": 12.5,
+      "fat": 1.5,
+      "carbs": 71,
+      "fiber": 3
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pasta-wholegrain",
+    "name_lt": "Viso grūdo makaronai",
+    "name_en": "Whole-wheat pasta",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 345,
+      "protein": 13.5,
+      "fat": 2.5,
+      "carbs": 62,
+      "fiber": 8
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pearl-barley",
+    "name_lt": "Perlinės kruopos",
+    "name_en": "Pearl barley",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 800,
+        "label": "800 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 352,
+      "protein": 9.9,
+      "fat": 1.2,
+      "carbs": 62,
+      "fiber": 15.6
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "bulgur",
+    "name_lt": "Bulguras",
+    "name_en": "Bulgur wheat",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "300 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 342,
+      "protein": 12.3,
+      "fat": 1.3,
+      "carbs": 63.4,
+      "fiber": 12.5
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "couscous",
+    "name_lt": "Kuskusas",
+    "name_en": "Couscous",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "300 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 376,
+      "protein": 12.8,
+      "fat": 0.6,
+      "carbs": 72.4,
+      "fiber": 5
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "millet",
+    "name_lt": "Soros",
+    "name_en": "Millet groats",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 378,
+      "protein": 11,
+      "fat": 4.2,
+      "carbs": 64.5,
+      "fiber": 8.5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 270,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "quinoa",
+    "name_lt": "Bolivinė balanda",
+    "name_en": "Quinoa",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 368,
+      "protein": 14.1,
+      "fat": 6.1,
+      "carbs": 57.2,
+      "fiber": 7
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "wheat-flour",
+    "name_lt": "Kvietiniai miltai",
+    "name_en": "Wheat flour (type 550)",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      },
+      {
+        "amount": 2000,
+        "label": "2 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 0.8,
+      "max": 1.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 364,
+      "protein": 10.3,
+      "fat": 1,
+      "carbs": 73.6,
+      "fiber": 2.7
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": true,
+    "keeps_days": 270,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "rye-bread",
+    "name_lt": "Ruginė duona",
+    "name_en": "Rye bread (whole rye)",
+    "category": "bakery",
+    "section": "bakery",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 720,
+        "label": "720 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 225,
+      "protein": 6,
+      "fat": 1.5,
+      "carbs": 42,
+      "fiber": 7
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "wholegrain-bread",
+    "name_lt": "Viso grūdo duona",
+    "name_en": "Whole-grain wheat bread",
+    "category": "bakery",
+    "section": "bakery",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "300 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 250,
+      "protein": 10,
+      "fat": 3.5,
+      "carbs": 41,
+      "fiber": 7
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "tortilla",
+    "name_lt": "Tortilijos (viso grūdo)",
+    "name_en": "Tortilla wraps (whole-wheat)",
+    "category": "bakery",
+    "section": "bakery",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 320,
+        "label": "320 g (6 pcs)"
+      },
+      {
+        "amount": 370,
+        "label": "370 g (6 pcs)"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 300,
+      "protein": 9,
+      "fat": 7.5,
+      "carbs": 46,
+      "fiber": 6
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 14,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "crispbread",
+    "name_lt": "Trapučiai (ruginiai)",
+    "name_en": "Rye crispbread",
+    "category": "bakery",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 150,
+        "label": "150 g"
+      },
+      {
+        "amount": 220,
+        "label": "220 g"
+      },
+      {
+        "amount": 250,
+        "label": "250 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 340,
+      "protein": 9,
+      "fat": 1.5,
+      "carbs": 65,
+      "fiber": 16
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "rice-cakes",
+    "name_lt": "Ryžių trapučiai",
+    "name_en": "Rice cakes",
+    "category": "bakery",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g"
+      },
+      {
+        "amount": 120,
+        "label": "120 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 387,
+      "protein": 8.2,
+      "fat": 2.8,
+      "carbs": 77,
+      "fiber": 4.2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pita",
+    "name_lt": "Pita",
+    "name_en": "Pita bread",
+    "category": "bakery",
+    "section": "bakery",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 320,
+        "label": "320 g"
+      },
+      {
+        "amount": 420,
+        "label": "420 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 275,
+      "protein": 9.1,
+      "fat": 1.2,
+      "carbs": 53,
+      "fiber": 2.2
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "potatoes",
+    "name_lt": "Bulvės",
+    "name_en": "Potatoes",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      },
+      {
+        "amount": 2000,
+        "label": "2 kg"
+      },
+      {
+        "amount": 2500,
+        "label": "2.5 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 100,
+    "price": {
+      "per": "kg",
+      "min": 0.8,
+      "max": 1.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 77,
+      "protein": 2,
+      "fat": 0.1,
+      "carbs": 15.4,
+      "fiber": 2.1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "beetroot",
+    "name_lt": "Burokėliai",
+    "name_en": "Beetroot",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 150,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 150,
+    "price": {
+      "per": "kg",
+      "min": 0.4,
+      "max": 0.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": "Raw; vacuum-cooked beets are beetroot-cooked."
+    },
+    "per100": {
+      "kcal": 43,
+      "protein": 1.6,
+      "fat": 0.2,
+      "carbs": 7,
+      "fiber": 2.8
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "beetroot-cooked",
+    "name_lt": "Virti burokėliai, vakuumuoti",
+    "name_en": "Cooked beetroot (vacuum pack)",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 125,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g, vacuum"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": "Peeled and cooked; about a month sealed, 3 days once open."
+    },
+    "per100": {
+      "kcal": 44,
+      "protein": 1.7,
+      "fat": 0.2,
+      "carbs": 8,
+      "fiber": 2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "carrots",
+    "name_lt": "Morkos",
+    "name_en": "Carrots",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 100,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 100,
+    "price": {
+      "per": "kg",
+      "min": 0.8,
+      "max": 1.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 41,
+      "protein": 0.9,
+      "fat": 0.2,
+      "carbs": 6.8,
+      "fiber": 2.8
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 21,
+    "seasonal_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cabbage-white",
+    "name_lt": "Baltagūžiai kopūstai",
+    "name_en": "White cabbage",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "≈1 kg head"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 500,
+    "price": {
+      "per": "kg",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 25,
+      "protein": 1.3,
+      "fat": 0.1,
+      "carbs": 3.3,
+      "fiber": 2.5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 21,
+    "seasonal_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "sauerkraut",
+    "name_lt": "Rauginti kopūstai",
+    "name_en": "Sauerkraut",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 19,
+      "protein": 0.9,
+      "fat": 0.1,
+      "carbs": 1.4,
+      "fiber": 2.9
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 14,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "onions",
+    "name_lt": "Svogūnai",
+    "name_en": "Yellow onions",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 120,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg net"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 120,
+    "price": {
+      "per": "kg",
+      "min": 0.4,
+      "max": 0.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 40,
+      "protein": 1.1,
+      "fat": 0.1,
+      "carbs": 7.6,
+      "fiber": 1.7
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": [
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "garlic",
+    "name_lt": "Česnakai",
+    "name_en": "Garlic",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 5,
+    "packs": [
+      {
+        "amount": 150,
+        "label": "3 bulbs"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 50,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 149,
+      "protein": 6.4,
+      "fat": 0.5,
+      "carbs": 31,
+      "fiber": 2.1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 60,
+    "seasonal_months": [
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cucumbers",
+    "name_lt": "Agurkai",
+    "name_en": "Cucumbers",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 300,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 300,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 15,
+      "protein": 0.7,
+      "fat": 0.1,
+      "carbs": 3.1,
+      "fiber": 0.5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": 0.45,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "tomatoes",
+    "name_lt": "Pomidorai",
+    "name_en": "Tomatoes",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 120,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 120,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 18,
+      "protein": 0.9,
+      "fat": 0.2,
+      "carbs": 2.7,
+      "fiber": 1.2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": [
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": 0.6,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cherry-tomatoes",
+    "name_lt": "Vyšniniai pomidorai",
+    "name_en": "Cherry tomatoes",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 250,
+        "label": "250 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 18,
+      "protein": 0.9,
+      "fat": 0.2,
+      "carbs": 2.7,
+      "fiber": 1.2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 6,
+    "seasonal_months": [
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": 0.7,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "bell-pepper",
+    "name_lt": "Paprikos",
+    "name_en": "Bell peppers",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 180,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "3-pack"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 180,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 31,
+      "protein": 1,
+      "fat": 0.3,
+      "carbs": 4,
+      "fiber": 2.1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": [
+      8,
+      9
+    ],
+    "in_season_price_factor": 0.65,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "zucchini",
+    "name_lt": "Cukinijos",
+    "name_en": "Zucchini",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 250,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "2-pack"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 250,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 17,
+      "protein": 1.2,
+      "fat": 0.3,
+      "carbs": 2.1,
+      "fiber": 1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": [
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": 0.5,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "broccoli",
+    "name_lt": "Brokoliai",
+    "name_en": "Broccoli",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 400,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "1 head"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 400,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 34,
+      "protein": 2.8,
+      "fat": 0.4,
+      "carbs": 4,
+      "fiber": 2.6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": [
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cauliflower",
+    "name_lt": "Žiediniai kopūstai",
+    "name_en": "Cauliflower",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 700,
+    "packs": [
+      {
+        "amount": 700,
+        "label": "1 head"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 700,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 25,
+      "protein": 1.9,
+      "fat": 0.3,
+      "carbs": 3,
+      "fiber": 2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "spinach",
+    "name_lt": "Špinatai (švieži)",
+    "name_en": "Spinach, fresh baby",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g"
+      },
+      {
+        "amount": 200,
+        "label": "200 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 9.6,
+      "max": 14.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 23,
+      "protein": 2.9,
+      "fat": 0.4,
+      "carbs": 1.4,
+      "fiber": 2.2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": [
+      5,
+      6,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "lettuce",
+    "name_lt": "Salotos (lapinės / ledinės)",
+    "name_en": "Lettuce (iceberg/leaf)",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 70,
+        "label": "70 g bag"
+      },
+      {
+        "amount": 150,
+        "label": "150 g bag"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 14,
+      "protein": 0.9,
+      "fat": 0.1,
+      "carbs": 1.8,
+      "fiber": 1.2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": 0.6,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "dill",
+    "name_lt": "Krapai",
+    "name_en": "Dill, fresh",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 50,
+        "label": "50 g bunch"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 16.0,
+      "max": 24.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 43,
+      "protein": 3.5,
+      "fat": 1.1,
+      "carbs": 5,
+      "fiber": 2.1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "parsley",
+    "name_lt": "Petražolės",
+    "name_en": "Parsley, fresh",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 50,
+        "label": "50 g bunch"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 16.0,
+      "max": 24.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 36,
+      "protein": 3,
+      "fat": 0.8,
+      "carbs": 3,
+      "fiber": 3.3
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "green-onion",
+    "name_lt": "Svogūnų laiškai",
+    "name_en": "Spring onions",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g bunch"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 32,
+      "protein": 1.8,
+      "fat": 0.2,
+      "carbs": 4.7,
+      "fiber": 2.6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "radish",
+    "name_lt": "Ridikėliai",
+    "name_en": "Radishes",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "300 g bunch"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 16,
+      "protein": 0.7,
+      "fat": 0.1,
+      "carbs": 1.8,
+      "fiber": 1.6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "sweet-potato",
+    "name_lt": "Batatai",
+    "name_en": "Sweet potatoes",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 300,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 300,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 86,
+      "protein": 1.6,
+      "fat": 0.1,
+      "carbs": 17.1,
+      "fiber": 3
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 21,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "mushrooms",
+    "name_lt": "Pievagrybiai",
+    "name_en": "White mushrooms (champignons)",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 250,
+        "label": "250 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.0,
+      "max": 6.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 22,
+      "protein": 3.1,
+      "fat": 0.3,
+      "carbs": 2.3,
+      "fiber": 1
+    },
+    "groups": [
+      "mushroom"
+    ],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pumpkin",
+    "name_lt": "Moliūgas",
+    "name_en": "Pumpkin / butternut squash",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "≈1 kg Hokkaido"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 500,
+    "price": {
+      "per": "kg",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 45,
+      "protein": 1,
+      "fat": 0.1,
+      "carbs": 9.7,
+      "fiber": 2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": [
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "chinese-cabbage",
+    "name_lt": "Kininiai kopūstai",
+    "name_en": "Napa cabbage",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 800,
+    "packs": [
+      {
+        "amount": 800,
+        "label": "1 head"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 800,
+    "price": {
+      "per": "kg",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 16,
+      "protein": 1.2,
+      "fat": 0.2,
+      "carbs": 2,
+      "fiber": 1.2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 10,
+    "seasonal_months": [
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "leek",
+    "name_lt": "Porai",
+    "name_en": "Leek",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 150,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "2 stalks"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 150,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 61,
+      "protein": 1.5,
+      "fat": 0.3,
+      "carbs": 12.4,
+      "fiber": 1.8
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 10,
+    "seasonal_months": [
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "celery",
+    "name_lt": "Salierų stiebai",
+    "name_en": "Celery stalks",
+    "category": "vegetables",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "1 bunch"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 14,
+      "protein": 0.7,
+      "fat": 0.2,
+      "carbs": 1.4,
+      "fiber": 1.6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 10,
+    "seasonal_months": [
+      8,
+      9
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "apples",
+    "name_lt": "Obuoliai",
+    "name_en": "Apples",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 180,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      },
+      {
+        "amount": 2000,
+        "label": "2 kg bag"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 180,
+    "price": {
+      "per": "kg",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 52,
+      "protein": 0.3,
+      "fat": 0.2,
+      "carbs": 11.4,
+      "fiber": 2.4
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": [
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "bananas",
+    "name_lt": "Bananai",
+    "name_en": "Bananas",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 120,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 120,
+    "price": {
+      "per": "kg",
+      "min": 1.2,
+      "max": 1.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 89,
+      "protein": 1.1,
+      "fat": 0.3,
+      "carbs": 20.2,
+      "fiber": 2.6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pears",
+    "name_lt": "Kriaušės",
+    "name_en": "Pears",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 180,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 180,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 57,
+      "protein": 0.4,
+      "fat": 0.1,
+      "carbs": 12.1,
+      "fiber": 3.1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": [
+      8,
+      9,
+      10
+    ],
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "oranges",
+    "name_lt": "Apelsinai",
+    "name_en": "Oranges",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 180,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg net"
+      },
+      {
+        "amount": 2000,
+        "label": "2 kg net"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 180,
+    "price": {
+      "per": "kg",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 47,
+      "protein": 0.9,
+      "fat": 0.1,
+      "carbs": 9.4,
+      "fiber": 2.4
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 14,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "mandarins",
+    "name_lt": "Mandarinai",
+    "name_en": "Mandarins/clementines",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 75,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg net"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 75,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 53,
+      "protein": 0.8,
+      "fat": 0.3,
+      "carbs": 11.5,
+      "fiber": 1.8
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 10,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "lemons",
+    "name_lt": "Citrinos",
+    "name_en": "Lemons",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 110,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g net"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 110,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 29,
+      "protein": 1.1,
+      "fat": 0.3,
+      "carbs": 6.5,
+      "fiber": 2.8
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 21,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": "Organic acids (citric) count at ~2.5 kcal/g; USDA reference 29 kcal is right."
+  },
+  {
+    "id": "strawberries",
+    "name_lt": "Braškės (šviežios)",
+    "name_en": "Strawberries, fresh",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 250,
+        "label": "250 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 32,
+      "protein": 0.7,
+      "fat": 0.3,
+      "carbs": 5.7,
+      "fiber": 2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": [
+      6,
+      7
+    ],
+    "in_season_price_factor": 0.45,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "blueberries",
+    "name_lt": "Šilauogės (šviežios)",
+    "name_en": "Blueberries (highbush), fresh",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 125,
+        "label": "125 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 16.0,
+      "max": 24.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 57,
+      "protein": 0.7,
+      "fat": 0.3,
+      "carbs": 12.1,
+      "fiber": 2.4
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": [
+      7,
+      8
+    ],
+    "in_season_price_factor": 0.6,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "grapes",
+    "name_lt": "Vynuogės",
+    "name_en": "Grapes",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 100,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 69,
+      "protein": 0.7,
+      "fat": 0.2,
+      "carbs": 17.2,
+      "fiber": 0.9
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "kiwi",
+    "name_lt": "Kiviai",
+    "name_en": "Kiwi",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "g",
+    "piece_g": 75,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": true,
+    "loose_step": 75,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 61,
+      "protein": 1.1,
+      "fat": 0.5,
+      "carbs": 11.7,
+      "fiber": 3
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 14,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "avocado",
+    "name_lt": "Avokadai",
+    "name_en": "Avocado",
+    "category": "fruit",
+    "section": "produce",
+    "unit": "pcs",
+    "piece_g": 140,
+    "packs": [
+      {
+        "amount": 1,
+        "label": "1 pc"
+      },
+      {
+        "amount": 2,
+        "label": "2 pcs"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "pc",
+      "min": 0.8,
+      "max": 1.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 160,
+      "protein": 2,
+      "fat": 14.7,
+      "carbs": 1.8,
+      "fiber": 6.7
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "raisins",
+    "name_lt": "Razinos",
+    "name_en": "Raisins",
+    "category": "fruit",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 299,
+      "protein": 3.1,
+      "fat": 0.5,
+      "carbs": 75.5,
+      "fiber": 3.7
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "plums-dried",
+    "name_lt": "Džiovintos slyvos",
+    "name_en": "Prunes",
+    "category": "fruit",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 240,
+      "protein": 2.2,
+      "fat": 0.4,
+      "carbs": 56.9,
+      "fiber": 7.1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "lentils-red",
+    "name_lt": "Raudonieji lęšiai",
+    "name_en": "Red lentils (dry)",
+    "category": "legumes",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 358,
+      "protein": 24,
+      "fat": 2.2,
+      "carbs": 52,
+      "fiber": 11
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "lentils-green",
+    "name_lt": "Žalieji lęšiai",
+    "name_en": "Green/brown lentils (dry)",
+    "category": "legumes",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 352,
+      "protein": 24.6,
+      "fat": 1.1,
+      "carbs": 52.7,
+      "fiber": 10.7
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "chickpeas-dry",
+    "name_lt": "Avinžirniai (sausi)",
+    "name_en": "Chickpeas (dry)",
+    "category": "legumes",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 378,
+      "protein": 20.5,
+      "fat": 6,
+      "carbs": 50.8,
+      "fiber": 12.2
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "split-peas",
+    "name_lt": "Skaldyti žirniai",
+    "name_en": "Split peas (dry)",
+    "category": "legumes",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 800,
+        "label": "800 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 340,
+      "protein": 23,
+      "fat": 1.5,
+      "carbs": 48,
+      "fiber": 15
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "hummus",
+    "name_lt": "Humusas",
+    "name_en": "Hummus",
+    "category": "legumes",
+    "section": "dairy-eggs",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 160,
+        "label": "160 g"
+      },
+      {
+        "amount": 200,
+        "label": "200 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 240,
+      "protein": 7,
+      "fat": 19,
+      "carbs": 10,
+      "fiber": 5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-peas",
+    "name_lt": "Šaldyti žirneliai",
+    "name_en": "Frozen green peas",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 77,
+      "protein": 5.2,
+      "fat": 0.4,
+      "carbs": 9.1,
+      "fiber": 4.5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-veg-mix",
+    "name_lt": "Šaldytas daržovių mišinys",
+    "name_en": "Frozen mixed vegetables",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 50,
+      "protein": 2.6,
+      "fat": 0.4,
+      "carbs": 7.5,
+      "fiber": 3.5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-broccoli",
+    "name_lt": "Šaldyti brokoliai",
+    "name_en": "Frozen broccoli",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 28,
+      "protein": 2.8,
+      "fat": 0.3,
+      "carbs": 2.6,
+      "fiber": 3
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-spinach",
+    "name_lt": "Šaldyti špinatai",
+    "name_en": "Frozen spinach",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 450,
+        "label": "450 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.0,
+      "max": 6.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 29,
+      "protein": 3.6,
+      "fat": 0.6,
+      "carbs": 1.5,
+      "fiber": 2.9
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-berries",
+    "name_lt": "Šaldytų uogų mišinys",
+    "name_en": "Frozen mixed berries",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "300 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 45,
+      "protein": 0.9,
+      "fat": 0.3,
+      "carbs": 8.5,
+      "fiber": 4
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-blueberries",
+    "name_lt": "Šaldytos mėlynės",
+    "name_en": "Frozen blueberries",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "300 g"
+      },
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 51,
+      "protein": 0.4,
+      "fat": 0.6,
+      "carbs": 9.4,
+      "fiber": 2.7
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-hake",
+    "name_lt": "Šaldyta jūrų lydeka (filė)",
+    "name_en": "Frozen hake fillet",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 700,
+        "label": "700 g"
+      },
+      {
+        "amount": 800,
+        "label": "800 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 78,
+      "protein": 17,
+      "fat": 1,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-shrimp",
+    "name_lt": "Šaldytos krevetės",
+    "name_en": "Frozen shrimp (cooked, peeled)",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 225,
+        "label": "225 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 16.0,
+      "max": 24.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 99,
+      "protein": 24,
+      "fat": 0.3,
+      "carbs": 0.2,
+      "fiber": 0
+    },
+    "groups": [
+      "shellfish"
+    ],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "tuna-canned",
+    "name_lt": "Tunas savo sultyse",
+    "name_en": "Tuna in own juice (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 145,
+        "label": "145 g can"
+      },
+      {
+        "amount": 160,
+        "label": "160 g can"
+      },
+      {
+        "amount": 185,
+        "label": "185 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": "Per kg of can weight; drained about 75 %."
+    },
+    "per100": {
+      "kcal": 87.0,
+      "protein": 19.1,
+      "fat": 0.6,
+      "carbs": 0.0,
+      "fiber": 0.0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "tomatoes-canned",
+    "name_lt": "Smulkinti pomidorai (konservuoti)",
+    "name_en": "Chopped tomatoes (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 21,
+      "protein": 1,
+      "fat": 0.2,
+      "carbs": 3.5,
+      "fiber": 1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "tomato-paste",
+    "name_lt": "Pomidorų pasta",
+    "name_en": "Tomato paste",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 140,
+        "label": "140 g"
+      },
+      {
+        "amount": 180,
+        "label": "180 g"
+      },
+      {
+        "amount": 250,
+        "label": "250 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.0,
+      "max": 6.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 82,
+      "protein": 4.3,
+      "fat": 0.5,
+      "carbs": 14,
+      "fiber": 4.1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 14,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "passata",
+    "name_lt": "Pomidorų tyrė (pasata)",
+    "name_en": "Tomato passata",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 680,
+        "label": "680 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 30,
+      "protein": 1.4,
+      "fat": 0.2,
+      "carbs": 5,
+      "fiber": 1.5
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 5,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "corn-canned",
+    "name_lt": "Konservuoti kukurūzai",
+    "name_en": "Sweetcorn (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 330,
+        "label": "330 g can"
+      },
+      {
+        "amount": 670,
+        "label": "670 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 56.0,
+      "protein": 1.8,
+      "fat": 0.8,
+      "carbs": 9.5,
+      "fiber": 1.4
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "kidney-beans-canned",
+    "name_lt": "Raudonosios pupelės (konserv.)",
+    "name_en": "Red kidney beans (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g can"
+      },
+      {
+        "amount": 500,
+        "label": "500 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 60.0,
+      "protein": 4.2,
+      "fat": 0.3,
+      "carbs": 7.8,
+      "fiber": 3.8
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "chickpeas-canned",
+    "name_lt": "Avinžirniai (konserv.)",
+    "name_en": "Chickpeas (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 330,
+        "label": "330 g can"
+      },
+      {
+        "amount": 400,
+        "label": "400 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 83.4,
+      "protein": 4.2,
+      "fat": 1.7,
+      "carbs": 9.0,
+      "fiber": 4.6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "sprats",
+    "name_lt": "Šprotai aliejuje",
+    "name_en": "Sprats in oil (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 160,
+        "label": "160 g can"
+      },
+      {
+        "amount": 190,
+        "label": "190 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 340,
+      "protein": 17,
+      "fat": 30,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 3,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pickles",
+    "name_lt": "Marinuoti agurkai",
+    "name_en": "Pickled cucumbers",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 330,
+        "label": "330 g jar"
+      },
+      {
+        "amount": 670,
+        "label": "670 g jar"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 20,
+      "protein": 0.5,
+      "fat": 0.2,
+      "carbs": 3.5,
+      "fiber": 1
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "coconut-milk",
+    "name_lt": "Kokosų pienas",
+    "name_en": "Coconut milk (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 ml can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 190,
+      "protein": 1.6,
+      "fat": 19,
+      "carbs": 3,
+      "fiber": 0
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "rapeseed-oil",
+    "name_lt": "Rapsų aliejus",
+    "name_en": "Rapeseed (canola) oil",
+    "category": "nuts-oils",
+    "section": "sauces-oils-spices",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 900,
+        "label": "900 ml"
+      },
+      {
+        "amount": 1000,
+        "label": "1 l"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 828,
+      "protein": 0,
+      "fat": 92,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "olive-oil",
+    "name_lt": "Alyvuogių aliejus (extra virgin)",
+    "name_en": "Olive oil, extra virgin",
+    "category": "nuts-oils",
+    "section": "sauces-oils-spices",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 ml"
+      },
+      {
+        "amount": 750,
+        "label": "750 ml"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 824,
+      "protein": 0,
+      "fat": 91.5,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "sunflower-seeds",
+    "name_lt": "Lukštentos saulėgrąžos",
+    "name_en": "Sunflower seeds, hulled",
+    "category": "nuts-oils",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 150,
+        "label": "150 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 584,
+      "protein": 20.8,
+      "fat": 51.5,
+      "carbs": 11.4,
+      "fiber": 8.6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "pumpkin-seeds",
+    "name_lt": "Moliūgų sėklos",
+    "name_en": "Pumpkin seeds, hulled",
+    "category": "nuts-oils",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g"
+      },
+      {
+        "amount": 300,
+        "label": "300 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 9.6,
+      "max": 14.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 559,
+      "protein": 30.2,
+      "fat": 49,
+      "carbs": 4.7,
+      "fiber": 6
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "flaxseed",
+    "name_lt": "Sėmenys",
+    "name_en": "Flaxseed (linseed)",
+    "category": "nuts-oils",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 150,
+        "label": "150 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 534,
+      "protein": 18.3,
+      "fat": 42.2,
+      "carbs": 1.6,
+      "fiber": 27.3
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "chia",
+    "name_lt": "Chia sėklos",
+    "name_en": "Chia seeds",
+    "category": "nuts-oils",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g"
+      },
+      {
+        "amount": 300,
+        "label": "300 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 486,
+      "protein": 16.5,
+      "fat": 30.7,
+      "carbs": 7.7,
+      "fiber": 34.4
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "walnuts",
+    "name_lt": "Graikiniai riešutai",
+    "name_en": "Walnuts",
+    "category": "nuts-oils",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g"
+      },
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 300,
+        "label": "300 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 12.0,
+      "max": 18.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 654,
+      "protein": 15.2,
+      "fat": 65.2,
+      "carbs": 7,
+      "fiber": 6.7
+    },
+    "groups": [
+      "nuts"
+    ],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "almonds",
+    "name_lt": "Migdolai",
+    "name_en": "Almonds",
+    "category": "nuts-oils",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g"
+      },
+      {
+        "amount": 200,
+        "label": "200 g"
+      },
+      {
+        "amount": 300,
+        "label": "300 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 20.0,
+      "max": 30.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 579,
+      "protein": 21.2,
+      "fat": 49.9,
+      "carbs": 9.6,
+      "fiber": 12.5
+    },
+    "groups": [
+      "nuts"
+    ],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "peanut-butter",
+    "name_lt": "Žemės riešutų sviestas",
+    "name_en": "Peanut butter (100% peanuts)",
+    "category": "nuts-oils",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 600,
+      "protein": 25,
+      "fat": 50,
+      "carbs": 12,
+      "fiber": 7
+    },
+    "groups": [
+      "peanuts"
+    ],
+    "staple": false,
+    "keeps_days": 180,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "salt",
+    "name_lt": "Druska (joduota)",
+    "name_en": "Salt (iodised)",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 0.4,
+      "max": 0.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 730,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "black-pepper",
+    "name_lt": "Malti juodieji pipirai",
+    "name_en": "Black pepper, ground",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 30,
+        "label": "30 g"
+      },
+      {
+        "amount": 100,
+        "label": "100 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 24.0,
+      "max": 36.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 251,
+      "protein": 10.4,
+      "fat": 3.3,
+      "carbs": 38.7,
+      "fiber": 25.3
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "paprika-powder",
+    "name_lt": "Malta saldžioji paprika",
+    "name_en": "Sweet paprika powder",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 25,
+        "label": "25 g"
+      },
+      {
+        "amount": 60,
+        "label": "60 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 24.0,
+      "max": 36.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 282,
+      "protein": 14.1,
+      "fat": 12.9,
+      "carbs": 19.9,
+      "fiber": 34.9
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "caraway",
+    "name_lt": "Kmynai",
+    "name_en": "Caraway seeds",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 35,
+        "label": "35 g"
+      },
+      {
+        "amount": 100,
+        "label": "100 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 20.0,
+      "max": 30.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 333,
+      "protein": 19.8,
+      "fat": 14.6,
+      "carbs": 12,
+      "fiber": 38
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cinnamon",
+    "name_lt": "Maltas cinamonas",
+    "name_en": "Cinnamon, ground",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 22,
+        "label": "22 g"
+      },
+      {
+        "amount": 35,
+        "label": "35 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 32.0,
+      "max": 48.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 247,
+      "protein": 4,
+      "fat": 1.2,
+      "carbs": 27.5,
+      "fiber": 53.1
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "mustard",
+    "name_lt": "Garstyčios",
+    "name_en": "Mustard",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 160,
+        "label": "160 g"
+      },
+      {
+        "amount": 360,
+        "label": "360 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 100,
+      "protein": 5,
+      "fat": 5,
+      "carbs": 8,
+      "fiber": 2
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "ketchup",
+    "name_lt": "Kečupas",
+    "name_en": "Ketchup",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 700,
+        "label": "700 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 102,
+      "protein": 1.2,
+      "fat": 0.1,
+      "carbs": 23,
+      "fiber": 0.3
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "soy-sauce",
+    "name_lt": "Sojų padažas",
+    "name_en": "Soy sauce",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 160,
+        "label": "160 ml"
+      },
+      {
+        "amount": 1000,
+        "label": "1 l"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 8.0,
+      "max": 12.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 53,
+      "protein": 8,
+      "fat": 0.6,
+      "carbs": 4.9,
+      "fiber": 0.8
+    },
+    "groups": [
+      "gluten",
+      "soy"
+    ],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "honey",
+    "name_lt": "Medus",
+    "name_en": "Honey",
+    "category": "spices-condiments",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 350,
+        "label": "350 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      },
+      {
+        "amount": 700,
+        "label": "700 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 304,
+      "protein": 0.3,
+      "fat": 0,
+      "carbs": 82.4,
+      "fiber": 0.2
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "vinegar-apple",
+    "name_lt": "Obuolių actas",
+    "name_en": "Apple cider vinegar",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 l"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 0.8,
+      "max": 1.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 21,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 0.9,
+      "fiber": 0
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": "Acetic acid (about 6 g/100 ml, ~3.6 kcal/g) supplies the energy; reference value is right."
+  },
+  {
+    "id": "horseradish",
+    "name_lt": "Krienai (tarkuoti)",
+    "name_en": "Grated horseradish",
+    "category": "spices-condiments",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 180,
+        "label": "180 g jar"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 48,
+      "protein": 1.2,
+      "fat": 0.7,
+      "carbs": 7.9,
+      "fiber": 3.3
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 21,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "mayo-light",
+    "name_lt": "Lengvas majonezas",
+    "name_en": "Light mayonnaise",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 300,
+        "label": "300 g"
+      },
+      {
+        "amount": 405,
+        "label": "405 ml"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 300,
+      "protein": 1,
+      "fat": 30,
+      "carbs": 7,
+      "fiber": 0
+    },
+    "groups": [
+      "egg"
+    ],
+    "staple": false,
+    "keeps_days": 30,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "bouillon-veg",
+    "name_lt": "Sultinio kubeliai (daržovių)",
+    "name_en": "Vegetable stock cubes",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 120,
+        "label": "12 cubes, 120 g"
+      },
+      {
+        "amount": 160,
+        "label": "160 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 230,
+      "protein": 8,
+      "fat": 14,
+      "carbs": 18,
+      "fiber": 1
+    },
+    "groups": [
+      "dairy",
+      "gluten"
+    ],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "dried-dill",
+    "name_lt": "Džiovinti krapai",
+    "name_en": "Dried dill",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 15,
+        "label": "15 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 24.0,
+      "max": 36.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 253,
+      "protein": 20,
+      "fat": 4.4,
+      "carbs": 42.2,
+      "fiber": 13.6
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": "Dried herb: USDA reference value with specific (lower) Atwater factors for fibre-rich leaves."
+  },
+  {
+    "id": "garlic-powder",
+    "name_lt": "Česnakų granulės",
+    "name_en": "Garlic granules",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 32,
+        "label": "32 g"
+      },
+      {
+        "amount": 45,
+        "label": "45 g"
+      },
+      {
+        "amount": 60,
+        "label": "60 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 16.0,
+      "max": 24.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 331,
+      "protein": 16.6,
+      "fat": 0.7,
+      "carbs": 63.7,
+      "fiber": 9
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cocoa",
+    "name_lt": "Kakavos milteliai",
+    "name_en": "Cocoa powder (unsweetened)",
+    "category": "spices-condiments",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 80,
+        "label": "80 g"
+      },
+      {
+        "amount": 150,
+        "label": "150 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 24.0,
+      "max": 36.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 228,
+      "protein": 19.6,
+      "fat": 13.7,
+      "carbs": 24,
+      "fiber": 37
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": "Cocoa fibre and fat are poorly available; USDA reference 228 kcal uses specific factors."
+  },
+  {
+    "id": "curry-powder",
+    "name_lt": "Kario prieskoniai",
+    "name_en": "Curry powder",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 30,
+        "label": "30 g"
+      },
+      {
+        "amount": 60,
+        "label": "60 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 16.0,
+      "max": 24.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 325,
+      "protein": 14.3,
+      "fat": 14.0,
+      "carbs": 25.2,
+      "fiber": 33.2
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "bouillon-chicken",
+    "name_lt": "Sultinio kubeliai (vištienos)",
+    "name_en": "Chicken stock cubes",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 120,
+        "label": "12 cubes, 120 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 6.4,
+      "max": 9.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 250,
+      "protein": 10.0,
+      "fat": 16.0,
+      "carbs": 17.0,
+      "fiber": 0.5
+    },
+    "groups": [
+      "poultry",
+      "dairy",
+      "gluten"
+    ],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "minced-turkey",
+    "name_lt": "Kalakutienos faršas",
+    "name_en": "Turkey mince",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 5.6,
+      "max": 8.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 148,
+      "protein": 19.7,
+      "fat": 7.7,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "white-beans-canned",
+    "name_lt": "Baltosios pupelės (konserv.)",
+    "name_en": "White beans (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 54.6,
+      "protein": 3.9,
+      "fat": 0.2,
+      "carbs": 7.2,
+      "fiber": 3.0
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "green-peas-canned",
+    "name_lt": "Konservuoti žalieji žirneliai",
+    "name_en": "Green peas (canned)",
+    "category": "canned",
+    "section": "cans-jars",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g can"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.0,
+      "max": 3.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 44.9,
+      "protein": 2.9,
+      "fat": 0.3,
+      "carbs": 6.2,
+      "fiber": 2.7
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 4,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-green-beans",
+    "name_lt": "Šaldytos šparaginės pupelės",
+    "name_en": "Frozen green beans",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 31,
+      "protein": 1.8,
+      "fat": 0.2,
+      "carbs": 4.3,
+      "fiber": 3.0
+    },
+    "groups": [],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "frozen-pollock",
+    "name_lt": "Šaldyta polako filė",
+    "name_en": "Frozen Alaska pollock fillet",
+    "category": "frozen",
+    "section": "frozen",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 400,
+        "label": "400 g"
+      },
+      {
+        "amount": 1000,
+        "label": "1 kg"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 4.8,
+      "max": 7.2,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 76,
+      "protein": 17.0,
+      "fat": 0.9,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "fish"
+    ],
+    "staple": false,
+    "keeps_days": 90,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "chicken-drumsticks",
+    "name_lt": "Viščiukų blauzdelės",
+    "name_en": "Chicken drumsticks (bone-in)",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "≈1 kg tray"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 3.2,
+      "max": 4.8,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": "Macros are per 100 g as bought (bone about 30 % of the weight)."
+    },
+    "per100": {
+      "kcal": 115,
+      "protein": 12.7,
+      "fat": 6.5,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "groups": [
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 2,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "oat-drink",
+    "name_lt": "Avižų gėrimas",
+    "name_en": "Oat drink",
+    "category": "dairy",
+    "section": "dairy-eggs",
+    "unit": "ml",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 1000,
+        "label": "1 l"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "l",
+      "min": 1.6,
+      "max": 2.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 46,
+      "protein": 1.0,
+      "fat": 1.5,
+      "carbs": 6.7,
+      "fiber": 0.8
+    },
+    "groups": [
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "egg-noodles",
+    "name_lt": "Kiaušininiai makaronai",
+    "name_en": "Egg noodles",
+    "category": "grains",
+    "section": "dry",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 250,
+        "label": "250 g"
+      },
+      {
+        "amount": 500,
+        "label": "500 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 2.4,
+      "max": 3.6,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 384,
+      "protein": 14.2,
+      "fat": 4.4,
+      "carbs": 69.3,
+      "fiber": 3.3
+    },
+    "groups": [
+      "egg",
+      "gluten"
+    ],
+    "staple": false,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "smoked-chicken-breast",
+    "name_lt": "Rūkyta vištienos krūtinėlė",
+    "name_en": "Smoked chicken breast",
+    "category": "protein",
+    "section": "meat-fish",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 100,
+        "label": "100 g sliced"
+      },
+      {
+        "amount": 350,
+        "label": "≈350 g piece"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 9.6,
+      "max": 14.4,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 110,
+      "protein": 20.0,
+      "fat": 2.5,
+      "carbs": 1.5,
+      "fiber": 0
+    },
+    "groups": [
+      "poultry"
+    ],
+    "staple": false,
+    "keeps_days": 7,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "oregano-dried",
+    "name_lt": "Džiovintas raudonėlis",
+    "name_en": "Dried oregano",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 10,
+        "label": "10 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 32.0,
+      "max": 48.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 265,
+      "protein": 9.0,
+      "fat": 4.3,
+      "carbs": 26.0,
+      "fiber": 42.5
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "bay-leaves",
+    "name_lt": "Lauro lapai",
+    "name_en": "Bay leaves",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 10,
+        "label": "10 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 32.0,
+      "max": 48.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 313,
+      "protein": 7.6,
+      "fat": 8.4,
+      "carbs": 48.7,
+      "fiber": 26.3
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  },
+  {
+    "id": "cumin",
+    "name_lt": "Malti kuminai",
+    "name_en": "Ground cumin",
+    "category": "spices-condiments",
+    "section": "sauces-oils-spices",
+    "unit": "g",
+    "piece_g": null,
+    "packs": [
+      {
+        "amount": 25,
+        "label": "25 g"
+      },
+      {
+        "amount": 50,
+        "label": "50 g"
+      }
+    ],
+    "sold_loose": false,
+    "loose_step": null,
+    "price": {
+      "per": "kg",
+      "min": 24.0,
+      "max": 36.0,
+      "is_estimate": true,
+      "checked_at": "2026-11-01",
+      "note": ""
+    },
+    "per100": {
+      "kcal": 375,
+      "protein": 17.8,
+      "fat": 22.3,
+      "carbs": 33.7,
+      "fiber": 10.5
+    },
+    "groups": [],
+    "staple": true,
+    "keeps_days": 365,
+    "seasonal_months": null,
+    "in_season_price_factor": null,
+    "shops": [
+      "lidl",
+      "maxima",
+      "rimi",
+      "iki",
+      "norfa"
+    ],
+    "links": [],
+    "retired": false,
+    "atwater_exempt": null
+  }
+]

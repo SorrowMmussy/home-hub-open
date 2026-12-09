@@ -1,0 +1,6 @@
+{"articles": [
+ {"url": "https://wire.example.net/sp500-record", "url_mobile": "", "title": "S&P 500 closes at a record as tech rallies", "seendate": "20261124T201500Z", "socialimage": "", "domain": "wire.example.net", "language": "English", "sourcecountry": "United States"},
+ {"url": "https://paper.example.co.uk/recession-fears", "title": "Recession fears grow as tariffs bite", "seendate": "20261124T194500Z", "domain": "paper.example.co.uk", "language": "English", "sourcecountry": "United Kingdom"},
+ {"url": "https://paper.example.co.uk/no-date", "title": "Treasury yields slip", "seendate": "garbage", "domain": "paper.example.co.uk"},
+ {"url": "", "title": "missing url"}
+]}

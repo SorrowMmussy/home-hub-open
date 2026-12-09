@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic Atom 1.0 feed. Same Fed headline, different URL. Made up. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Gamma Economics</title>
+  <id>urn:example:gamma</id>
+  <updated>2026-03-18T18:30:00Z</updated>
+  <entry>
+    <title type="html">Fed Holds Rates Steady in an Example Story</title>
+    <link rel="alternate" href="https://gamma.example.org/fed-steady"/>
+    <link rel="self" href="https://gamma.example.org/api/fed-steady"/>
+    <id>urn:example:gamma:501</id>
+    <published>2026-03-18T14:10:00-04:00</published>
+    <summary type="html">&lt;p&gt;Rates unchanged; dot plot shows two cuts.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>US CPI rises 0.3% in February, core inflation sticky</title>
+    <link href="https://gamma.example.org/cpi-feb"/>
+    <id>urn:example:gamma:502</id>
+    <updated>2026-03-11T12:31:00Z</updated>
+    <content type="text">Consumer prices rose more than expected.</content>
+  </entry>
+</feed>
