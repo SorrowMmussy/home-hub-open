@@ -1,12 +1,27 @@
-# hub-tasks
+# Tasks — a Home Hub widget
 
-Home Hub module: your scripts and AI agents report here, and you answer them in one place.
+Your scripts and AI agents report here, and you answer them in one place.
 
 - **Needs you:** every question that waits for your answer, with options, steps or free text.
 - **Roadmaps:** how far each project is (milestones, parts, items), what blocks it and what comes next.
 - **Agent tasks:** what is running now and the last 10 finished tasks.
 
-Only the owner sees it, unless the owner grants it to another person. Nothing polls; press Refresh.
+Only the owner sees it, unless the owner grants it to someone. Nothing polls; press Refresh.
+
+## Add it to your Hub
+
+[Home Hub](https://github.com/SorrowMmussy/home-hub-open) already has this widget in
+`features/hub-tasks` and builds it by default. To add it to a Hub without it, or to use this repo's
+copy:
+
+```sh
+cd home-hub-open                      # your Hub checkout
+rm -rf features/hub-tasks             # only if the folder is already there
+git clone https://github.com/SorrowMmussy/home-hub-tasks features/hub-tasks
+HUB_FEATURES="hub-tasks" docker compose up -d --build   # name every widget you want, space-separated
+```
+
+A widget runs with the Hub's rights. Add only code you trust.
 
 ## Settings
 
@@ -58,7 +73,18 @@ as "dropped"; live state changes only when the file or a command says so.
 - `PUT /api/tasks/chats/{id}`: an AI chat reports its title and what it waits on (`waiting_on`); chat links must be
   `https://claude.ai/...`. A script of your own reads `GET /api/tasks/chats/answers` and passes the answer on.
 
-## UI and tests
+## Develop
 
-In `features/hub-tasks`: `uv run pytest`, and `../../web/node_modules/.bin/vitest run --root .` (run `pnpm install` in
-`web/` first).
+Tests run inside a Hub checkout, like the CI does:
+
+```sh
+cd features/hub-tasks
+uv sync
+uv run ruff check . && uv run ruff format --check . && uv run mypy && uv run pytest -q
+(cd ../../web && pnpm install)        # once: the UI tests use the Hub's packages
+../../web/node_modules/.bin/vitest run --root .
+```
+
+## Licence
+
+Apache 2.0: see [LICENSE](LICENSE).

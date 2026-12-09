@@ -14,6 +14,10 @@ log = logging.getLogger(__name__)
 # Source checkout layout: <repo>/src/homehub/web.py -> <repo>/web/dist
 DEFAULT_DIST = Path(__file__).resolve().parents[2] / "web" / "dist"
 
+# FastAPI's own pages. With HUB_API_DOCS=true their routes answer first; otherwise they are a 404,
+# not the app.
+_API_DOCS = {"/docs", "/docs/oauth2-redirect", "/redoc", "/openapi.json"}
+
 _NO_CACHE = {"Cache-Control": "no-cache"}
 _IMMUTABLE = {"Cache-Control": "public, max-age=31536000, immutable"}
 
@@ -55,6 +59,8 @@ def mount_web(app: FastAPI, dist: Path | None) -> bool:
         if scope["type"] != "http" or path == "/api" or path.startswith("/api/"):
             # Anything under /api that no router handled is a JSON 404, never the HTML app. A
             # known path with the wrong method already got its 405 from the router.
+            raise HTTPException(status.HTTP_404_NOT_FOUND, "Not Found")
+        if path in _API_DOCS:
             raise HTTPException(status.HTTP_404_NOT_FOUND, "Not Found")
         if scope["method"] not in ("GET", "HEAD"):
             raise HTTPException(

@@ -85,7 +85,7 @@ describe('feature ids equal server module names', () => {
   })
 
   it('covers every module folder that is checked out', () => {
-    const all = ['hub-tasks', 'hub-status', 'hub-trading', 'hub-morning', 'hub-fitness', 'hub-gifts']
+    const all = ['hub-tasks', 'hub-status', 'hub-trading', 'hub-morning', 'hub-fitness', 'hub-gifts', 'hub-hello']
     const present = all.filter((f) => existsSync(join(process.cwd(), '..', 'features', f, 'ui', 'index.tsx')))
     if (folders.length > 0) expect([...folders].sort()).toEqual(present.sort())
   })

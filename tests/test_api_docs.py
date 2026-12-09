@@ -20,11 +20,12 @@ def test_api_docs_are_off_by_default(tmp_path: Path, path: str) -> None:
         assert client.get(path).status_code == 404
 
 
-def test_with_the_web_app_they_are_just_app_pages(tmp_path: Path) -> None:
+def test_with_the_web_app_they_are_still_404(tmp_path: Path) -> None:
     (tmp_path / "index.html").write_text("the app")
     settings = make_settings(tmp_path, web_dist=tmp_path)
     with TestClient(create_app(settings, eps=[])) as client:
-        assert [client.get(path).text for path in PAGES] == ["the app"] * len(PAGES)
+        assert client.get("/budget").text == "the app"
+        assert [client.get(path).status_code for path in PAGES] == [404] * len(PAGES)
 
 
 def test_the_env_switch_turns_them_on(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

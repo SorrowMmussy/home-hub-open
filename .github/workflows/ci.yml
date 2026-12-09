@@ -30,12 +30,14 @@ jobs:
       - run: uv run --frozen ruff format --check .
       - run: uv run --frozen mypy
       - run: uv run --frozen pytest -q
+      # Every README has the parts a widget README needs, and its links work.
+      - run: python3 scripts/check-readmes.py
 
   web:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      HUB_FEATURES: "hub-tasks hub-status hub-morning hub-gifts hub-fitness hub-trading"
+      HUB_FEATURES: "hub-tasks hub-status hub-morning hub-gifts hub-fitness hub-trading hub-hello"
     defaults:
       run:
         working-directory: web
@@ -65,6 +67,7 @@ jobs:
           - { name: hub-gifts, ui: . }
           - { name: hub-fitness, ui: ui }
           - { name: hub-trading, ui: ui }
+          - { name: hub-hello, ui: . }
     env:
       HOMEHUB_CORE: ${{ github.workspace }}
     defaults:

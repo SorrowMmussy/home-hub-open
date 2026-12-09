@@ -22,7 +22,7 @@ Web (core and UI code):
 
 ```bash
 cd web && pnpm install
-export HUB_FEATURES="hub-tasks hub-status hub-morning hub-gifts hub-fitness hub-trading"
+export HUB_FEATURES="hub-tasks hub-status hub-morning hub-gifts hub-fitness hub-trading hub-hello"
 pnpm lint && pnpm test && pnpm build
 ```
 
