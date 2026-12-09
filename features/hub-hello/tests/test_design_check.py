@@ -15,7 +15,7 @@ def _core() -> Path | None:
     candidates = [
         os.environ.get("HOMEHUB_CORE"),
         ROOT.parent.parent,  # this module inside core's features/
-        ROOT.parent / "home-hub-core",
+        ROOT.parent / "home-hub-open",
     ]
     for candidate in candidates:
         if not candidate:
@@ -35,7 +35,7 @@ def test_design_check() -> None:
     node = shutil.which("node")
     if core is None or node is None:
         pytest.skip(
-            "home-hub-core with web/scripts/design-check.ts and its packages,"
+            "home-hub-open with web/scripts/design-check.ts and its packages,"
             " or node, was not found"
         )
     # Fixed arguments: node runs core's own checker on this checkout.

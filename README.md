@@ -42,7 +42,7 @@ The pictures show made-up demo data.
 ## Quick start (Docker)
 
 ```bash
-git clone https://github.com/SorrowMmussy/home-hub-open home-hub && cd home-hub
+git clone https://github.com/SorrowMmussy/home-hub-open && cd home-hub-open
 docker compose up -d --build                        # the six widgets; HUB_FEATURES="" for the core alone
 docker compose exec hub homehub create-user alice   # asks for a password (12+ characters)
 curl http://127.0.0.1:8100/api/health

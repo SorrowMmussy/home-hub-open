@@ -1,5 +1,5 @@
 // UI tests for the module. Nothing is installed in this repo: the SDK source and every npm package
-// come from the core checkout next to it (../../web). See "UI" in the README.
+// come from the core checkout next to it (../../web). See "Develop" in the README.
 // No imports on purpose: `vite`/`vitest` are not resolvable from here, only from the core.
 const core = new URL('../../web/', import.meta.url).pathname
 const sdk = `${core}sdk/src/index.ts`
