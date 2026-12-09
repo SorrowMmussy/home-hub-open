@@ -16,14 +16,14 @@ switch on only if you want them.**
 
 ## Modules
 
-| Folder | What it does | Who may open it |
-| --- | --- | --- |
-| [hub-morning](features/hub-morning) | One thing a day, picked in 30 seconds, with an optional evening check | everyone, own data |
-| [hub-fitness](features/hub-fitness) | Meal plans, shopping lists, workouts, weight trend; an optional Telegram bot | everyone, own data |
-| [hub-gifts](features/hub-gifts) | A private gift planner: Advent calendar and birthdays | everyone, own data |
-| [hub-tasks](features/hub-tasks) | Roadmaps, tasks and questions that scripts or AI agents write and you answer | owner, or by grant |
-| [hub-status](features/hub-status) | A status page your own machines report to | owner, or by grant |
-| [hub-trading](features/hub-trading) | Market news and paper trading signals | owner, or by grant |
+| Folder | What it does | Who may open it | Own repo |
+| --- | --- | --- | --- |
+| [hub-morning](features/hub-morning) | One thing a day, picked in 30 seconds, with an optional evening check | everyone, own data | [home-hub-morning](https://github.com/SorrowMmussy/home-hub-morning) |
+| [hub-fitness](features/hub-fitness) | Meal plans, shopping lists, workouts, weight trend; an optional Telegram bot | everyone, own data | [home-hub-fitness](https://github.com/SorrowMmussy/home-hub-fitness) |
+| [hub-gifts](features/hub-gifts) | A private gift planner: Advent calendar and birthdays | everyone, own data | [home-hub-gifts](https://github.com/SorrowMmussy/home-hub-gifts) |
+| [hub-tasks](features/hub-tasks) | Roadmaps, tasks and questions that scripts or AI agents write and you answer | owner, or by grant | [home-hub-tasks](https://github.com/SorrowMmussy/home-hub-tasks) |
+| [hub-status](features/hub-status) | A status page your own machines report to | owner, or by grant | [home-hub-status](https://github.com/SorrowMmussy/home-hub-status) |
+| [hub-trading](features/hub-trading) | Market news and paper trading signals | owner, or by grant | [home-hub-trading](https://github.com/SorrowMmussy/home-hub-trading) |
 
 **Trading is paper only.** It places no orders and is **not financial advice**. Fitness numbers are
 general guidance, not medical advice.
@@ -65,6 +65,23 @@ uv run --no-sync homehub serve                      # http://127.0.0.1:8100
 
 `HUB_MODULES_DISABLED=tasks` switches a module off without a rebuild. Invite people from Household
 in the app, or with `homehub invite`.
+
+## Add a widget from another repo
+
+Every module above also lives in its own repo, so you can see a complete widget on its own, and
+anyone can publish one. To add one, clone it into `features/` and list its folder name:
+
+```sh
+git clone https://github.com/SorrowMmussy/home-hub-tasks features/hub-tasks
+docker compose build --build-arg HUB_FEATURES="hub-tasks"
+```
+
+**A widget is code that runs inside your Hub**, with the same rights as the Hub itself. Only add
+widgets you trust, and read them first.
+
+To publish your own: build it as described in [Write a module](#write-a-module), then put the
+module folder in a repo of its own. The repos above show the layout, including a CI job that tests
+the widget inside the Hub.
 
 ## Write a module
 
